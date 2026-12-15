@@ -1,0 +1,36 @@
+---
+// Glossary built from every :::term[…] note on the site, linking back to where it appears.
+import { getPages, hrefOf } from '../lib/pages';
+import { marked } from 'marked';
+
+const locale = Astro.locals.starlightRoute.locale ?? 'en';
+const t = Astro.locals.t;
+const pages = await getPages(locale);
+const TERM = /^\s*:{3,}term\[(.+?)\]\s*\n([\s\S]*?)\n\s*:{3,}\s*$/gm;
+
+const terms = pages
+	.flatMap((e) =>
+		[...(e.body ?? '').matchAll(TERM)].map((m) => ({
+			term: m[1].replace(/^[¹²³⁴⁵⁶⁷⁸⁹]+/, '').trim(),
+			html: marked.parseInline(m[2].trim()) as string,
+			page: e,
+		})),
+	)
+	.sort((a, b) => a.term.localeCompare(b.term, locale));
+---
+
+<dl class="aa-glossary not-content">
+	{
+		terms.map(({ term, html, page }) => (
+			<div>
+				<dt>{term}</dt>
+				<dd>
+					<Fragment set:html={html} />
+					<span class="aa-glossary__where">
+						{t('aa.foundOn')}: <a href={hrefOf(page, locale)}>{page.data.title}</a>
+					</span>
+				</dd>
+			</div>
+		))
+	}
+</dl>

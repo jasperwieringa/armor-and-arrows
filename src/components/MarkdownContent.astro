@@ -1,0 +1,55 @@
+---
+// Wraps every article: shows the question and short answer above the text,
+// and related questions below it. All three come from frontmatter.
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import { getEntry } from 'astro:content';
+
+const route = Astro.locals.starlightRoute;
+const data = route.entry.data;
+const locale = route.locale ?? 'en';
+const t = Astro.locals.t;
+
+const questionLabel =
+	data.kind === 'objection' ? t('aa.objection') : data.kind === 'challenge' ? t('aa.challenge') : t('aa.question');
+
+const related = (
+	await Promise.all(
+		(data.related ?? []).map(async (slug: string) => (await getEntry('docs', `${locale}/${slug}`)) ?? (await getEntry('docs', `en/${slug}`))),
+	)
+).filter((e) => e !== undefined);
+---
+
+<Default>
+	{
+		data.question && (
+			<aside class="aa-question" data-kind={data.kind} data-pagefind-weight="4">
+				<span class="aa-label">{questionLabel}</span>
+				<p>{data.question}</p>
+			</aside>
+		)
+	}
+	{
+		data.answer && (
+			<aside class="aa-answer" data-pagefind-weight="4">
+				<span class="aa-label">{t('aa.shortAnswer')}</span>
+				<p>{data.answer}</p>
+			</aside>
+		)
+	}
+	{data.lived && <p class="aa-lived">{t('aa.lived')}: {data.lived}</p>}
+	<slot />
+	{
+		related.length > 0 && (
+			<nav class="aa-related" aria-labelledby="aa-related-heading">
+				<h2 id="aa-related-heading">{t('aa.related')}</h2>
+				<ul>
+					{related.map((e) => (
+						<li>
+							<a href={`/${locale}/${e.id.replace(/^[a-z]{2}\//, '')}/`}>{e.data.title}</a>
+						</li>
+					))}
+				</ul>
+			</nav>
+		)
+	}
+</Default>

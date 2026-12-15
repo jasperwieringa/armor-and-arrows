@@ -1,0 +1,12 @@
+{
+	"aa.objection": "The objection",
+	"aa.challenge": "The question to ask",
+	"aa.question": "The question",
+	"aa.shortAnswer": "Short answer",
+	"aa.related": "Related questions",
+	"aa.lived": "Lived",
+	"aa.search": "Search every question and answer",
+	"aa.pageCount": "{{count}} articles",
+	"aa.quickAnswersEmpty": "Short answers are added as each article is revised. None are available here yet.",
+	"aa.foundOn": "Found on"
+}

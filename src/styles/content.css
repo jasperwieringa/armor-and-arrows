@@ -1,0 +1,327 @@
+/* Article typography and the site's own content blocks. */
+
+.sl-markdown-content {
+	font-family: var(--aa-font-read);
+	font-size: 1.075rem;
+	line-height: 1.72;
+}
+.sl-markdown-content :is(h2, h3, h4) {
+	font-family: var(--aa-font-read);
+	font-weight: 650;
+	line-height: 1.3;
+}
+/* Starlight wraps headings in .sl-heading-wrapper; put the section divider on the wrapper. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	margin-top: 2.5rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--sl-color-gray-5);
+}
+/* Mixed Arabic/Hebrew/English lines take the direction of their own text. */
+.sl-markdown-content :is(p, li, td, dd, summary) {
+	unicode-bidi: plaintext;
+}
+.sl-markdown-content :is(table, .aa-label, .quote__caption, .footnotes) {
+	font-family: var(--sl-font);
+}
+.sl-markdown-content table {
+	font-size: 0.92rem;
+}
+
+/* Plain blockquotes ("> …") are used as key statements. */
+.sl-markdown-content > blockquote {
+	border-inline-start: 3px solid var(--sl-color-accent);
+	background: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
+	padding: 0.75rem 1rem;
+	border-radius: 0 0.4rem 0.4rem 0;
+	font-style: normal;
+	color: var(--sl-color-white);
+}
+
+/* ── Question and short answer (from frontmatter) ── */
+.aa-question,
+.aa-answer {
+	margin: 0 0 1.25rem;
+	padding: 0.9rem 1.1rem;
+	border-radius: 0.5rem;
+	border: 1px solid var(--sl-color-gray-5);
+}
+.aa-question p {
+	font-size: 1.15rem;
+	font-style: italic;
+	margin: 0.15rem 0 0;
+}
+.aa-question[data-kind='challenge'] {
+	border-color: color-mix(in srgb, var(--aa-quran) 55%, transparent);
+}
+.aa-answer {
+	background: var(--sl-color-accent-low);
+	border-color: color-mix(in srgb, var(--sl-color-accent) 45%, transparent);
+}
+.aa-answer p {
+	margin: 0.15rem 0 0;
+}
+.aa-label {
+	display: block;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--sl-color-gray-3);
+}
+.aa-lived {
+	color: var(--sl-color-gray-3);
+	font-family: var(--sl-font);
+	font-size: var(--sl-text-sm);
+}
+
+/* ── Typed source quotations (:::bible, :::quran, …) ── */
+.sl-markdown-content .quote {
+	--q: var(--aa-source);
+	margin: 1.5rem 0;
+	border-inline-start: 3px solid var(--q);
+	background: color-mix(in srgb, var(--q) 8%, transparent);
+	border-radius: 0 0.45rem 0.45rem 0;
+	padding: 0.65rem 1.1rem 0.8rem;
+}
+.quote--bible { --q: var(--aa-bible) !important; }
+.quote--quran { --q: var(--aa-quran) !important; }
+.quote--hadith { --q: var(--aa-hadith) !important; }
+.quote--tafsir { --q: var(--aa-tafsir) !important; }
+.quote--source { --q: var(--aa-source) !important; }
+
+.sl-markdown-content .quote__caption {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.2rem 0.6rem;
+	align-items: baseline;
+	font-size: var(--sl-text-sm);
+	line-height: 1.4;
+	color: var(--sl-color-gray-2);
+}
+.quote__kind {
+	font-size: 0.7rem;
+	font-weight: 750;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+	color: var(--q);
+}
+.quote__caption a,
+.quote__ref {
+	font-weight: 600;
+	color: var(--sl-color-white);
+}
+.sl-markdown-content .quote__body {
+	margin: 0.4rem 0 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	font-family: var(--aa-font-sacred);
+	font-style: normal;
+	color: var(--sl-color-gray-1);
+}
+.sl-markdown-content .quote__body > :first-child {
+	margin-top: 0;
+}
+details.quote > summary {
+	cursor: pointer;
+	list-style: none;
+}
+details.quote > summary::before {
+	content: '▸';
+	color: var(--q);
+	font-size: 0.8rem;
+}
+details.quote[open] > summary::before {
+	content: '▾';
+}
+
+/* ── Glossary notes (:::term) ── */
+.sl-markdown-content details.term {
+	margin: 1rem 0;
+	padding: 0.4rem 0.9rem;
+	border: 1px dashed var(--sl-color-gray-4);
+	border-radius: 0.4rem;
+	font-size: 0.95rem;
+}
+details.term > summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+/* ── Footnotes ── */
+.sl-markdown-content .footnotes {
+	margin-top: 3rem;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-2);
+}
+.sl-markdown-content .footnotes h2 {
+	font-size: var(--sl-text-lg);
+}
+.sl-markdown-content sup a {
+	font-family: var(--sl-font);
+	font-size: 0.75em;
+	text-decoration: none;
+	padding: 0 0.1em;
+}
+
+/* ── Related questions ── */
+.aa-related {
+	margin-top: 3rem;
+}
+
+/* ── Section overview ── */
+.aa-overview section + section {
+	margin-top: 2rem;
+}
+.aa-overview h2 {
+	font-family: var(--aa-font-read);
+	font-size: var(--sl-text-2xl);
+	margin-bottom: 0.5rem;
+}
+.aa-overview h3 {
+	font-size: var(--sl-text-lg);
+	color: var(--sl-color-gray-2);
+	margin: 1.25rem 0 0.4rem;
+}
+.aa-overview ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	border-top: 1px solid var(--sl-color-gray-5);
+}
+.aa-overview li {
+	padding: 0.6rem 0;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+}
+.aa-overview li a {
+	font-family: var(--aa-font-read);
+	font-size: 1.08rem;
+	font-weight: 600;
+	color: var(--sl-color-white);
+	text-decoration: none;
+}
+.aa-overview li a:hover {
+	color: var(--sl-color-accent-high);
+}
+.aa-overview__q {
+	display: block;
+	margin-top: 0.15rem;
+	font-size: var(--sl-text-sm);
+	font-style: italic;
+	color: var(--sl-color-gray-3);
+}
+
+/* ── Home page ── */
+.aa-search {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	width: 100%;
+	max-width: 40rem;
+	margin: 0 auto 2.5rem;
+	padding: 0.9rem 1.2rem;
+	border: 1px solid var(--sl-color-gray-4);
+	border-radius: 0.6rem;
+	background: var(--sl-color-gray-6);
+	color: var(--sl-color-gray-2);
+	font: inherit;
+	font-size: var(--sl-text-lg);
+	cursor: pointer;
+}
+.aa-search:hover {
+	border-color: var(--sl-color-accent);
+}
+.aa-search span {
+	flex: 1;
+	text-align: start;
+}
+.aa-search kbd {
+	font-size: var(--sl-text-xs);
+	border: 1px solid var(--sl-color-gray-4);
+	border-radius: 0.25rem;
+	padding: 0.1rem 0.4rem;
+}
+.aa-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	gap: 1rem;
+}
+.aa-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	padding: 1.25rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.6rem;
+	background: var(--sl-color-gray-6);
+	text-decoration: none;
+	color: var(--sl-color-gray-2);
+	transition: border-color 0.15s, transform 0.15s;
+}
+.aa-card:hover {
+	border-color: var(--sl-color-accent);
+	transform: translateY(-2px);
+}
+.aa-card__title {
+	font-family: var(--aa-font-read);
+	font-size: var(--sl-text-xl);
+	font-weight: 650;
+	color: var(--sl-color-white);
+}
+.aa-card__intro {
+	flex: 1;
+	font-size: var(--sl-text-sm);
+	line-height: 1.55;
+}
+.aa-card__count {
+	font-size: var(--sl-text-xs);
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--sl-color-accent-high);
+}
+
+/* ── Quick answers, glossary, bibliography ── */
+.aa-quick section + section {
+	margin-top: 2.5rem;
+}
+.aa-quick h2 {
+	font-family: var(--aa-font-read);
+}
+.aa-quick dl > div,
+.aa-glossary > div {
+	padding: 0.75rem 0;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+}
+.aa-quick dt a,
+.aa-glossary dt {
+	font-family: var(--aa-font-read);
+	font-weight: 650;
+	font-size: 1.05rem;
+}
+.aa-quick dd,
+.aa-glossary dd {
+	margin: 0.25rem 0 0;
+	color: var(--sl-color-gray-2);
+}
+.aa-glossary__where {
+	display: block;
+	margin-top: 0.3rem;
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-3);
+}
+.aa-empty {
+	color: var(--sl-color-gray-3);
+	font-style: italic;
+}
+.aa-bibliography {
+	list-style: none;
+	padding: 0;
+	font-family: var(--aa-font-read);
+}
+.aa-bibliography li {
+	padding-inline-start: 2em;
+	text-indent: -2em;
+	margin-bottom: 0.6rem;
+	overflow-wrap: anywhere;
+}

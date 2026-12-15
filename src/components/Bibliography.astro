@@ -1,0 +1,18 @@
+---
+// The full bibliography, generated from src/data/bibliography.yaml.
+import { loadBibliography, bibEntry, segmentsToHtml, sortKey } from '../lib/bibliography.mjs';
+
+const entries = Object.entries(loadBibliography())
+	.map(([key, e]: [string, any]) => ({ key, e, html: segmentsToHtml(bibEntry(e)) }))
+	.sort((a, b) => sortKey(a.e).localeCompare(sortKey(b.e)));
+---
+
+<ol class="aa-bibliography not-content">
+	{
+		entries.map(({ key, e, html }) => (
+			<li id={`bib-${key}`} data-review={e.review ? '' : undefined}>
+				<Fragment set:html={html} />
+			</li>
+		))
+	}
+</ol>

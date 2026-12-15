@@ -1,0 +1,47 @@
+---
+// Every article's short answer, grouped by section. Optional `section` limits the list.
+import { sections } from '../navigation.mjs';
+import { getPages, below, byOrder, hrefOf } from '../lib/pages';
+
+interface Props {
+	section?: string;
+	/** "answer" (default) lists short answers; "question" lists the questions to ask. */
+	field?: 'answer' | 'question';
+}
+const { section, field = 'answer' } = Astro.props;
+const locale = Astro.locals.starlightRoute.locale ?? 'en';
+const t = Astro.locals.t;
+const pages = await getPages(locale);
+const label = (l: { en: string; nl?: string }) => (l as Record<string, string>)[locale] ?? l.en;
+
+const groups = sections
+	.filter((s) => (section ? s.dir === section : true))
+	.map((s) => ({
+		title: label(s.label),
+		items: below(pages, s.dir)
+			.filter((e) => e.data[field])
+			.sort(byOrder),
+	}))
+	.filter((g) => g.items.length);
+---
+
+<div class="aa-quick not-content">
+	{groups.length === 0 && <p class="aa-empty">{t('aa.quickAnswersEmpty')}</p>}
+	{
+		groups.map((g) => (
+			<section>
+				{!section && <h2>{g.title}</h2>}
+				<dl>
+					{g.items.map((e) => (
+						<div>
+							<dt>
+								<a href={hrefOf(e, locale)}>{field === 'question' ? e.data.question : e.data.title}</a>
+							</dt>
+							<dd>{field === 'question' ? e.data.title : e.data.answer}</dd>
+						</div>
+					))}
+				</dl>
+			</section>
+		))
+	}
+</div>

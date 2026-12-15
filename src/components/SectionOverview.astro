@@ -1,0 +1,51 @@
+---
+// Lists every group and article in a section, with the question each article answers.
+// Usage in an .mdx page: <SectionOverview section="answering-objections" />
+import { getSection } from '../navigation.mjs';
+import { getPages, inFolder, hrefOf, type Doc } from '../lib/pages';
+
+interface Props {
+	section: string;
+}
+const locale = Astro.locals.starlightRoute.locale ?? 'en';
+const section = getSection(Astro.props.section);
+if (!section) throw new Error(`Unknown section "${Astro.props.section}" (see src/navigation.mjs)`);
+const pages = await getPages(locale);
+const label = (l: { en: string; nl?: string }) => (l as Record<string, string>)[locale] ?? l.en;
+
+type Block = { title?: string; depth: number; items: Doc[] };
+const blocks: Block[] = [];
+const loose = (section.pages ?? [])
+	.map((slug: string) => pages.find((p) => p.id.endsWith(`/${section.dir}/${slug}`)))
+	.filter(Boolean) as Doc[];
+if (loose.length) blocks.push({ depth: 2, items: loose });
+const walk = (base: string, groups: any[], depth: number) => {
+	for (const g of groups) {
+		const dir = `${base}/${g.dir}`;
+		blocks.push({ title: label(g.label), depth, items: inFolder(pages, dir) });
+		if (g.groups) walk(dir, g.groups, depth + 1);
+	}
+};
+walk(section.dir, section.groups, 2);
+if (!section.groups.length) blocks.push({ depth: 2, items: inFolder(pages, section.dir).filter((p) => !p.id.endsWith('/index')) });
+---
+
+<div class="aa-overview not-content">
+	{
+		blocks.map((b) => (
+			<section>
+				{b.title && (b.depth === 2 ? <h2>{b.title}</h2> : <h3>{b.title}</h3>)}
+				{b.items.length > 0 && (
+					<ul>
+						{b.items.map((e) => (
+							<li>
+								<a href={hrefOf(e, locale)}>{e.data.title}</a>
+								{e.data.question && e.data.question !== e.data.title && <span class="aa-overview__q">{e.data.question}</span>}
+							</li>
+						))}
+					</ul>
+				)}
+			</section>
+		))
+	}
+</div>

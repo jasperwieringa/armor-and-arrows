@@ -1,0 +1,81 @@
+/* Armor and Arrows – theme.
+   Warm parchment and bronze, taken from the logo. Serif for reading, sans-serif for navigation. */
+
+:root {
+	--sl-font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--aa-font-read: 'Source Serif 4 Variable', 'Noto Naskh Arabic Variable', 'Noto Serif Hebrew Variable', Georgia, 'Times New Roman', serif;
+	--aa-font-sacred: 'Source Serif 4 Variable', 'Noto Naskh Arabic Variable', 'Noto Serif Hebrew Variable', Georgia, serif;
+
+	--sl-text-h1: 2.25rem;
+	--sl-text-h2: 1.65rem;
+	--sl-text-h3: 1.3rem;
+	--sl-text-h4: 1.1rem;
+	--sl-content-width: 46rem;
+
+	/* Dark theme (Starlight's default) */
+	--sl-color-accent-low: #3b2416;
+	--sl-color-accent: #c77d45;
+	--sl-color-accent-high: #f2d2b6;
+	--sl-color-white: #faf5ee;
+	--sl-color-gray-1: #ece3d6;
+	--sl-color-gray-2: #cbbca8;
+	--sl-color-gray-3: #9d8b75;
+	--sl-color-gray-4: #64574a;
+	--sl-color-gray-5: #40372d;
+	--sl-color-gray-6: #2b241e;
+	--sl-color-black: #1b1713;
+
+	/* Source types */
+	--aa-bible: #e08f97;
+	--aa-quran: #80c7a3;
+	--aa-hadith: #d6bf6c;
+	--aa-tafsir: #c9a6dc;
+	--aa-source: #9fb7d6;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #f5e2d2;
+	--sl-color-accent: #9a4e1c;
+	--sl-color-accent-high: #4e2a11;
+	--sl-color-white: #1d1814;
+	--sl-color-gray-1: #2d261f;
+	--sl-color-gray-2: #4a4037;
+	--sl-color-gray-3: #776a5b;
+	--sl-color-gray-4: #a99a87;
+	--sl-color-gray-5: #d8cdbd;
+	--sl-color-gray-6: #eee7dc;
+	--sl-color-gray-7: #f6f1e9;
+	--sl-color-black: #fcfaf6;
+
+	--aa-bible: #8c2f39;
+	--aa-quran: #2c6a4d;
+	--aa-hadith: #7a6418;
+	--aa-tafsir: #6b4680;
+	--aa-source: #3f5a7c;
+}
+
+/* Header: a little more presence for the site title. */
+.site-title {
+	font-family: var(--aa-font-read);
+	font-weight: 600;
+	letter-spacing: 0.01em;
+}
+.site-title img {
+	height: 2.4rem;
+}
+
+/* Sidebar: section headings stand out from group headings. */
+.sidebar-content > ul > li > details > summary .group-label > span {
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+	color: var(--sl-color-accent-high);
+}
+
+/* Page title in the reading font. */
+h1#_top {
+	font-family: var(--aa-font-read);
+	font-weight: 650;
+	line-height: 1.2;
+}

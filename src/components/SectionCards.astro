@@ -1,0 +1,30 @@
+---
+// Cards for every section, used on the home page.
+import { sections } from '../navigation.mjs';
+import { getPages, below } from '../lib/pages';
+
+const locale = Astro.locals.starlightRoute.locale ?? 'en';
+const t = Astro.locals.t;
+const pages = await getPages(locale);
+const label = (l: { en: string; nl?: string } | undefined) => (l ? ((l as Record<string, string>)[locale] ?? l.en) : '');
+const cards = sections
+	.filter((s) => s.dir !== 'start-here')
+	.map((s) => ({
+		title: label(s.label),
+		intro: label(s.intro),
+		href: `/${locale}/${s.dir}/`,
+		count: below(pages, s.dir).length,
+	}));
+---
+
+<div class="aa-cards not-content">
+	{
+		cards.map((c) => (
+			<a class="aa-card" href={c.href}>
+				<span class="aa-card__title">{c.title}</span>
+				<span class="aa-card__intro">{c.intro}</span>
+				<span class="aa-card__count">{t('aa.pageCount', { count: c.count })}</span>
+			</a>
+		))
+	}
+</div>

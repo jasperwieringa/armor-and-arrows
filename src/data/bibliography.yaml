@@ -1,0 +1,785 @@
+# Bibliography – the single source of truth for citations.
+# Cite in a page with [@key] or [@key, locator], e.g. [@bukhari, 4] or [@ehrman-2005, 89].
+# Entry types and fields are documented in .claude/skills/write-article/references/citations.md.
+#
+# Entries marked `review: true` were converted automatically from the old Sources.md
+# (APA-like text kept in `apa`). Restructure them into a proper type, then remove
+# `review` and `apa`.
+
+abu-hayyan-al-andalusi-1993:
+  type: legacy
+  author: Abū Ḥayyān al-Andalusī,AD Y.
+  year: "1993"
+  original: 1344AD
+  title: Al-Baḥr al-muḥīṭ
+  details: (Vol. 3, p. 501). Dār al-Fikr. (Original work published ca. 1344)
+  url: https://quran-tafsir.net/hayyan/sura5-aya47.html
+  review: true
+  apa: Abū Ḥayyān al-Andalusī,AD Y. [1344AD]. (1993). _Al-Baḥr al-muḥīṭ_ (Vol. 3, p. 501). Dār al-Fikr. (Original work published ca. 1344). Retrieved from https://quran-tafsir.net/hayyan/sura5-aya47.html
+abudawud:
+  type: collection
+  title: Sunan Abi Dawud
+  url: https://sunnah.com/abudawud
+  urlTemplate: https://sunnah.com/abudawud:{locator}
+  locatorLabel: no.
+adab:
+  type: collection
+  title: Al-Adab al-Mufrad
+  url: https://sunnah.com/adab
+  urlTemplate: https://sunnah.com/adab:{locator}
+  locatorLabel: no.
+al-jalalayn-nd:
+  type: legacy
+  author: Al-Jalalayn
+  year: n.d.
+  title: Tafsir of Al-Jalalayn
+  details: (Surah 10, Ayah 16)
+  url: https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=74&tSoraNo=10&tAyahNo=16&tDisplay=yes&UserProfile=0&LanguageId=2
+  review: true
+  apa: Al-Jalalayn. (n.d.). Tafsir of Al-Jalalayn (Surah 10, Ayah 16). Retrieved from https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=74&tSoraNo=10&tAyahNo=16&tDisplay=yes&UserProfile=0&LanguageId=2
+al-jassas-1994:
+  type: legacy
+  author: Al-Jaṣṣāṣ, A. b. ʿAlī
+  year: "1994"
+  original: 981AD
+  title: Aḥkām al-Qurʾān
+  details: (M. Ṣ. al-Qumḥāwī, Ed.; Vol. 2, pp. 548-549). Dār al-Kutub al-ʿIlmiyya
+  review: true
+  apa: Al-Jaṣṣāṣ, A. b. ʿAlī. [981AD]. (1994). _Aḥkām al-Qurʾān_ (M. Ṣ. al-Qumḥāwī, Ed.; Vol. 2, pp. 548-549). Dār al-Kutub al-ʿIlmiyya.
+al-kalbi-2020:
+  type: legacy
+  author: Al-Kalbī, M. b. al-Sāʾib
+  year: "2020"
+  original: 763AD
+  title: Asbāb al-nuzūl
+  details: (M. al-Faḥḥāl, Ed.; p. 118). Dār al-Kutub al-ʿIlmiyya
+  url: https://quranpedia.net/fatwa/1229
+  review: true
+  apa: Al-Kalbī, M. b. al-Sāʾib. [763AD]. (2020). _Asbāb al-nuzūl_ (M. al-Faḥḥāl, Ed.; p. 118). Dār al-Kutub al-ʿIlmiyya. https://quranpedia.net/fatwa/1229
+al-mahalli-1999:
+  type: legacy
+  author: Al-Maḥallī, J., & al-Suyūṭī, J.
+  year: "1999"
+  original: 1459AD
+  title: Tafsīr al-Jalālayn
+  details: (Vol. 1, p. 262). Dār al-Ḥadīth
+  url: https://www.greattafsirs.com/Tafsir_Library.aspx?SoraNo=5&AyahNo=48
+  review: true
+  apa: Al-Maḥallī, J., & al-Suyūṭī, J. [1459AD]. (1999). _Tafsīr al-Jalālayn_ (Vol. 1, p. 262). Dār al-Ḥadīth. Retrieved from https://www.greattafsirs.com/Tafsir_Library.aspx?SoraNo=5&AyahNo=48
+al-maturidi-2005:
+  type: legacy
+  author: Al-Māturīdī, A. M.
+  year: "2005"
+  original: 944AD
+  title: Taʾwīlāt Ahl al-Sunna
+  details: (M. B. ʿAwwān & ʿA. M. ʿUmar, Eds.; Vol. 3, p. 438). Dār al-Kutub al-ʿIlmiyya. (Original work ca. 10th c.)
+  review: true
+  apa: Al-Māturīdī, A. M. [944AD]. (2005). _Taʾwīlāt Ahl al-Sunna_ (M. B. ʿAwwān & ʿA. M. ʿUmar, Eds.; Vol. 3, p. 438). Dār al-Kutub al-ʿIlmiyya. (Original work ca. 10th c.)
+al-qurtubi-1964:
+  type: legacy
+  author: Al-Qurtubī, M. A.
+  year: "1964"
+  original: 1273AD
+  title: Al-jāmiʿ li-aḥkām al-Qurʾān
+  details: (Vol. 6, p. 219). al-Kutub al-Miṣriyya. (Original work published ca. 1273)
+  url: https://quran-tafsir.net/qortoby/sura5-aya47.html
+  review: true
+  apa: Al-Qurtubī, M. A. [1273AD]. (1964). _Al-jāmiʿ li-aḥkām al-Qurʾān_ (Vol. 6, p. 219). al-Kutub al-Miṣriyya. (Original work published ca. 1273). Retrieved from https://quran-tafsir.net/qortoby/sura5-aya47.html
+al-razi-1990:
+  type: legacy
+  author: Al-Rāzī, F.
+  year: "1990"
+  original: 1209AD
+  title: Mafātīḥ al-ghayb (al-Tafsīr al-kabīr)
+  details: (Vol. 12, p. 15). Dār al-Kutub al-Miṣriyya
+  url: https://quran-tafsir.net/alrazy/5/48
+  review: true
+  apa: Al-Rāzī, F. [1209AD]. (1990). _Mafātīḥ al-ghayb (al-Tafsīr al-kabīr)_ (Vol. 12, p. 15). Dār al-Kutub al-Miṣriyya. Retrieved from https://quran-tafsir.net/alrazy/5/48
+al-shahrastani-1846:
+  type: legacy
+  author: Al-Shahrastānī, M. ibn ʿA. K.
+  year: "1846"
+  original: 1153AD
+  title: "Kitāb al-milal wa-al-niḥal: Book of religious and philosophical sects"
+  details: (W. Cureton, Ed.). Society for the Publication of Oriental Texts
+  url: https://archive.org/details/kitbalmilalwaal00curegoog
+  review: true
+  apa: "Al-Shahrastānī, M. ibn ʿA. K. [1153AD]. (1846). _Kitāb al-milal wa-al-niḥal: Book of religious and philosophical sects_ (W. Cureton, Ed.). Society for the Publication of Oriental Texts. Retrieved from https://archive.org/details/kitbalmilalwaal00curegoog"
+al-shawkani-2015:
+  type: legacy
+  author: Al-Shawkānī, M. b. ʿAlī
+  year: "2015"
+  original: 1834AD
+  title: "Fath al-Qadīr: al-jāmiʿ bayna fannay al-riwāya wa-l-dirāya"
+  details: (2nd ed., Vol. 1, p. 159). Dār al-Ḥadīth
+  review: true
+  apa: "Al-Shawkānī, M. b. ʿAlī. [1834AD]. (2015). _Fath al-Qadīr: al-jāmiʿ bayna fannay al-riwāya wa-l-dirāya_ (2nd ed., Vol. 1, p. 159). Dār al-Ḥadīth."
+al-suyuti-2008:
+  type: legacy
+  author: Al-Suyūṭī, J. al-D.
+  year: "2008"
+  title: (Original work published ca. 1505)
+  details: Al-Itqān fī ʿUlūm al-Qurʾān (M. A. al-Dhahab, Ed., Vol. 1, p. 524). Dār al-Maʿrifah
+  review: true
+  apa: Al-Suyūṭī, J. al-D. (2008). Al-Itqān fī ʿUlūm al-Qurʾān (M. A. al-Dhahab, Ed., Vol. 1, p. 524). Dār al-Maʿrifah. _(Original work published ca. 1505)_
+al-tabari-2001:
+  type: legacy
+  author: Al-Ṭabarī, M. b. Jarīr
+  year: "2001"
+  original: 923AD
+  title: Jāmiʿ al-bayān
+  details: (A. M. al-Turkī, Ed.; Vol. 8, p. 534). Dār Hajr. )
+  url: https://tafsir.app/tabari/4/46
+  review: true
+  apa: Al-Ṭabarī, M. b. Jarīr. [923AD]. (2001). _Jāmiʿ al-bayān_ (A. M. al-Turkī, Ed.; Vol. 8, p. 534). Dār Hajr. Retrieved from https://tafsir.app/tabari/4/46)
+al-tabari-2001-2:
+  type: legacy
+  author: Al-Ṭabarī, A. J.
+  year: "2001"
+  original: 923AD
+  title: Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān
+  details: (ʿA. b. ʿA. al-Turkī, Ed.; Vol. 10, pp. 375-376). Dār Hajr. (Original work published ca. 923)
+  url: https://tafsir.app/tabari/5/47
+  review: true
+  apa: Al-Ṭabarī, A. J. [923AD]. (2001). _Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān_ (ʿA. b. ʿA. al-Turkī, Ed.; Vol. 10, pp. 375-376). Dār Hajr. (Original work published ca. 923). Retrieved from https://tafsir.app/tabari/5/47
+al-tabari-2001-3:
+  type: legacy
+  author: Al-Ṭabarī, M. b. Jarīr
+  year: "2001"
+  title: Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān
+  details: "(ʿA. b. ʿA. al-Turkī, Ed., Vol. 1, on Q 2:42, reports nos. 832-833). Cairo: Dār Hajr"
+  url: https://tafsir.app/tabari/2/42
+  review: true
+  apa: "Al-Ṭabarī, M. b. Jarīr. (2001). Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (ʿA. b. ʿA. al-Turkī, Ed., Vol. 1, on Q 2:42, reports nos. 832-833). Cairo: Dār Hajr. Retrieved from https://tafsir.app/tabari/2/42"
+al-tabari-2001-4:
+  type: legacy
+  author: Al-Ṭabarī, M. b. Jarīr
+  year: "2001"
+  title: Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān
+  details: "(ʿA. b. ʿA. al-Turkī, Ed., Vol. 2, on Q 2:75, reports nos. 1333-1334). Cairo: Dār Hajr"
+  url: https://tafsir.app/tabari/2/75
+  review: true
+  apa: "Al-Ṭabarī, M. b. Jarīr. (2001). Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (ʿA. b. ʿA. al-Turkī, Ed., Vol. 2, on Q 2:75, reports nos. 1333-1334). Cairo: Dār Hajr. Retrieved from https://tafsir.app/tabari/2/75"
+al-tabari-2001-5:
+  type: legacy
+  author: Al-Ṭabarī, M. b. Jarīr
+  year: "2001"
+  title: Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān
+  details: "(ʿA. b. ʿA. al-Turkī, Ed., Vol. 2, on Q 2:79, reports nos. 1394-1395). Cairo: Dār Hajr"
+  url: https://islamweb.net/ar/library/content/50/266/
+  review: true
+  apa: "Al-Ṭabarī, M. b. Jarīr. (2001). Jāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān (ʿA. b. ʿA. al-Turkī, Ed., Vol. 2, on Q 2:79, reports nos. 1394-1395). Cairo: Dār Hajr. Retrieved from https://islamweb.net/ar/library/content/50/266/"
+al-tabari-nd:
+  type: legacy
+  author: Al-Tabari
+  year: n.d.
+  title: The History of al-Tabari
+  details: (Vol. 6, p. 108). _(Original work compiled ca. 915AD)_
+  url: https://archive.org/details/tabarivolume06/page/n155/mode/2up
+  review: true
+  apa: Al-Tabari. (n.d.). _The History of al-Tabari_ (Vol. 6, p. 108). Retrieved from https://archive.org/details/tabarivolume06/page/n155/mode/2up _(Original work compiled ca. 915AD)_
+al-thalabi-nd:
+  type: legacy
+  author: Al-Thaʿlabī, A. ibn Muḥammad
+  year: n.d.
+  title: al-Kashf wa-l-bayān ʿan tafsīr al-Qurʾān
+  details: (on Q 2:75)
+  url: https://www.greattafsirs.com/Tafsir_Library.aspx?LanguageID=2&SoraNo=2&AyahNo=75&TafsirNo=73
+  review: true
+  apa: Al-Thaʿlabī, A. ibn Muḥammad. (n.d.). al-Kashf wa-l-bayān ʿan tafsīr al-Qurʾān (on Q 2:75). Retrieved from https://www.greattafsirs.com/Tafsir_Library.aspx?LanguageID=2&SoraNo=2&AyahNo=75&TafsirNo=73
+altikulac-2007:
+  type: legacy
+  author: Altıkulaç, T.
+  year: "2007"
+  title: "Al-Mushaf al-Sharif attributed to Caliph ‘Uthman: A palaeographic study"
+  details: (2nd ed.). Research Centre for Islamic History, Art and Culture (IRCICA)
+  review: true
+  apa: "Altıkulaç, T. (2007). Al-Mushaf al-Sharif attributed to Caliph ‘Uthman: A palaeographic study (2nd ed.). Research Centre for Islamic History, Art and Culture (IRCICA)."
+ayoub-1986:
+  type: legacy
+  author: Ayoub, M.
+  year: "1986"
+  title: ‘Uzayr in the Qurʾān and Muslim tradition
+  details: In W. M. Brinner & S. D. Ricks (Eds.), Studies in Islamic and Judaic traditions (pp. 3-18). Scholars Press
+  review: true
+  apa: Ayoub, M. (1986). ‘Uzayr in the Qurʾān and Muslim tradition. In W. M. Brinner & S. D. Ricks (Eds.), Studies in Islamic and Judaic traditions (pp. 3-18). Scholars Press.
+baghawi:
+  type: collection
+  title: Tafsir al-Baghawi
+  urlTemplate: https://quran.com/{locator}/tafsirs/ar-tafsir-al-baghawi
+  locatorLabel: on Surah
+bible-hub-nd:
+  type: legacy
+  author: Bible Hub
+  year: n.d.
+  title: Why does Ahaziah's age differ in the Bible?
+  url: https://biblehub.com/q/why_does_ahaziah's_age_differ_in_the_bible.htm#:~:text=Proposed%20Resolutions-,1.,twenty%2Dtwo%20at%20his%20ascension
+  review: true
+  apa: Bible Hub. (n.d.). _Why does Ahaziah's age differ in the Bible?_ Retrieved from https://biblehub.com/q/why_does_ahaziah's_age_differ_in_the_bible.htm#:~:text=Proposed%20Resolutions-,1.,twenty%2Dtwo%20at%20his%20ascension.
+biblical-studies-2014:
+  type: legacy
+  author: Biblical Studies | אמונה בישוע
+  year: 2014, November 16
+  title: The Dream Stele written by Amenhotep II’s son Thutmose IV expresses that he dreamed he would be pharaoh, a position he never expected to have
+  url: https://adiakrisis.wordpress.com/tag/amenhotep-ii
+  review: true
+  apa: Biblical Studies | אמונה בישוע. (2014, November 16). _The Dream Stele written by Amenhotep II’s son Thutmose IV expresses that he dreamed he would be pharaoh, a position he never expected to have_. Retrieved July 2, 2025, from https://adiakrisis.wordpress.com/tag/amenhotep-ii
+brown-1994:
+  type: legacy
+  author: Brown, M. P.
+  year: "1994"
+  title: "Understanding illuminated manuscripts: A guide to technical terms"
+  details: J. Paul Getty Museum
+  review: true
+  apa: "Brown, M. P. (1994). Understanding illuminated manuscripts: A guide to technical terms. J. Paul Getty Museum."
+bukhari:
+  type: collection
+  title: Sahih al-Bukhari
+  url: https://sunnah.com/bukhari
+  urlTemplate: https://sunnah.com/bukhari:{locator}
+  locatorLabel: no.
+carra-de-vaux-1927:
+  type: legacy
+  author: Carra de Vaux, B.
+  year: "1927"
+  title: Encyclopaedia of Islam
+  details: Injīl. In M. Th. Houtsma, A. J. Wensinck, T. W. Arnold, W. Heffening, & E. Lévi-Provençal (Eds.), (1st ed., Vol. 2, p. 502). Brill
+  review: true
+  apa: Carra de Vaux, B. (1927). Injīl. In M. Th. Houtsma, A. J. Wensinck, T. W. Arnold, W. Heffening, & E. Lévi-Provençal (Eds.), _Encyclopaedia of Islam_ (1st ed., Vol. 2, p. 502). Brill.
+clement-of-alexandria-nd:
+  type: legacy
+  author: Clement of Alexandria
+  year: n.d.
+  title: Comments on the First Epistle of Peter
+  details: (as quoted in _Fragments from the Latin Translation of Cassiodorus_). In A. Roberts & J. Donaldson (Trans.), _Ante-Nicene Fathers_ (Vol. 2). Christian Literature Publishing Co
+  url: https://www.newadvent.org/fathers/0211.htm
+  review: true
+  apa: Clement of Alexandria. (n.d.). _Comments on the First Epistle of Peter_ (as quoted in _Fragments from the Latin Translation of Cassiodorus_). In A. Roberts & J. Donaldson (Trans.), _Ante-Nicene Fathers_ (Vol. 2). Christian Literature Publishing Co. Retrieved from https://www.newadvent.org/fathers/0211.htm
+clement-of-rome-nd:
+  type: legacy
+  author: Clement of Rome
+  year: n.d.
+  title: First epistle to the Corinthians
+  details: (J. B. Lightfoot, Trans.). Early Christian Writings
+  url: http://www.earlychristianwritings.com/text/1clement-hoole.html
+  review: true
+  apa: Clement of Rome. (n.d.). *First epistle to the Corinthians* (J. B. Lightfoot, Trans.). Early Christian Writings. http://www.earlychristianwritings.com/text/1clement-hoole.html
+deroche-2009:
+  type: legacy
+  author: Déroche, F.
+  year: "2009"
+  title: "La transmission écrite du Coran dans les débuts de l'islam: Le codex Parisino-petropolitanus"
+  details: Brill
+  review: true
+  apa: "Déroche, F. (2009). _La transmission écrite du Coran dans les débuts de l'islam: Le codex Parisino-petropolitanus_. Brill."
+di-matteo-1922:
+  type: legacy
+  author: Di Matteo, I.
+  year: "1922"
+  title: Il "Taḥrīf" od alterazione della Bibbia secondo i musulmani
+  details: _Bessarione_, _38_, 64-111, 223-260
+  url: https://directionjournal.org/45/1/qurans-respectful-view-of-bible.html
+  review: true
+  apa: Di Matteo, I. (1922). _Il "Taḥrīf" od alterazione della Bibbia secondo i musulmani_. _Bessarione_, _38_, 64-111, 223-260. https://directionjournal.org/45/1/qurans-respectful-view-of-bible.html
+dio-nd:
+  type: legacy
+  author: Dio, C.
+  year: n.d.
+  title: Roman History
+  details: (Book 65). In Loeb Classical Library (A. D. Godley, Trans.)
+  url: https://penelope.uchicago.edu/thayer/e/roman/texts/cassius_dio/65*.html
+  review: true
+  apa: Dio, C. (n.d.). Roman History (Book 65). In Loeb Classical Library (A. D. Godley, Trans.). Retrieved from https://penelope.uchicago.edu/thayer/e/roman/texts/cassius_dio/65*.html
+edwards-1986:
+  type: legacy
+  author: Edwards, W. D., Gabel, W. J., & Hosmer, F. E.
+  year: "1986"
+  title: On the physical death of Jesus Christ
+  details: Journal of the American Medical Association, 255(11), 1455-1463
+  url: http://www.biblebasedmedicine.com/uploads/1/6/0/7/16073384/on_the_physical_death_of_jesus_christ.pdf
+  review: true
+  apa: Edwards, W. D., Gabel, W. J., & Hosmer, F. E. (1986). On the physical death of Jesus Christ. Journal of the American Medical Association, 255(11), 1455-1463. http://www.biblebasedmedicine.com/uploads/1/6/0/7/16073384/on_the_physical_death_of_jesus_christ.pdf
+egypt-museum-2023:
+  type: legacy
+  author: Egypt Museum
+  year: 2023, January
+  title: Sphinx head of Amenhotep II
+  details: Egypt-Museum.com
+  url: https://egypt-museum.com/sphinx-head-of-amenhotep-ii/
+  review: true
+  apa: Egypt Museum. (2023, January). _Sphinx head of Amenhotep II_. Egypt-Museum.com. Retrieved July 2, 2025, from https://egypt-museum.com/sphinx-head-of-amenhotep-ii/
+ehrman-2005:
+  type: legacy
+  author: Ehrman, B. D.
+  year: "2005"
+  title: "Misquoting Jesus: The story behind who changed the Bible and why"
+  details: HarperSanFrancisco
+  review: true
+  apa: "Ehrman, B. D. (2005). *Misquoting Jesus: The story behind who changed the Bible and why*. HarperSanFrancisco."
+ehrman-nd:
+  type: legacy
+  author: Ehrman, B. D.
+  year: n.d.
+  title: "Q source hypothesis: The lost gospel of Q behind Matthew and Luke"
+  details: Bart Ehrman Blog. Retrieved July 6, 2025, from
+  url: https://www.bartehrman.com/q-source-hypothesis/
+  review: true
+  apa: "Ehrman, B. D. (n.d.). Q source hypothesis: The lost gospel of Q behind Matthew and Luke. Bart Ehrman Blog. Retrieved July 6, 2025, from https://www.bartehrman.com/q-source-hypothesis/"
+eusebius-of-caesarea-325:
+  type: legacy
+  author: Eusebius of Caesarea
+  year: 325AD
+  title: Ecclesiastical History
+  details: (Book III, Chapters 39.15-16; G. A. Williamson, Trans.). In _Nicene and Post-Nicene Fathers_, Series II (Vol. 1). Christian Literature Publishing Co. (Original work published 325AD)
+  url: https://topostext.org/work/732
+  review: true
+  apa: Eusebius of Caesarea. (325AD). _Ecclesiastical History_ (Book III, Chapters 39.15-16; G. A. Williamson, Trans.). In _Nicene and Post-Nicene Fathers_, Series II (Vol. 1). Christian Literature Publishing Co. (Original work published 325AD). Retrieved from https://topostext.org/work/732
+evangel-bible-2023:
+  type: legacy
+  author: Evangel Bible
+  year: 2023, March 9
+  title: The Dead Sea Scrolls and Old Testament reliability
+  url: https://thebible.evangel.site/2023/03/09/the-dead-sea-scrolls-and-old-testament-reliability/
+  review: true
+  apa: Evangel Bible. (2023, March 9). _The Dead Sea Scrolls and Old Testament reliability_. Retrieved from https://thebible.evangel.site/2023/03/09/the-dead-sea-scrolls-and-old-testament-reliability/
+gathercole-2018:
+  type: article
+  author: Gathercole, Simon J.
+  title: The Alleged Anonymity of the Canonical Gospels
+  container: Journal of Theological Studies
+  volume: 69
+  issue: 2
+  year: 2018
+  pages: 447–76
+  doi: 10.1093/jts/fly059
+hilali-2017:
+  type: legacy
+  author: Hilali, A.
+  year: "2017"
+  title: "The Sanaa palimpsest: The transmission of the Qur’an in the first centuries AH"
+  details: Oxford University Press
+  review: true
+  apa: "Hilali, A. (2017). _The Sanaa palimpsest: The transmission of the Qur’an in the first centuries AH_. Oxford University Press."
+ibn-abbas-nd:
+  type: legacy
+  author: Ibn Abbas
+  year: n.d.
+  title: Tafsir of Surah 18:86
+  url: https://quranx.com/Tafsirs/18.86
+  review: true
+  apa: Ibn Abbas. (n.d.). _Tafsir of Surah 18:86_. Retrieved from https://quranx.com/Tafsirs/18.86
+ibn-abi-dawud-al-sijistani-1936:
+  type: legacy
+  author: Ibn Abī Dāwūd al-Sijistānī, ʿAbdallāh ibn Sulaymān
+  year: "1936"
+  title: Kitāb al-Maṣāḥif
+  details: (A. Jeffery, Ed., p.23). Brill
+  review: true
+  apa: Ibn Abī Dāwūd al-Sijistānī, ʿAbdallāh ibn Sulaymān. (1936). Kitāb al-Maṣāḥif (A. Jeffery, Ed., p.23). Brill.
+ibn-abi-dawud-al-sijistani-1936-2:
+  type: legacy
+  author: Ibn Abī Dāwūd al-Sijistānī, ʿAbdallāh ibn Sulaymān
+  year: "1936"
+  title: Kitāb al-Maṣāḥif
+  details: (A. Jeffery, Ed., p. 117). Brill
+  review: true
+  apa: Ibn Abī Dāwūd al-Sijistānī, ʿAbdallāh ibn Sulaymān. (1936). Kitāb al-Maṣāḥif (A. Jeffery, Ed., p. 117). Brill.
+ibn-abi-yala-nd:
+  type: legacy
+  author: Ibn Abi Ya'la
+  year: n.d.
+  title: Tabaqat al-Hanabilah
+  details: (Vol. 2, p. 59)
+  url: https://answeringislamblog.wordpress.com/2022/06/18/muhammads-god-a-young-curly-haired-beardless-boy/
+  review: true
+  apa: Ibn Abi Ya'la. (n.d.). Tabaqat al-Hanabilah (Vol. 2, p. 59). Retrieved from https://answeringislamblog.wordpress.com/2022/06/18/muhammads-god-a-young-curly-haired-beardless-boy/
+ibn-ishaq-nd:
+  type: legacy
+  author: Ibn Ishaq
+  year: n.d.
+  title: The Life of Muhammad
+  details: (A. Guillaume, Trans., ¶150, p. 103-104). _(Original work published ca. 770AD)_
+  url: https://archive.org/details/TheLifeOfMohammedGuillaume/page/n75
+  review: true
+  apa: Ibn Ishaq. (n.d.). _The Life of Muhammad_ (A. Guillaume, Trans., ¶150, p. 103-104). Retrieved from https://archive.org/details/TheLifeOfMohammedGuillaume/page/n75 _(Original work published ca. 770AD)_
+ibn-ishaq-nd-2:
+  type: legacy
+  author: Ibn Ishaq
+  year: n.d.
+  title: The Life of Muhammad
+  details: (A. Guillaume, Trans., ¶153, p. 106). _(Original work published ca. 770AD)_
+  url: https://archive.org/details/TheLifeOfMohammedGuillaume/page/n76
+  review: true
+  apa: Ibn Ishaq. (n.d.). _The Life of Muhammad_ (A. Guillaume, Trans., ¶153, p. 106). Retrieved from https://archive.org/details/TheLifeOfMohammedGuillaume/page/n76 _(Original work published ca. 770AD)_
+ibn-ishaq-nd-3:
+  type: legacy
+  author: Ibn Ishaq
+  year: n.d.
+  title: The Life of Muhammad
+  details: (A. Guillaume, Trans., ¶995, p. 675). _(Original work published ca. 770AD)_
+  url: https://archive.org/details/TheLifeOfMohammedGuillaume/page/n361
+  review: true
+  apa: Ibn Ishaq. (n.d.). _The Life of Muhammad_ (A. Guillaume, Trans., ¶995, p. 675). Retrieved from https://archive.org/details/TheLifeOfMohammedGuillaume/page/n361 _(Original work published ca. 770AD)_
+ibn-ishaq-nd-4:
+  type: legacy
+  author: Ibn Ishaq
+  year: n.d.
+  title: The Life of Muhammad
+  details: (A. Guillaume, Trans., ¶996, p. 676). _(Original work published ca. 770AD)_
+  url: https://archive.org/details/TheLifeOfMohammedGuillaume/page/n361
+  review: true
+  apa: Ibn Ishaq. (n.d.). _The Life of Muhammad_ (A. Guillaume, Trans., ¶996, p. 676). Retrieved from https://archive.org/details/TheLifeOfMohammedGuillaume/page/n361 _(Original work published ca. 770AD)_
+ibn-kathir:
+  type: collection
+  title: Tafsir Ibn Kathir
+  urlTemplate: https://quran.com/{locator}/tafsirs/en-tafisr-ibn-kathir
+  locatorLabel: on Surah
+ibn-qutayba-1983:
+  type: legacy
+  author: Ibn Qutayba, ʿA. ibn M.
+  year: "1983"
+  original: 889AD
+  title: Taʾwīl mushkil al-Qurʾān
+  details: (p. 279). Dār al-Kutub al-ʿIlmiyya
+  url: https://archive.org/details/TaweelMushkel
+  review: true
+  apa: Ibn Qutayba, ʿA. ibn M. [889AD]. (1983). _Taʾwīl mushkil al-Qurʾān_ (p. 279). Dār al-Kutub al-ʿIlmiyya. Retrieved from https://archive.org/details/TaweelMushkel
+ibnmajah:
+  type: collection
+  title: Sunan Ibn Majah
+  url: https://sunnah.com/ibnmajah
+  urlTemplate: https://sunnah.com/ibnmajah:{locator}
+  locatorLabel: no.
+ignatius-of-antioch-110:
+  type: legacy
+  author: Ignatius of Antioch
+  year: 110AD
+  title: Letter to the Smyrnaeans
+  details: (Chapters 1-2). In B. Ehrman (Trans.), _Loeb Classical Library_
+  url: https://www.loebclassics.com/view/ignatius-letters_smyrnaeans/2003/pb_LCL024.297.xml
+  review: true
+  apa: Ignatius of Antioch. (110AD). _Letter to the Smyrnaeans_ (Chapters 1-2). In B. Ehrman (Trans.), _Loeb Classical Library_. Retrieved from https://www.loebclassics.com/view/ignatius-letters_smyrnaeans/2003/pb_LCL024.297.xml
+irenaeus-of-lyons-180:
+  type: legacy
+  author: Irenaeus of Lyons
+  year: 180AD
+  title: Against Heresies
+  details: (Book III, Chapter 1, Paragraph 1). In A. Roberts & W. H. Rambaut (Trans.), _Ante-Nicene Fathers_ (Vol. 1). Christian Literature Publishing Co. (Original work published 180AD)
+  url: https://www.newadvent.org/fathers/0103301.htm
+  review: true
+  apa: Irenaeus of Lyons. (180AD). _Against Heresies_ (Book III, Chapter 1, Paragraph 1). In A. Roberts & W. H. Rambaut (Trans.), _Ante-Nicene Fathers_ (Vol. 1). Christian Literature Publishing Co. (Original work published 180AD). Retrieved from https://www.newadvent.org/fathers/0103301.htm
+jehohanan-nd:
+  type: legacy
+  author: Jehohanan
+  year: n.d.
+  title: The crucified man from Giv'at ha-Mivtar
+  url: https://en.wikipedia.org/wiki/Jehohanan
+  review: true
+  apa: Jehohanan. (n.d.). _The crucified man from Giv'at ha-Mivtar_. Retrieved from https://en.wikipedia.org/wiki/Jehohanan
+josephus-nd:
+  type: legacy
+  author: Josephus
+  year: 75AD
+  title: The Jewish War
+  details: (Book 6, Chapter 3, Section 4)
+  url: https://penelope.uchicago.edu/josephus/war-6.html
+  review: true
+  apa: Josephus. (75AD). _The Jewish War_ (Book 6, Chapter 3, Section 4). Retrieved from https://penelope.uchicago.edu/josephus/war-6.html
+josephus-nd-2:
+  type: legacy
+  author: Josephus
+  year: 75AD
+  title: The Jewish War
+  details: (Book 7, Chapter 6, Section 6)
+  url: https://penelope.uchicago.edu/josephus/war-7.html
+  review: true
+  apa: Josephus. (75AD). _The Jewish War_ (Book 7, Chapter 6, Section 6). Retrieved from https://penelope.uchicago.edu/josephus/war-7.html
+josephus-nd-3:
+  type: legacy
+  author: Josephus
+  year: 93AD
+  title: Antiquities of the Jews
+  details: (W. Whiston, Trans.). Perseus Digital Library. Tufts University
+  url: https://www.perseus.tufts.edu/hopper/text?doc=J.+AJ+18.3.3&lang=original
+  review: true
+  apa: Josephus. (93AD). _Antiquities of the Jews_ (W. Whiston, Trans.). Perseus Digital Library. Tufts University. https://www.perseus.tufts.edu/hopper/text?doc=J.+AJ+18.3.3&lang=original
+josephus-nd-4:
+  type: legacy
+  author: Josephus
+  year: 93AD
+  title: Antiquities of the Jews
+  details: (W. Whiston, Trans.). Perseus Digital Library. Tufts University
+  url: https://www.perseus.tufts.edu/hopper/text?doc=J.+AJ+20.5.2&lang=original
+  review: true
+  apa: Josephus. (93AD). _Antiquities of the Jews_ (W. Whiston, Trans.). Perseus Digital Library. Tufts University. https://www.perseus.tufts.edu/hopper/text?doc=J.+AJ+20.5.2&lang=original
+justin-martyr-155:
+  type: legacy
+  author: Justin Martyr
+  year: 155AD
+  title: 1 Apology
+  details: (Chapter 35)
+  url: https://www.logoslibrary.org/justin/apology1/35.html
+  review: true
+  apa: Justin Martyr. (155AD). _1 Apology_ (Chapter 35). Retrieved from https://www.logoslibrary.org/justin/apology1/35.html
+landmark-events-nd:
+  type: legacy
+  author: Landmark Events
+  year: n.d.
+  title: Nero’s persecutions begin, July 24, A.D
+  details: "64"
+  url: https://landmarkevents.org/neros-persecutions-begin-a-d-64/
+  review: true
+  apa: Landmark Events. (n.d.). Nero’s persecutions begin, July 24, A.D. 64. https://landmarkevents.org/neros-persecutions-begin-a-d-64/
+lazarus-yafeh-2000:
+  type: legacy
+  author: Lazarus-Yafeh, H.
+  year: "2000"
+  title: Encyclopaedia of Islam
+  details: Taḥrīf. In P. J. Bearman, T. Bianquis, C. E. Bosworth, E. van Donzel, & W. P. Heinrichs (Eds.), (2nd ed., Vol. 10, pp. 110-113). Brill
+  url: https://archive.org/stream/ei2-complete/Encyclopaedia_of_Islam_vol_10_T-U_djvu.txt
+  review: true
+  apa: Lazarus-Yafeh, H. (2000). Taḥrīf. In P. J. Bearman, T. Bianquis, C. E. Bosworth, E. van Donzel, & W. P. Heinrichs (Eds.), _Encyclopaedia of Islam_ (2nd ed., Vol. 10, pp. 110-113). Brill. Retrieved from https://archive.org/stream/ei2-complete/Encyclopaedia_of_Islam_vol_10_T-U_djvu.txt
+mara-bar-serapion-nd:
+  type: legacy
+  author: Mara bar Serapion
+  year: 73AD
+  title: Letter to his son
+  url: https://en.wikipedia.org/wiki/Mara_bar_Serapion
+  review: true
+  apa: Mara bar Serapion. (73AD). _Letter to his son_. Retrieved from https://en.wikipedia.org/wiki/Mara_bar_Serapion
+moses-hadas-1942:
+  type: legacy
+  author: Moses Hadas, "Introduction" to _The Complete Works of Tacitus_
+  year: "New York: Random House, 1942"
+  title: ", pp"
+  details: IX, XIII-XIV
+  review: true
+  apa: 'Moses Hadas, "Introduction" to _The Complete Works of Tacitus_ (New York: Random House, 1942), pp. IX, XIII-XIV'
+muir-1878:
+  type: legacy
+  author: Muir, W.
+  year: "1878"
+  title: "The Coran: Its composition and teaching, and the testimony it bears to the Holy Scriptures"
+  details: (3rd ed.). Society for Promoting Christian Knowledge
+  url: https://www.scribd.com/doc/180031035/The-Christian-Witness-to-the-Muslim-pdf
+  review: true
+  apa: "Muir, W. (1878). _The Coran: Its composition and teaching, and the testimony it bears to the Holy Scriptures_ (3rd ed.). Society for Promoting Christian Knowledge. Retrieved from https://www.scribd.com/doc/180031035/The-Christian-Witness-to-the-Muslim-pdf"
+muqatil-b-2002:
+  type: legacy
+  author: Muqātil b. Sulaymān
+  year: "2002"
+  title: Tafsīr Muqātil ibn Sulaymān
+  details: "(ʿA. al-Shākir, Ed., Tafsir of Surah 2:75, report from Ibn ʿAbbās). Beirut: Dār Iḥyāʾ al-Turāth"
+  url: https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=75&SoraNo=2&TafsirNo=67
+  review: true
+  apa: "Muqātil b. Sulaymān. (2002). Tafsīr Muqātil ibn Sulaymān (ʿA. al-Shākir, Ed., Tafsir of Surah 2:75, report from Ibn ʿAbbās). Beirut: Dār Iḥyāʾ al-Turāth. Retrieved from https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=75&SoraNo=2&TafsirNo=67"
+muqatil-b-2002-2:
+  type: legacy
+  author: Muqātil b. Sulaymān
+  year: "2002"
+  title: Tafsīr Muqātil ibn Sulaymān
+  details: "(ʿA. al-Shākir, Ed., Tafsir of Surah 2:79). Beirut: Dār Iḥyāʾ al-Turāth"
+  url: https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=79&SoraNo=2&TafsirNo=67&LanguageID=1
+  review: true
+  apa: "Muqātil b. Sulaymān. (2002). Tafsīr Muqātil ibn Sulaymān (ʿA. al-Shākir, Ed., Tafsir of Surah 2:79). Beirut: Dār Iḥyāʾ al-Turāth. Retrieved from https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=79&SoraNo=2&TafsirNo=67&LanguageID=1"
+muqatil-ibn-sulayman-2002:
+  type: legacy
+  author: Muqātil ibn Sulaymān
+  year: "2002"
+  title: Tafsīr Muqātil ibn Sulaymān
+  details: "(ʿA. al-Shākir, Ed., Tafsir of Surah 2:42). Beirut: Dār Iḥyāʾ al-Turāth"
+  url: https://quran-tafsir.net/mobdii/sura2-aya42.html
+  review: true
+  apa: "Muqātil ibn Sulaymān. (2002). Tafsīr Muqātil ibn Sulaymān (ʿA. al-Shākir, Ed., Tafsir of Surah 2:42). Beirut: Dār Iḥyāʾ al-Turāth. Retrieved from https://quran-tafsir.net/mobdii/sura2-aya42.html"
+muqatil-ibn-sulayman-2002-2:
+  type: legacy
+  author: Muqātil ibn Sulaymān
+  year: "2002"
+  title: Tafsīr Muqātil ibn Sulaymān
+  details: "(ʿA. al-Shākir, Ed., Tafsir of Surah 2:89). Beirut: Dār Iḥyāʾ al-Turāth"
+  url: https://quranpedia.net/book/338/1/123
+  review: true
+  apa: "Muqātil ibn Sulaymān. (2002). Tafsīr Muqātil ibn Sulaymān (ʿA. al-Shākir, Ed., Tafsir of Surah 2:89). Beirut: Dār Iḥyāʾ al-Turāth. Retrieved from https://quranpedia.net/book/338/1/123"
+muslim:
+  type: collection
+  title: Sahih Muslim
+  url: https://sunnah.com/muslim
+  urlTemplate: https://sunnah.com/muslim:{locator}
+  locatorLabel: no.
+muslim-nd:
+  type: legacy
+  author: Muslim, I. H.
+  year: n.d.
+  title: Sahih Muslim, Hadith 1050c.
+  url: https://sunnah.com/muslim:1050
+  review: true
+  apa: Muslim, I. H. (n.d.). Sahih Muslim, Hadith 1050c. Retrieved from https://sunnah.com/muslim:1050
+muslim-nd-2:
+  type: legacy
+  author: Muslim, I. H.
+  year: n.d.
+  title: Sahih Muslim, Hadith 2127.
+  url: https://hadithcollection.com/sahihmuslim/sahih-muslim-book-04-prayer/sahih-muslim-book-004-hadith-number-2127
+  review: true
+  apa: Muslim, I. H. (n.d.). Sahih Muslim, Hadith 2127. Retrieved from https://hadithcollection.com/sahihmuslim/sahih-muslim-book-04-prayer/sahih-muslim-book-004-hadith-number-2127
+nasai:
+  type: collection
+  title: Sunan an-Nasa’i
+  url: https://sunnah.com/nasai
+  urlTemplate: https://sunnah.com/nasai:{locator}
+  locatorLabel: no.
+petrovich-2006:
+  type: legacy
+  author: Petrovich, D.
+  year: "2006"
+  title: The Master’s Seminary Journal
+  details: Amenhotep II and the historicity of the Exodus Pharaoh. , _17_(1), 81-109
+  url: https://tms.edu/wp-content/uploads/2021/09/tmsj17f.pdf
+  review: true
+  apa: Petrovich, D. (2006). Amenhotep II and the historicity of the Exodus Pharaoh. _The Master’s Seminary Journal_, _17_(1), 81-109. Retrieved from https://tms.edu/wp-content/uploads/2021/09/tmsj17f.pdf
+polycarp-110:
+  type: legacy
+  author: Polycarp
+  year: 110-135AD
+  title: Letter to the Philippians
+  details: (Chapters 1-2)
+  url: https://bibletranslation.ws/down/Polycarp_Epistle_To_The_Philippians.pdf
+  review: true
+  apa: Polycarp. (110-135AD). _Letter to the Philippians_ (Chapters 1-2). Retrieved from https://bibletranslation.ws/down/Polycarp_Epistle_To_The_Philippians.pdf
+quran-nd:
+  type: legacy
+  author: Quran
+  year: n.d.
+  title: Surah 3:55
+  details: (Daryabadi, Trans.)
+  url: https://www.quranwow.com/#/ch/3/t1/ar-allah/t2/en-daryabadi/a1/alafasy-64/a2/itania-48-b/v/0
+  review: true
+  apa: Quran. (n.d.). Surah 3:55 (Daryabadi, Trans.). Retrieved from https://www.quranwow.com/#/ch/3/t1/ar-allah/t2/en-daryabadi/a1/alafasy-64/a2/itania-48-b/v/0
+quran-nd-2:
+  type: legacy
+  author: Quran
+  year: n.d.
+  title: Surah 5:117
+  details: (Shakir, Trans.)
+  url: https://www.quranwow.com/#/ch/5/t1/ar-allah/t2/en-shakir/a1/alafasy-64/a2/itania-48-b/v/0
+  review: true
+  apa: Quran (n.d.) Surah 5:117 (Shakir, Trans.). Retrieved from https://www.quranwow.com/#/ch/5/t1/ar-allah/t2/en-shakir/a1/alafasy-64/a2/itania-48-b/v/0
+qurtubi-tafsir:
+  type: collection
+  title: Tafsir al-Qurtubi
+  urlTemplate: https://quran.com/{locator}/tafsirs/ar-tafseer-al-qurtubi
+  locatorLabel: on Surah
+riyadussalihin:
+  type: collection
+  title: Riyad as-Salihin
+  url: https://sunnah.com/riyadussalihin
+  urlTemplate: https://sunnah.com/riyadussalihin:{locator}
+  locatorLabel: no.
+robert-graves-1957:
+  type: legacy
+  author: Robert Graves, "Introduction" to _Suetonius' The Twelve Caesars_, transl. by Robert Graves
+  year: "Baltimore: Penguin, 1957"
+  title: ", p"
+  details: "7"
+  review: true
+  apa: "Robert Graves, \"Introduction\" to _Suetonius' The Twelve Caesars_, transl. by Robert Graves (Baltimore: Penguin, 1957), p. 7."
+sadeghi-2012:
+  type: legacy
+  author: Sadeghi, B., & Goudarzi, M.
+  year: "2012"
+  title: Der Islam
+  details: Ṣanʿāʾ 1 and the origins of the Qurʾān. , _87_(1-2), 1-129
+  url: https://doi.org/10.1515/islam-2011-0025
+  review: true
+  apa: Sadeghi, B., & Goudarzi, M. (2012). Ṣanʿāʾ 1 and the origins of the Qurʾān. _Der Islam_, _87_(1-2), 1-129. https://doi.org/10.1515/islam-2011-0025
+saeed-2002:
+  type: legacy
+  author: Saeed, A.
+  year: "2002"
+  title: The Muslim World
+  details: The charge of distortion of Jewish and Christian scriptures. , _92_(3-4), 411-436
+  url: https://equalaccess.org.au/wp-content/uploads/2017/11/The-Charge-of-Distortion-of-Jewish-and-Christian-Scriptures_Abdullah-Saeed.pdf
+  review: true
+  apa: Saeed, A. (2002). The charge of distortion of Jewish and Christian scriptures. _The Muslim World_, _92_(3-4), 411-436. Retrieved from https://equalaccess.org.au/wp-content/uploads/2017/11/The-Charge-of-Distortion-of-Jewish-and-Christian-Scriptures_Abdullah-Saeed.pdf
+tacitus-116:
+  type: legacy
+  author: Tacitus
+  year: 116AD
+  title: Annals
+  details: (Book 15, Chapter 44)
+  url: https://en.wikipedia.org/wiki/Tacitus_on_Jesus
+  review: true
+  apa: Tacitus. (116AD). _Annals_ (Book 15, Chapter 44). Retrieved from https://en.wikipedia.org/wiki/Tacitus_on_Jesus
+tanwir-al-miqbas:
+  type: collection
+  title: Tanwir al-Miqbas min Tafsir Ibn ‘Abbas
+  shortTitle: Tanwir al-Miqbas
+  urlTemplate: https://quran.com/{locator}/tafsirs/arabic-tanweer-tafseer
+  locatorLabel: on Surah
+tertullian-nd:
+  type: legacy
+  author: Tertullian
+  year: n.d.
+  title: Against Marcion
+  details: (Book 4, Chapter 2). In A. Roberts & J. Donaldson (Trans.), _Ante-Nicene Fathers_ (Vol. 3). Christian Literature Publishing Co
+  url: https://www.newadvent.org/fathers/03124.htm
+  review: true
+  apa: Tertullian. (n.d.). _Against Marcion_ (Book 4, Chapter 2). In A. Roberts & J. Donaldson (Trans.), _Ante-Nicene Fathers_ (Vol. 3). Christian Literature Publishing Co. Retrieved from https://www.newadvent.org/fathers/03124.htm
+tertullian-nd-2:
+  type: legacy
+  author: Tertullian
+  year: n.d.
+  title: The prescription against heretics
+  details: (Chapter 36). In R. Ernest Wallis (Trans.), *Early Christian Writings*. *(Original work written ca. 200AD)*
+  url: https://www.earlychristianwritings.com/text/tertullian11.html
+  review: true
+  apa: Tertullian. (n.d.). *The prescription against heretics* (Chapter 36). In R. Ernest Wallis (Trans.), *Early Christian Writings*. https://www.earlychristianwritings.com/text/tertullian11.html *(Original work written ca. 200AD)*
+tirmidhi:
+  type: collection
+  title: Jami‘ at-Tirmidhi
+  url: https://sunnah.com/tirmidhi
+  urlTemplate: https://sunnah.com/tirmidhi:{locator}
+  locatorLabel: no.
+wallace-2011:
+  type: legacy
+  author: Wallace, D. B.
+  year: 2011, June 8
+  title: An interview with Daniel B
+  details: Wallace on the New Testament manuscripts. The Gospel Coalition
+  url: https://www.thegospelcoalition.org/blogs/justin-taylor/an-interview-with-daniel-b-wallace-on-the-new-testament-manuscripts/
+  review: true
+  apa: Wallace, D. B. (2011, June 8). An interview with Daniel B. Wallace on the New Testament manuscripts. The Gospel Coalition. Retrieved July 7, 2025, from https://www.thegospelcoalition.org/blogs/justin-taylor/an-interview-with-daniel-b-wallace-on-the-new-testament-manuscripts/
+wallace-2019:
+  type: legacy
+  author: Wallace, D. B.
+  year: 2019, June 26
+  title: Were Matthew and Luke plagiarists? [Video]
+  details: YouTube
+  url: https://www.youtube.com/watch?v=AVG1fL2RURY
+  review: true
+  apa: Wallace, D. B. (2019, June 26). Were Matthew and Luke plagiarists? [Video]. YouTube. https://www.youtube.com/watch?v=AVG1fL2RURY
+watt-1955:
+  type: legacy
+  author: Watt, W. M.
+  year: "1955"
+  title: Transactions of the Glasgow University Oriental Society
+  details: The early development of the Muslim attitude to the Bible. , _16_, 37-55
+  review: true
+  apa: Watt, W. M. (1955). The early development of the Muslim attitude to the Bible. _Transactions of the Glasgow University Oriental Society_, _16_, 37-55.
+watt-1991:
+  type: legacy
+  author: Watt, W. M.
+  year: "1991"
+  title: "Muslim-Christian encounters: Perceptions and misperceptions"
+  details: (p. 32). Routledge
+  review: true
+  apa: "Watt, W. M. (1991). _Muslim-Christian encounters: Perceptions and misperceptions_ (p. 32). Routledge."
+wood-2006:
+  type: legacy
+  author: Wood, B. G.
+  year: "2006"
+  title: The Master’s Seminary Journal
+  details: Amenhotep II and the historicity of the Exodus Pharaoh. , _17_(1), 81-109
+  url: https://tms.edu/wp-content/uploads/2021/09/tmsj17f.pdf
+  review: true
+  apa: Wood, B. G. (2006). Amenhotep II and the historicity of the Exodus Pharaoh. _The Master’s Seminary Journal_, _17_(1), 81-109. Retrieved from https://tms.edu/wp-content/uploads/2021/09/tmsj17f.pdf
