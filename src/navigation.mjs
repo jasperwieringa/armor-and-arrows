@@ -116,6 +116,9 @@ export const sections = [
 const overview = { en: 'Overview', nl: 'Overzicht' };
 
 /** @param {Label} label */
+/** @typedef {NonNullable<import('@astrojs/starlight/types').StarlightUserConfig['sidebar']>} Sidebar */
+
+/** @param {Label} label @returns {{ label: string, translations: Record<string, string> }} */
 const tr = (label) => ({ label: label.en, translations: label.nl ? { nl: label.nl } : {} });
 
 /** @param {string} base @param {Group} group @returns {any} */
@@ -127,7 +130,7 @@ function groupToSidebar(base, group) {
 	return { ...tr(group.label), collapsed: group.collapsed ?? true, items };
 }
 
-/** Starlight `sidebar` config generated from `sections`. */
+/** Starlight `sidebar` config generated from `sections`. @returns {Sidebar} */
 export function buildSidebar() {
 	return sections.map((section) => {
 		if (!section.groups.length) {
@@ -145,5 +148,5 @@ export function buildSidebar() {
 	});
 }
 
-/** Find a section by folder name. */
+/** Find a section by folder name. @param {string} dir */
 export const getSection = (dir) => sections.find((s) => s.dir === dir);
