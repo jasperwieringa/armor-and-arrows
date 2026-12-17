@@ -1,14 +1,23 @@
 /* Article typography and the site's own content blocks. */
 
 .sl-markdown-content {
-	font-family: var(--aa-font-read);
-	font-size: 1.075rem;
-	line-height: 1.72;
+	font-size: 1.0625rem;
+	line-height: 1.7;
 }
 .sl-markdown-content :is(h2, h3, h4) {
-	font-family: var(--aa-font-read);
-	font-weight: 650;
-	line-height: 1.3;
+	font-weight: 700;
+	letter-spacing: -0.015em;
+	line-height: 1.25;
+}
+/* Links: a soft underline that firms up on hover. */
+.sl-markdown-content a:not(.sl-anchor-link) {
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+	text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+	transition: text-decoration-color var(--aa-ease);
+}
+.sl-markdown-content a:not(.sl-anchor-link):hover {
+	text-decoration-color: currentColor;
 }
 /* Starlight wraps headings in .sl-heading-wrapper; put the section divider on the wrapper. */
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
@@ -32,7 +41,7 @@
 	border-inline-start: 3px solid var(--sl-color-accent);
 	background: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
 	padding: 0.75rem 1rem;
-	border-radius: 0 0.4rem 0.4rem 0;
+	border-radius: 0 var(--aa-radius) var(--aa-radius) 0;
 	font-style: normal;
 	color: var(--sl-color-white);
 }
@@ -41,13 +50,13 @@
 .aa-question,
 .aa-answer {
 	margin: 0 0 1.25rem;
-	padding: 0.9rem 1.1rem;
-	border-radius: 0.5rem;
+	padding: 1rem 1.25rem;
+	border-radius: var(--aa-radius);
 	border: 1px solid var(--sl-color-gray-5);
 }
 .aa-question p {
 	font-size: 1.15rem;
-	font-style: italic;
+	font-weight: 500;
 	margin: 0.15rem 0 0;
 }
 .aa-question[data-kind='challenge'] {
@@ -78,10 +87,10 @@
 .sl-markdown-content .quote {
 	--q: var(--aa-source);
 	margin: 1.5rem 0;
-	border-inline-start: 3px solid var(--q);
-	background: color-mix(in srgb, var(--q) 8%, transparent);
-	border-radius: 0 0.45rem 0.45rem 0;
-	padding: 0.65rem 1.1rem 0.8rem;
+	border: 1px solid color-mix(in srgb, var(--q) 30%, transparent);
+	background: color-mix(in srgb, var(--q) 6%, transparent);
+	border-radius: var(--aa-radius);
+	padding: 0.75rem 1.25rem 0.9rem;
 }
 .quote--bible { --q: var(--aa-bible) !important; }
 .quote--quran { --q: var(--aa-quran) !important; }
@@ -99,10 +108,11 @@
 	color: var(--sl-color-gray-2);
 }
 .quote__kind {
-	font-size: 0.7rem;
-	font-weight: 750;
-	letter-spacing: 0.09em;
-	text-transform: uppercase;
+	padding: 0.1rem 0.55rem;
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--q) 16%, transparent);
+	font-size: 0.72rem;
+	font-weight: 650;
 	color: var(--q);
 }
 .quote__caption a,
@@ -116,6 +126,7 @@
 	border: 0;
 	background: none;
 	font-family: var(--aa-font-sacred);
+	font-size: 1.05em;
 	font-style: normal;
 	color: var(--sl-color-gray-1);
 }
@@ -140,7 +151,7 @@ details.quote[open] > summary::before {
 	margin: 1rem 0;
 	padding: 0.4rem 0.9rem;
 	border: 1px dashed var(--sl-color-gray-4);
-	border-radius: 0.4rem;
+	border-radius: var(--aa-radius);
 	font-size: 0.95rem;
 }
 details.term > summary {
@@ -207,7 +218,6 @@ details.term > summary {
 	display: block;
 	margin-top: 0.15rem;
 	font-size: var(--sl-text-sm);
-	font-style: italic;
 	color: var(--sl-color-gray-3);
 }
 
@@ -220,16 +230,19 @@ details.term > summary {
 	max-width: 40rem;
 	margin: 0 auto 2.5rem;
 	padding: 0.9rem 1.2rem;
-	border: 1px solid var(--sl-color-gray-4);
-	border-radius: 0.6rem;
-	background: var(--sl-color-gray-6);
-	color: var(--sl-color-gray-2);
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: var(--aa-radius);
+	background: var(--sl-color-black);
+	box-shadow: var(--aa-shadow-s);
+	color: var(--sl-color-gray-3);
 	font: inherit;
 	font-size: var(--sl-text-lg);
 	cursor: pointer;
+	transition: border-color var(--aa-ease), box-shadow var(--aa-ease);
 }
 .aa-search:hover {
 	border-color: var(--sl-color-accent);
+	box-shadow: var(--aa-shadow-m), 0 0 0 3px var(--sl-color-accent-low);
 }
 .aa-search span {
 	flex: 1;
@@ -252,20 +265,22 @@ details.term > summary {
 	gap: 0.4rem;
 	padding: 1.25rem;
 	border: 1px solid var(--sl-color-gray-5);
-	border-radius: 0.6rem;
-	background: var(--sl-color-gray-6);
+	border-radius: var(--aa-radius);
+	background: var(--sl-color-black);
+	box-shadow: var(--aa-shadow-s);
 	text-decoration: none;
 	color: var(--sl-color-gray-2);
-	transition: border-color 0.15s, transform 0.15s;
+	transition: border-color var(--aa-ease), transform var(--aa-ease), box-shadow var(--aa-ease);
 }
 .aa-card:hover {
-	border-color: var(--sl-color-accent);
+	border-color: color-mix(in srgb, var(--sl-color-accent) 60%, transparent);
 	transform: translateY(-2px);
+	box-shadow: var(--aa-shadow-m);
 }
 .aa-card__title {
-	font-family: var(--aa-font-read);
 	font-size: var(--sl-text-xl);
-	font-weight: 650;
+	font-weight: 700;
+	letter-spacing: -0.01em;
 	color: var(--sl-color-white);
 }
 .aa-card__intro {
@@ -274,10 +289,12 @@ details.term > summary {
 	line-height: 1.55;
 }
 .aa-card__count {
+	align-self: flex-start;
+	padding: 0.1rem 0.6rem;
+	border-radius: 999px;
+	background: var(--sl-color-accent-low);
 	font-size: var(--sl-text-xs);
-	font-weight: 600;
-	letter-spacing: 0.05em;
-	text-transform: uppercase;
+	font-weight: 650;
 	color: var(--sl-color-accent-high);
 }
 
@@ -317,7 +334,6 @@ details.term > summary {
 .aa-bibliography {
 	list-style: none;
 	padding: 0;
-	font-family: var(--aa-font-read);
 }
 .aa-bibliography li {
 	padding-inline-start: 2em;

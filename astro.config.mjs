@@ -36,7 +36,8 @@ export default defineConfig({
 			customCss: [
 				'@fontsource-variable/source-serif-4/opsz.css',
 				'@fontsource-variable/source-serif-4/opsz-italic.css',
-				'@fontsource-variable/inter/wght.css',
+				'@fontsource-variable/figtree/wght.css',
+				'@fontsource-variable/figtree/wght-italic.css',
 				'@fontsource-variable/noto-naskh-arabic/wght.css',
 				'@fontsource-variable/noto-serif-hebrew/wght.css',
 				'./src/styles/theme.css',

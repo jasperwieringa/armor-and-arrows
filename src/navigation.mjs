@@ -58,7 +58,7 @@ export const sections = [
 	},
 	{
 		dir: 'questioning-islam',
-		label: { en: 'Questioning Islam', nl: 'Vragen aan de islam' },
+		label: { en: 'Questioning Islam', nl: 'Vragen over de islam' },
 		intro: {
 			en: 'Questions and concerns about the claims of Islam, examined from the Quran, the Hadith and the classical commentators.',
 			nl: 'Vragen en kanttekeningen bij de claims van de islam, onderzocht vanuit de Koran, de Hadith en de klassieke commentatoren.',

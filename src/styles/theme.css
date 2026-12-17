@@ -2,9 +2,16 @@
    Warm parchment and bronze, taken from the logo. Serif for reading, sans-serif for navigation. */
 
 :root {
-	--sl-font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
-	--aa-font-read: 'Source Serif 4 Variable', 'Noto Naskh Arabic Variable', 'Noto Serif Hebrew Variable', Georgia, 'Times New Roman', serif;
+	/* One rounded sans-serif throughout; serif only for quoted scripture and sources. */
+	--sl-font: 'Figtree Variable', 'Noto Naskh Arabic Variable', 'Noto Serif Hebrew Variable', system-ui, sans-serif;
+	--aa-font-read: var(--sl-font);
 	--aa-font-sacred: 'Source Serif 4 Variable', 'Noto Naskh Arabic Variable', 'Noto Serif Hebrew Variable', Georgia, serif;
+
+	--aa-radius-s: 0.375rem;
+	--aa-radius: 0.75rem;
+	--aa-ease: 150ms cubic-bezier(0.2, 0, 0, 1);
+	--aa-shadow-s: 0 1px 2px rgb(0 0 0 / 0.06), 0 1px 3px rgb(0 0 0 / 0.08);
+	--aa-shadow-m: 0 4px 12px rgb(0 0 0 / 0.08), 0 2px 4px rgb(0 0 0 / 0.06);
 
 	--sl-text-h1: 2.25rem;
 	--sl-text-h2: 1.65rem;
@@ -54,28 +61,61 @@
 	--aa-source: #3f5a7c;
 }
 
-/* Header: a little more presence for the site title. */
+/* Header */
 .site-title {
-	font-family: var(--aa-font-read);
-	font-weight: 600;
-	letter-spacing: 0.01em;
+	font-weight: 700;
+	letter-spacing: -0.01em;
 }
 .site-title img {
 	height: 2.4rem;
 }
 
-/* Sidebar: section headings stand out from group headings. */
+/* Sidebar: quiet links, a thin accent bar for the current page (instead of a filled block). */
 .sidebar-content > ul > li > details > summary .group-label > span {
-	text-transform: uppercase;
-	letter-spacing: 0.06em;
-	font-size: var(--sl-text-xs);
+	font-size: var(--sl-text-base);
 	font-weight: 700;
+	color: var(--sl-color-white);
+}
+.sidebar-content a {
+	transition: color var(--aa-ease);
+}
+.sidebar-content [aria-current='page'],
+.sidebar-content [aria-current='page']:hover,
+.sidebar-content [aria-current='page']:focus {
+	background: none;
 	color: var(--sl-color-accent-high);
+	font-weight: 650;
+	box-shadow: inset 2px 0 0 var(--sl-color-accent);
+}
+[dir='rtl'] .sidebar-content [aria-current='page'] {
+	box-shadow: inset -2px 0 0 var(--sl-color-accent);
 }
 
-/* Page title in the reading font. */
+/* Page title */
 h1#_top {
-	font-family: var(--aa-font-read);
-	font-weight: 650;
-	line-height: 1.2;
+	font-weight: 750;
+	letter-spacing: -0.025em;
+	line-height: 1.15;
+}
+
+/* Buttons (hero actions and other link buttons): rounded rectangles with a soft hover. */
+.sl-link-button {
+	border-radius: var(--aa-radius-s);
+	font-weight: 600;
+	transition: background-color var(--aa-ease), border-color var(--aa-ease), transform var(--aa-ease), box-shadow var(--aa-ease);
+}
+.sl-link-button.primary {
+	box-shadow: var(--aa-shadow-s);
+}
+.sl-link-button:is(.primary, .secondary):hover {
+	transform: translateY(-1px);
+	box-shadow: var(--aa-shadow-m);
+}
+.sl-link-button.primary:hover {
+	background: color-mix(in srgb, var(--sl-color-accent) 88%, var(--sl-color-white));
+}
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+	}
 }
