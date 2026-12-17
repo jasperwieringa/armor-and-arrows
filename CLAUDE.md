@@ -4,9 +4,8 @@ Christian apologetics site (answers to objections, questions about Islam, and a 
 
 ## Commands
 
-- `npm run dev` – dev server (draft pages visible)
+- `npm run start` – dev server (draft pages visible)
 - `npm run build` – production build plus Pagefind search index. Watch for `[citations] Unknown source` warnings
-- `npm run migrate` – re-import from the Obsidian vault (`~/Documents/Muslims and Christians`, read-only). Skips any page whose `status` is no longer `migrated`
 
 ## Writing content
 
@@ -26,6 +25,5 @@ Key rules (the full ones are in the skill):
 - `src/lib/bibliography.mjs` – Chicago formatter (notes, short notes, bibliography)
 - `src/components/` – the MarkdownContent override (question, short answer, related), section overviews, quick answers, glossary, bibliography
 - `src/styles/` – theme (colours, fonts) and content styles
-- `scripts/migrate/` – vault → Starlight converter, `mapping.yaml` (old path → new place and title), `report.md`
 
 Markdown runs through `unified()` from `@astrojs/markdown-remark` (Astro 7's default engine doesn't run remark plugins). Keep it that way unless you port the plugins.

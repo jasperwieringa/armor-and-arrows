@@ -6,7 +6,7 @@ Built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.
 
 ```sh
 npm install
-npm run dev      # http://localhost:4321
+npm run start      # http://localhost:4321
 npm run build    # static site in dist/, including the search index
 ```
 
