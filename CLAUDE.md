@@ -26,4 +26,6 @@ Key rules (the full ones are in the skill):
 - `src/components/` – the MarkdownContent override (question, short answer, related), section overviews, quick answers, glossary, bibliography
 - `src/styles/` – theme (colours, fonts) and content styles
 
+Astro caches rendered Markdown and doesn't notice changes to the plugins: after editing `src/plugins/` or `src/lib/bibliography.mjs`, stop the dev server, delete `.astro/data-store.json` and `node_modules/.astro/`, then start it again.
+
 Markdown runs through `unified()` from `@astrojs/markdown-remark` (Astro 7's default engine doesn't run remark plugins). Keep it that way unless you port the plugins.

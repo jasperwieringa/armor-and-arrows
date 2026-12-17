@@ -48,7 +48,7 @@ And [for] their saying, "Indeed, we have killed the Messiah, Jesus, the son of M
 - **Emphasis.** Bold inside a quotation is the author's emphasis, not the source's. When you use it, end the caption with "(emphasis added)".
 - **Omissions and insertions.** Mark omissions with "…" and insertions with [square brackets]. Never join non-adjacent verses without marking the gap.
 - **Hadith grading.** When the authenticity of a hadith matters to the argument, give its grading (e.g. "graded *sahih* by al-Albani") in the text with a source. Muslims will check this.
-- Plain `>` blockquotes are not for sources. They are reserved for a key statement or summary of the author's own.
+- Don't use plain `>` blockquotes. For a key statement, conclusion or aside of the author's own, use `:::note[Label]`. The label names what the note is about (e.g. `:::note[κύριος (Kyrios)]`), or `:::note[Why it matters]` when it points out the significance of what came before. Avoid "Conclusion" unless the note really closes an argument. Without a label the heading is "Note". Don't use `:::tip`: it looks the same but has a rocket icon. Quotations from sources always use a typed block.
 
 ## Citations in running text
 

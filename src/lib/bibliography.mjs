@@ -158,7 +158,7 @@ export function bibEntry(e) {
 		case 'article':
 			return tidy([a, `“${e.title}.” `, { em: e.container }, e.volume ? ` ${e.volume}` : '', e.issue ? `, no. ${e.issue}` : '', ` (${year(e)})`, e.pages ? `: ${e.pages}` : '', '.', ...tail]);
 		case 'chapter':
-			return tidy([a, `“${e.title}.” In `, { em: e.container }, r.length ? `, ${r.join(', ').toLowerCase()}` : '', e.pages ? `, ${e.pages}` : '', '. ', pub(e) ? `${pub(e)}.` : '', ...tail]);
+			return tidy([a, `“${e.title}.” In `, { em: e.container }, roles(e).length ? `, ${roles(e).join(', ')}` : '', e.pages ? `, ${e.pages}` : '', '. ', pub(e) ? `${pub(e)}.` : '', ...tail]);
 		case 'web':
 		case 'video':
 			return tidy([a, `“${e.title}.” `, e.container ? [{ em: e.container }, '. '] : '', e.type === 'video' ? 'Video. ' : '', `${e.date ?? year(e)}.`, ...tail]);

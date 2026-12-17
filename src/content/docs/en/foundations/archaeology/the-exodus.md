@@ -18,7 +18,9 @@ At the tomb of Khnumhotep II in Beni Hasan, an ancient Egyptian mural vividly de
 - The Semitic group is labeled Aamu, an Egyptian term often used for Western Asiatic peoples like Canaanites or Hebrews.
 - They wear colorful garments and carry musical instruments, consistent with Semitic cultural expressions from the Levant.  
 
-> The Beni Hasan mural provides visual, chronological, and cultural evidence that Semitic families were migrating into Egypt during the exact time frame associated with the biblical patriarchs, including Jacob and his sons.
+:::note[Why it matters]
+The Beni Hasan mural provides visual, chronological, and cultural evidence that Semitic families were migrating into Egypt during the exact time frame associated with the biblical patriarchs, including Jacob and his sons.
+:::
 
 ### Papyrus Brooklyn (~1750-1700BC)
 The Papyrus Brooklyn (housed in the Brooklyn Museum) is an Egyptian administrative document dating to around the 13th-15th century BC, listing names of domestic servants in a wealthy Egyptian household.
@@ -28,7 +30,9 @@ What makes this document significant is its linguistic content:
 - Among these Semitic names, 9 can be identified as Biblical Hebrew names, familiar from the Old Testament tradition.
 - The individuals also had Egyptian names assigned, mirroring the biblical narrative where Joseph receives an Egyptian name (Zaphenath-paneah) in Genesis 41:45.
 
-> The Papyrus Brooklyn provides concrete linguistic and administrative evidence of a Semitic-speaking population (including those with names found in the Hebrew Bible) living in Egypt centuries before the traditional date of the Exodus.
+:::note[Why it matters]
+The Papyrus Brooklyn provides concrete linguistic and administrative evidence of a Semitic-speaking population (including those with names found in the Hebrew Bible) living in Egypt centuries before the traditional date of the Exodus.
+:::
 
 ### Avaris (Tell el-Dab'a)
 Located in the eastern Nile Delta, Avaris is identified with biblical Goshen. Excavations by Manfred Bietak revealed:
@@ -39,7 +43,9 @@ Located in the eastern Nile Delta, Avaris is identified with biblical Goshen. Ex
 
 Some scholars link this site to the Israelite presence in Egypt, and even to the story of Joseph, due to a large palace-like structure associated with Semitic officials.  
 
-> Avaris fits the biblical description of Israelite life in Egypt and their sudden departure during the Exodus. 
+:::note[Why it matters]
+Avaris fits the biblical description of Israelite life in Egypt and their sudden departure during the Exodus.
+:::
 
 ### Proto-Sinaitic script (~1850-1500BC)
 Discovered in Serabit el-Khadim (Sinai), they represent an early alphabet developed by Semitic-speaking workers (possibly Hebrews). The script uses Egyptian symbols but represents Semitic sounds, making it a likely precursor to early Hebrew.  
@@ -73,7 +79,9 @@ Now when forty years had passed, an angel appeared to him in the wilderness of M
 
 Thutmose III, father of Amenhotep II, held the throne for 54 years. He was the only pharaoh of the 18th Dynasty to achieve such a lengthy reign.
   
-> Amenhotep II fits the required succession.
+:::note[Why it matters]
+Amenhotep II fits the required succession.
+:::
 
 ### Criterion 2: Dating the Exodus
 The writings in 1 Kings tell us when the Israelites came out of Egypt based on the reign of Solomon.
@@ -84,7 +92,9 @@ In the four hundred eightieth year after the Israelites came out of the land of 
   
 Solomon's fourth regnal year is widely dated to 966BC. Counting back 480 years places the Exodus around 1446BC, during Amenhotep II's reign (~1450-1410BC).
 
-> Amenhotep II's reign fits the biblical timeline for the Exodus.
+:::note[Why it matters]
+Amenhotep II's reign fits the biblical timeline for the Exodus.
+:::
 
 ### Criterion 3: Successor
 The Bible describes the death of Egypt's firstborn sons, including Pharaoh's own son.
@@ -97,7 +107,9 @@ Buried in his father’s tomb (KV35), Amenhotep II's son Webensenu appears to ha
   
 The throne passed not to Webensenu, but to Thutmose IV, who later justified his reign by claiming divine appointment on the Dream Stele, suggesting he was not the expected heir.  
   
-> The death of Amenhotep II's firstborn fits the 10th plague mentioned in the Exodus, and Thutmose IV succession supports an unexpected royal shift.
+:::note[Why it matters]
+The death of Amenhotep II's firstborn fits the 10th plague mentioned in the Exodus, and Thutmose IV succession supports an unexpected royal shift.
+:::
 
 ### Common objection: The mention of Pi-Ramses (Ramesses)
 A frequent objection raised against the early Exodus (under Amenhotep II) is the explicit mention of the city of **Rameses** in the biblical text:
@@ -140,7 +152,9 @@ The 10 plagues mentioned in the book of Exodus were not random catastrophes but 
 9. Ra - The sun god - Darkness (Exodus 10:21-29)
 10. Anubis - God of the dead - Death of the firstborn (Exodus 11:1-10; 12:29-32)
 
-> Moses must've known Egyptian culture in order to know about the Egyptian gods.
+:::note[Why it matters]
+Moses must've known Egyptian culture in order to know about the Egyptian gods.
+:::
 
 ## Ipuwer Papyrus (~1250BC)
 The Ipuwer Papyrus describes a series of calamities and social upheaval in Egypt that aligns extremely well with the Biblical narrative.

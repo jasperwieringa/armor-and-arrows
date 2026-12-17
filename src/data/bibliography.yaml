@@ -352,6 +352,18 @@ gathercole-2018:
   year: 2018
   pages: 447–76
   doi: 10.1093/jts/fly059
+hasel-2008:
+  type: chapter
+  author: Hasel, Michael G.
+  title: "Merenptah’s Reference to Israel: Critical Issues for the Origin of Israel"
+  container: Critical Issues in Early Israelite History
+  editor:
+    - "Hess, Richard S."
+    - "Klingbeil, Gerald A."
+    - "Ray, Paul J."
+  place: Winona Lake, IN
+  publisher: Eisenbrauns
+  year: 2008
 hilali-2017:
   type: legacy
   author: Hilali, A.

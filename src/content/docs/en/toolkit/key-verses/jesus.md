@@ -25,7 +25,9 @@ sidebar:
 - Jude 1:21; 24-25 - Jude calls Jesus κύριος
 - Revelation 22:12-13 - Jesus calls himself the Alpha and the Omega, the First and the Last, the Beginning and the End.
 
-> **κύριος** (Kyrios): Used in the Septuagint (the Greek Old Testament) as a substitute for Yahweh.
+:::term[κύριος (Kyrios)]
+Used in the Septuagint (the Greek Old Testament) as a substitute for Yahweh.
+:::
 
 ## Jesus is God implicit quotes
 - Matthew 9:2 - Jesus forgave sin

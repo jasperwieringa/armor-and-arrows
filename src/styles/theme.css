@@ -1,5 +1,5 @@
 /* Armor and Arrows – theme.
-   Warm parchment and bronze, taken from the logo. Serif for reading, sans-serif for navigation. */
+   Neutral greys from Web Awesome's palette, with bronze (from the logo) as the only accent. */
 
 :root {
 	/* One rounded sans-serif throughout; serif only for quoted scripture and sources. */
@@ -20,17 +20,20 @@
 	--sl-content-width: 46rem;
 
 	/* Dark theme (Starlight's default) */
-	--sl-color-accent-low: #3b2416;
-	--sl-color-accent: #c77d45;
-	--sl-color-accent-high: #f2d2b6;
-	--sl-color-white: #faf5ee;
-	--sl-color-gray-1: #ece3d6;
-	--sl-color-gray-2: #cbbca8;
-	--sl-color-gray-3: #9d8b75;
-	--sl-color-gray-4: #64574a;
-	--sl-color-gray-5: #40372d;
-	--sl-color-gray-6: #2b241e;
-	--sl-color-black: #1b1713;
+	--sl-color-accent-low: #3a2516;
+	--sl-color-accent: #d08a52;
+	--sl-color-accent-high: #f0c9a6;
+	--sl-color-white: #f1f2f3;
+	--sl-color-gray-1: #e4e5e9;
+	--sl-color-gray-2: #c7c9d0;
+	--sl-color-gray-3: #9194a2;
+	--sl-color-gray-4: #545868;
+	--sl-color-gray-5: #2f323f;
+	--sl-color-gray-6: #1b1d26;
+	--sl-color-black: #101219;
+
+	--aa-amber: #d9a441;
+	--aa-red: #e08a80;
 
 	/* Source types */
 	--aa-bible: #e08f97;
@@ -41,18 +44,21 @@
 }
 
 :root[data-theme='light'] {
-	--sl-color-accent-low: #f5e2d2;
+	--sl-color-accent-low: #f7e6d8;
 	--sl-color-accent: #9a4e1c;
-	--sl-color-accent-high: #4e2a11;
-	--sl-color-white: #1d1814;
-	--sl-color-gray-1: #2d261f;
-	--sl-color-gray-2: #4a4037;
-	--sl-color-gray-3: #776a5b;
-	--sl-color-gray-4: #a99a87;
-	--sl-color-gray-5: #d8cdbd;
-	--sl-color-gray-6: #eee7dc;
-	--sl-color-gray-7: #f6f1e9;
-	--sl-color-black: #fcfaf6;
+	--sl-color-accent-high: #5c2e10;
+	--sl-color-white: #101219;
+	--sl-color-gray-1: #1b1d26;
+	--sl-color-gray-2: #2f323f;
+	--sl-color-gray-3: #545868;
+	--sl-color-gray-4: #9194a2;
+	--sl-color-gray-5: #c7c9d0;
+	--sl-color-gray-6: #e4e5e9;
+	--sl-color-gray-7: #f1f2f3;
+	--sl-color-black: #ffffff;
+
+	--aa-amber: #9a6a12;
+	--aa-red: #a8443a;
 
 	--aa-bible: #8c2f39;
 	--aa-quran: #2c6a4d;
@@ -61,8 +67,15 @@
 	--aa-source: #3f5a7c;
 }
 
+/* Titles one step softer than Starlight's default, so they sit closer to the body text. */
+h1#_top,
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6) {
+	color: var(--sl-color-gray-1);
+}
+
 /* Header */
 .site-title {
+	color: var(--sl-color-gray-1);
 	font-weight: 700;
 	letter-spacing: -0.01em;
 }
@@ -73,8 +86,12 @@
 /* Sidebar: quiet links, a thin accent bar for the current page (instead of a filled block). */
 .sidebar-content > ul > li > details > summary .group-label > span {
 	font-size: var(--sl-text-base);
-	font-weight: 700;
-	color: var(--sl-color-white);
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+}
+.sidebar-content .large {
+	font-weight: 500;
+	color: var(--sl-color-gray-2);
 }
 .sidebar-content a {
 	transition: color var(--aa-ease);
@@ -128,4 +145,25 @@ h1#_top {
 	.hero > img {
 		width: min(100%, 22rem);
 	}
+}
+
+/* Asides (:::note, :::tip, …) in the same style as blockquotes: a light accent tint, no bright blue or purple. */
+.starlight-aside {
+	border-radius: 0 var(--aa-radius) var(--aa-radius) 0;
+}
+.starlight-aside--note,
+.starlight-aside--tip {
+	--sl-color-asides-border: var(--sl-color-accent);
+	--sl-color-asides-text-accent: var(--sl-color-accent-high);
+	background-color: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
+}
+.starlight-aside--caution {
+	--sl-color-asides-border: var(--aa-amber);
+	--sl-color-asides-text-accent: var(--aa-amber);
+	background-color: color-mix(in srgb, var(--aa-amber) 8%, transparent);
+}
+.starlight-aside--danger {
+	--sl-color-asides-border: var(--aa-red);
+	--sl-color-asides-text-accent: var(--aa-red);
+	background-color: color-mix(in srgb, var(--aa-red) 8%, transparent);
 }

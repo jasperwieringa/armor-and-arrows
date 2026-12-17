@@ -36,15 +36,6 @@
 	font-size: 0.92rem;
 }
 
-/* Plain blockquotes ("> …") are used as key statements. */
-.sl-markdown-content > blockquote {
-	border-inline-start: 3px solid var(--sl-color-accent);
-	background: color-mix(in srgb, var(--sl-color-accent) 7%, transparent);
-	padding: 0.75rem 1rem;
-	border-radius: 0 var(--aa-radius) var(--aa-radius) 0;
-	font-style: normal;
-	color: var(--sl-color-white);
-}
 
 /* ── Question and short answer (from frontmatter) ── */
 .aa-question,
@@ -83,14 +74,14 @@
 	font-size: var(--sl-text-sm);
 }
 
-/* ── Typed source quotations (:::bible, :::quran, …) ── */
+/* ── Typed source quotations (:::bible, :::quran, …) ──
+   Same markup and shape as Starlight's asides (:::note); the colour shows the kind of source. */
 .sl-markdown-content .quote {
 	--q: var(--aa-source);
+	--sl-color-asides-border: var(--q);
+	--sl-color-asides-text-accent: var(--q);
 	margin: 1.5rem 0;
-	border: 1px solid color-mix(in srgb, var(--q) 30%, transparent);
-	background: color-mix(in srgb, var(--q) 6%, transparent);
-	border-radius: var(--aa-radius);
-	padding: 0.75rem 1.25rem 0.9rem;
+	background-color: color-mix(in srgb, var(--q) 7%, transparent);
 }
 .quote--bible { --q: var(--aa-bible) !important; }
 .quote--quran { --q: var(--aa-quran) !important; }
@@ -99,29 +90,24 @@
 .quote--source { --q: var(--aa-source) !important; }
 
 .sl-markdown-content .quote__caption {
-	display: flex;
 	flex-wrap: wrap;
-	gap: 0.2rem 0.6rem;
-	align-items: baseline;
-	font-size: var(--sl-text-sm);
-	line-height: 1.4;
-	color: var(--sl-color-gray-2);
+	column-gap: 0.5rem;
 }
-.quote__kind {
-	padding: 0.1rem 0.55rem;
-	border-radius: 999px;
-	background: color-mix(in srgb, var(--q) 16%, transparent);
-	font-size: 0.72rem;
-	font-weight: 650;
-	color: var(--q);
+.quote__kind:not(:last-child)::after {
+	content: '·';
+	margin-inline-start: 0.5rem;
+	color: var(--sl-color-gray-3);
 }
-.quote__caption a,
-.quote__ref {
+.sl-markdown-content .quote__caption .quote__ref {
 	font-weight: 600;
-	color: var(--sl-color-white);
+	color: var(--sl-color-gray-1);
+}
+a.quote__ref {
+	text-decoration: underline;
+	text-decoration-color: var(--sl-color-gray-4);
 }
 .sl-markdown-content .quote__body {
-	margin: 0.4rem 0 0;
+	margin: 0.5rem 0 0;
 	padding: 0;
 	border: 0;
 	background: none;
@@ -133,17 +119,9 @@
 .sl-markdown-content .quote__body > :first-child {
 	margin-top: 0;
 }
+/* Starlight already draws the fold arrow for <details> in content. */
 details.quote > summary {
 	cursor: pointer;
-	list-style: none;
-}
-details.quote > summary::before {
-	content: '▸';
-	color: var(--q);
-	font-size: 0.8rem;
-}
-details.quote[open] > summary::before {
-	content: '▾';
 }
 
 /* ── Glossary notes (:::term) ── */
@@ -208,7 +186,7 @@ details.term > summary {
 	font-family: var(--aa-font-read);
 	font-size: 1.08rem;
 	font-weight: 600;
-	color: var(--sl-color-white);
+	color: var(--sl-color-gray-1);
 	text-decoration: none;
 }
 .aa-overview li a:hover {
@@ -281,7 +259,7 @@ details.term > summary {
 	font-size: var(--sl-text-xl);
 	font-weight: 700;
 	letter-spacing: -0.01em;
-	color: var(--sl-color-white);
+	color: var(--sl-color-gray-1);
 }
 .aa-card__intro {
 	flex: 1;

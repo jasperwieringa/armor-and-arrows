@@ -7,7 +7,7 @@ sidebar:
   order: 8
 ---
 
-:::tip[Quick answer]
+:::note[Quick answer]
 The verses below are often very descriptive, never prescriptive! The brutal language reflects the reality of ancient warfare, not God's moral approval:
 - Rape is condemned [Deuteronomy 22:25-27](https://www.bible.com/bible/3523/DEU.22.25-27).
 - Murder of innocents is abhorred [Proverbs 6:16-17](https://www.bible.com/bible/3523/PRO.6.16-17).
@@ -24,7 +24,10 @@ Now go, attack the Amalekites and totally destroy all that belongs to them. Do n
 When we read the verse in its cultural context, we can refer to something that is called "war hyperbole", these are statements that are exaggerated and are not meant to be taken literally. This is somewhat similar when someone says to an opposing team "we will utterly destroy you". 
 We see something similar on the Merneptah Stele, which is an inscription by Merneptah, who was a pharaoh in ancient Egypt who reigned from 1213 to 1203BC. On his Stele he wrote:
 
-> Israel is laid waste-its seed is no more
+<!-- CHECK: wording and page taken from Wikipedia ("Merneptah Stele"), which cites Hasel 2008, p. 52. Verify against the book. -->
+:::source[Merneptah Stele]{cite="hasel-2008, 52"}
+Israel is laid waste-its seed is no more
+:::
 
 We know that the Israelites were not entirely laid to waste and that the seed of Israel remained.
 If the Amalekites were actually completely destroyed (as per command in 1 Samuel 15:3), we should not find any mention of this nation after the verse, but we do:
