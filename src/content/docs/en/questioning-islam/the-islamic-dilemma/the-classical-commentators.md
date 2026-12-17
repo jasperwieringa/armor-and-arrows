@@ -69,7 +69,7 @@ They changed the description of the Messenger of God, may God bless him and gran
 The verse indicates that the Jewish rabbis changed the description of the Prophet, peace and blessings be upon him, in their books, because if it had not remained, it would not have been valid to rule by it.
 :::
 
-:::note[Conclusion]
+:::note[In short]
 If the Jews changed the appearance of the messenger of Islam, how would they know what to change? This change could only have taken place after they already knew about the appearance of Muhammad.
 :::
 

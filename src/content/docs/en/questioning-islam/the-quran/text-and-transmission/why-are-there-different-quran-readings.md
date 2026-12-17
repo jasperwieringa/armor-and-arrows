@@ -110,7 +110,10 @@ Hafs *"He **would not have** made it known to you"* (fa-lan yudriyakum)
 Qunbul *"He **would surely have** made it known to you"* (fa-layudriyakum)
 
 **The Tafsir of al-Jalalayn confirms the variant reading**
-*"...the lā of wa-lā adrākum is for negation and is a supplement to what preceded; a variant reading has the lām sc. la-adrākum"* [@al-jalalayn-nd]
+
+:::tafsir[al-Jalalayn on Surah 10:16]{cite="al-jalalayn-nd"}
+...the lā of wa-lā adrākum is for negation and is a supplement to what preceded; a variant reading has the lām sc. la-adrākum
+:::
 
 ## Surah 11:81
 Hafs *"Lot was commanded to bring his family, **excluding his wife**, and don't let anyone look back."*

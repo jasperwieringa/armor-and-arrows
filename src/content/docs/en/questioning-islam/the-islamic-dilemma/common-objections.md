@@ -25,7 +25,7 @@ The claim that the Biblical authors are anonymous or unknown is contradicted by 
 The demand that an author must mention his name within the text to be credible is a methodological trap for the Muslim:
 * The Quran itself nowhere mentions the names of the companions (Sahaba) who actually wrote down, collected, or compiled the verses of the Quran after the death of Muhammad.
 
-:::note[Conclusion]
+:::note[In short]
 If anonymity of the writers equals unreliability, then the Muslim would have to reject the current compilation of the Quran on the same grounds.
 :::
 
@@ -36,7 +36,7 @@ The idea of a single, 'descended' book clashes with both history and the text of
 * There is not a single piece of historical evidence, no manuscript, and no citation from early church fathers indicating that a 'Gospel of Jesus' (written by Himself or given to Him as a physical book) ever existed.
 * The Quran speaks of the Injil as something the Christians in the 7th century physically possessed. As we will see later, their text (such as the Syriac Peshitta) had already consisted exclusively of the four known Gospels for centuries.
 
-:::note[Conclusion]
+:::note[In short]
 The Quran itself speaks of the Torah in the singular, while the Torah actually consists of five different books. The same applies to the word 'Al-Kitab' (The Book). The Quran uses this term for the entire revelation. If 'The Book' can consist of many books, then 'The Gospel' can as well.
 :::
 
@@ -51,7 +51,7 @@ The claim that the Gospels were written too late to be reliable poses a direct t
 - The most important Islamic sources regarding the life of Muhammad (Hadith) were only written down and collected 200 to 250 years after his death. 
 - The biography of Muhammad (Sirat Rasul Allah) dates from more than 125 years after his death.
 
-:::note[Conclusion]
+:::note[In short]
 If an interval of 30 to 60 years makes the Gospels unreliable, how can we then trust the Hadith or the biography of Muhammad?
 :::
 
@@ -71,7 +71,7 @@ The Muslim rejects the Gospels of Matthew, Mark, Luke, and John because they are
 - The dating is unknown. 
 - The existence is unproven.
 
-:::note[Conclusion]
+:::note[In short]
 You cannot reject the Gospel based on criteria that your own alternative (Injil) fails to meet.
 :::
 

@@ -64,10 +64,10 @@ Uthman’s response was drastic:
 
 One warning voiced to Uthman captures the urgency of the moment:
 
-:::source
-Save this nation before they differ about the book, like the Jews and the Christians before us!
+:::hadith[Sahih al-Bukhari 4987]{href="https://sunnah.com/bukhari:4987"}
+Save this nation before they differ about the Book (Qur'an) as Jews and the Christians did before.
 :::
 
-:::note
+:::note[In short]
 Far from being preserved without alteration, the Quran’s history reveals crisis, loss, and deliberate standardization—very different from the open and diverse transmission of the Bible. There are several Islamic sources that tell us that verses were [altered, lost and forgotten](/en/questioning-islam/the-quran/text-and-transmission/has-the-quran-been-perfectly-preserved/#altered-lost-or-forgotten-verses).
 :::

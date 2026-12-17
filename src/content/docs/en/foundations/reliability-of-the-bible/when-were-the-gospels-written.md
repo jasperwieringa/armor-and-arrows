@@ -38,7 +38,10 @@ The books of Acts does not mention important events like:
 - The events that were leading up to the Jewish-Roman war (66-135AD).
 
 **The persecutions of Nero (64AD)**
-*"In 64AD, the first systematic slaughter of Christians began, sponsored by the Roman emperor Nero Claudius Caesar Augustus Germanicus, the seventh Caesar, inaugurating what would become state-sponsored terrorism against Christians, periodically, through the ages."* [@landmark-events-nd]
+
+:::source[Landmark Events, “Nero’s Persecutions Begin”]{cite="landmark-events-nd"}
+In 64AD, the first systematic slaughter of Christians began, sponsored by the Roman emperor Nero Claudius Caesar Augustus Germanicus, the seventh Caesar, inaugurating what would become state-sponsored terrorism against Christians, periodically, through the ages.
+:::
 
 **The death of important Christian figures like Paul (~67AD)**
 According to ancient sources such as Clement, Dionysius, Eusebius and Tertullian, Paul was executed by beheading, a death befitting a Roman citizen.

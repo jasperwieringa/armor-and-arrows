@@ -41,7 +41,7 @@ This description aligns perfectly with the accounts found in the Gospel of Luke,
 Then Jesus said, "Father, forgive them, for they do not know what they are doing." And they cast lots to divide his clothing.
 :::
 
-:::note[Conclusion]
+:::note[In short]
 If Muhammad was speaking of any other prophet, show me any writing from the entire history of the world where a prophet was beaten and wounded, uttering these exact words, other than Jesus.
 :::
 

@@ -40,14 +40,26 @@ He is the One Who has revealed to you ˹O Prophet˺ the Book, of which **some ve
 The speech of the man they imply is obscure while this is clear Arabic.
 :::
 
-**Injil (Surah 5:46, 57:27)** - Injil is of Greek origin (Evangelion) meaning Gospel
+:::term[Injil]
+Injil is of Greek origin (Evangelion) meaning Gospel (Surah 5:46, 57:27).
+:::
 
-**Tawrat (Surah 2:53, 5:44)** - Tawrat is of Hebrew origin (Torah) meaning Torah
+:::term[Tawrat]
+Tawrat is of Hebrew origin (Torah) meaning Torah (Surah 2:53, 5:44).
+:::
 
-**Fir'awn (Surah 10:90, 28:3)** - Fir'awn is of Egyptian origin (Par'oh) meaning Pharaoh
+:::term[Fir'awn]
+Fir'awn is of Egyptian origin (Par'oh) meaning Pharaoh (Surah 10:90, 28:3).
+:::
 
-**Iblis (Surah 2:34, 18:50)** - Iblis is of Greek origin (Diabolos) meaning Satan
+:::term[Iblis]
+Iblis is of Greek origin (Diabolos) meaning Satan (Surah 2:34, 18:50).
+:::
 
-**Zanjabil (Surah 76:17)** - Zanjabil is of Persian origin (Zanjabil) meaning ginger
+:::term[Zanjabil]
+Zanjabil is of Persian origin (Zanjabil) meaning ginger (Surah 76:17).
+:::
 
-**Sijjil (Surah 11:82, 105:4)** - Sijjil is of Persian origin (Sang-e gil) meaning stone of clay
+:::term[Sijjil]
+Sijjil is of Persian origin (Sang-e gil) meaning stone of clay (Surah 11:82, 105:4).
+:::
