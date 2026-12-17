@@ -1,13 +1,13 @@
 ---
 title: Did Muhammad have divine knowledge?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/Muhammad/Divine knowledge.md
 ---
 
 Here are a couple of topics that show Muhammad was not divinely inspired but just followed what was commonly known in his time.
+
 ## Reproduction
 
 :::hadith[Al-Bukhari, n.d., Sahih al-Bukhari, Hadith 3329]{href="https://sunnah.com/bukhari:3329"}

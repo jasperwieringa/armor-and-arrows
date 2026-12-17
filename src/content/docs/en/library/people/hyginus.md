@@ -1,12 +1,11 @@
 ---
 title: Hyginus
 kind: reference
-status: migrated
+status: draft
 lived: 136–142 AD
 sidebar:
   order: 136
   label: Hyginus (136–142)
-source: References to authors/Hyginus (136 - 142AD).md
 ---
 
 Hyginus was the ninth Bishop of Rome. 

@@ -1,12 +1,11 @@
 ---
 title: Alexander of Rome
 kind: reference
-status: migrated
+status: draft
 lived: 105–115 AD
 sidebar:
   order: 105
   label: Alexander of Rome (105–115)
-source: References to authors/Alexander of Rome (105 - 115AD).md
 ---
 
 Alexander of Rome was the sixth Bishop of Rome, succeeding [Evaristus](/en/library/people/evaristus/). 

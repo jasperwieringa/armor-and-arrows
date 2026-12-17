@@ -1,10 +1,9 @@
 ---
 title: Is there free will in Islam?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Islam/Other/No free will in Islam.md
 ---
 
 According to traditional Islamic texts, genuine free will does not exist. Our entire lives—what we do every day and where we end up after we die—were decided and written down long before we were even created. The Quran makes this clear, pointing out that people cannot even choose God on their own unless God first allows them to make that choice:

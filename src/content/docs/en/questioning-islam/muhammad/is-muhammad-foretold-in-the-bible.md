@@ -2,10 +2,9 @@
 title: Is Muhammad foretold in the Bible?
 question: The Quran makes the claim that the Jews and Christians will find Muhammad written in their scriptures.
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Muhammad/Was not prophesied.md
 ---
 
 :::quran[Surah 7:157]
@@ -17,6 +16,7 @@ And remember when Jesus, son of Mary, said, 'O children of Israel! I am truly Al
 :::
 
 Muslims will often quote Deuteronomy 18:18, Song of Songs 5:16 or John 14:16.
+
 ## Deuteronomy 18:18
 Some Muslim apologists claim that Deuteronomy 18:18 is a prophecy about Muhammad:
 
@@ -43,6 +43,7 @@ The promised prophet must be like Moses. Not just a prophet, but a mediator of t
 | Interceded for the people | ✅ Exodus 32:11-14 | ✅ 1 Timothy 2:5, Luke 23:34 | ❌ No intercession in Islam                        |
 
 Based on the criterion, Jesus fits the description perfectly, Muhammad did not.
+
 ## Song of Songs 5:16
 Muslims use the Hebrew word **machmadim** in Song of Songs 5:16 to try and prove that this is about Muhammad.
 
@@ -55,6 +56,7 @@ His speech is most sweet, and he is altogether **desirable**¹
 :::
 
 When we look at [other verses in the Bible that use the word **machmad**](https://biblehub.com/hebrew/strongs_4261.htm), we will quickly realize that the claim makes no sense (1 Kings 20:6; Lamentations 1:10; Lamentations 1:11; Ezekiel 24:16; Ezekiel 24:21; Ezekiel 24:25; Hosea 9:6; Hosea 9:16; Joel 4:5).
+
 ### Comparison
 Let's replace every instance of **machmadim** with **Muhammad** in just 3 verses and see whether it could be about a man named Muhammad:
 
@@ -73,6 +75,7 @@ All her people sigh, they seek bread; they have given their Muhammad for food to
 Muhammad comes from the root hammd, which means "to praise" or" praiseworthy."
 The Hebrew term **machmadim** comes from the root **machmad**, meaning "desirable".
 The term **machmadim** has no semantic parallel with Muhammad.
+
 ## John 14:16
 Some argue that the **Advocate** (Paraclete) promised by Jesus in the Gospel of John refers to the coming of Muhammad.
 
@@ -81,6 +84,7 @@ And I will ask the Father, and he will give you another Advocate, to be with you
 :::
 
 However, the text provides three specific criteria that challenge this identification:
+
 ### 1. The Test of Presence
 Jesus describes the Advocate as someone the disciples already recognized:
 
@@ -89,6 +93,7 @@ You know him because he abides with you, and he will be in you.
 :::
 
 If the Advocate was already "abiding with" the disciples in the first century and was "in" them spiritually, it cannot be a person born centuries later.
+
 ### 2. The Test of Identity
 Jesus explicitly defines exactly who and what the Advocate is later in the same conversation:
 
@@ -99,6 +104,7 @@ But the Advocate, the Holy Spirit, whom the Father will send in my name.
 The text provides its own dictionary definition. It identifies the Advocate as the **Holy Spirit**, not a human messenger or prophet.
 
 John also says that this Advocate abides by the disciples already. Was Muhammad already with the disciples?
+
 ### 3. The Test of Mission
 Jesus explains that the Advocate’s primary role is to glorify Jesus specifically:
 

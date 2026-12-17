@@ -2,10 +2,9 @@
 title: Why did Jesus not have the adulteress stoned?
 question: Why did Jesus not stone the woman for adultery in John 8:3-11, when it was the law of Moses to do so?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Christianity/Jesus/Did not follow the law.md
 ---
 
 :::bible[John 8:7]

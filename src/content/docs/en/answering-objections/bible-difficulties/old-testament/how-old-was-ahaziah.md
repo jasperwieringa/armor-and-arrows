@@ -2,10 +2,9 @@
 title: How old was Ahaziah when he began to reign?
 question: What was the age of Ahaziah when he began to reign?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Contradictions/Old Testament/Age of Ahaziah when he began to reign.md
 ---
 
 ## 2 Kings 8:26 vs 2 Chronicles 22:2

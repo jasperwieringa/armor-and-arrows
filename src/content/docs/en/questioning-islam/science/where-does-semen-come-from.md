@@ -2,10 +2,9 @@
 title: Where does semen come from? (Surah 86:6–7)
 question: If the Quran is from God, then why is it scientifically wrong about where semen comes from?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Scientific objections/Reproductive biology.md
 ---
 
 :::quran[Surah 86:6-7]
@@ -23,6 +22,7 @@ When we compare the Quran with the writings of Galen (2nd Century AD), we see th
 | 3. Female contribution        | Possibly implied by "tarā'ib" (some interpret as woman's chest area); unclear in the verse         | Believed women also emit a seminal substance; both sexes contribute "seed"        | Female contributes ovum (egg), not semen; only male produces sperm                                                                       |
 | 4. Connection to embryology   | This fluid is the starting point of human creation (preceding the alaqah stage)                    | Semen contains formative powers (sperma + pneuma) that shape the embryo           | Fertilization occurs when sperm penetrates egg, forming a zygote                                                                         |
 | 5. Interpretive flexibility   | Some modern apologists argue "between backbone and ribs" refers to general torso or gonadal origin | Galen was seen as authoritative for centuries, influencing later Islamic medicine | Verified by imaging, histology, and molecular biology                                                                                    |
+
 1. ❌Both Quran and Galen are anatomically incorrect
 2. ⚠️Quran is vaguely correct in calling it "ejected" but lacks physiological accuracy; Galen is speculative
 3. ❌Both Quran and Galen reflect outdated reproductive biology

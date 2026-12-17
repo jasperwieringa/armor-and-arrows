@@ -1,10 +1,9 @@
 ---
 title: Early Quran manuscripts
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Archeology/Islam/Manuscript evidence.md
 ---
 
 - **Sana'a manuscript (DAM 01-27.1)** - Contains portions of Surahs 2, 8, 11, 12, 13, 15, and 18-20 and features two layers:

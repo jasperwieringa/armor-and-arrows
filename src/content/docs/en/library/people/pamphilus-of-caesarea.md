@@ -1,12 +1,11 @@
 ---
 title: Pamphilus of Caesarea
 kind: reference
-status: migrated
+status: draft
 lived: 240–309 AD
 sidebar:
   order: 240
   label: Pamphilus of Caesarea (240–309)
-source: References to authors/Pamphilus of Caesarea (240 - 309AD).md
 ---
 
 Pamphilus of Caesarea was a prominent presbyter and an eminent biblical scholar in the early church. 
@@ -16,4 +15,5 @@ A devoted admirer of [Origen](/en/library/people/origen/), Pamphilus significant
 | Referenced by                           | Referenced in                                                                                                                                                                |
 | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Eusebius of Caesarea](/en/library/people/eusebius-of-caesarea/) | EH 7.32.25 - Pamphilus named as Eusebius’s own teacher and a martyr.<br>EH 8.13.7 - praised as a model of excellence.<br>EH 6.32.3 - remembered for his library at Caesarea. |
+
 EH (Ecclesiastical History)

@@ -1,10 +1,9 @@
 ---
 title: Conclusion
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Islam/The Islamic dilemma/Conclusion.md
 ---
 
 The Christian Scriptures were established and canonized centuries before the life of Muhammad.

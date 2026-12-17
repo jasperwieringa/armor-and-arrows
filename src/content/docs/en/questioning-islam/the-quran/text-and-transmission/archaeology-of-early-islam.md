@@ -1,10 +1,9 @@
 ---
 title: Archaeology of early Islam
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Archeology/Islam/Archeological finds.md
 ---
 
 - **Murayghan inscription (552AD)** - Records Abraha's military campaigns and achievements

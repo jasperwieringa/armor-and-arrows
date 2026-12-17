@@ -2,10 +2,9 @@
 title: Was Paul speaking by the Spirit?
 question: Paul was cursing Jesus and was therefore not speaking by the Spirit.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Paul/Was not speaking by the Spirit.md
 ---
 
 :::bible[Galatians 3:13]

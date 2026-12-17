@@ -1,11 +1,10 @@
 ---
 title: Worldviews compared
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
 draft: true
-source: Atheism/Apologetics (old).md
 ---
 
 The Atheistic Worldview

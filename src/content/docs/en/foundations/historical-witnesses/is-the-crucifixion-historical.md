@@ -1,13 +1,13 @@
 ---
 title: Is the crucifixion of Jesus historical?
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Jesus/The crucifixion/Sources for the crucifixion.md
 ---
 
 The crucifixion is the best established fact of the ancient world. According to Bart Ehrman, Jesus' earliest followers had experiences that they thought were appearances of the risen Jesus. Virtually nobody disputes that. Bart Ehrman says that it is determined historically.
+
 ## Early Christian sources
 * **Mark (c. 50AD)** - *"Then Jesus gave a loud cry and breathed his last."* ([Mark 15:37](https://www.bible.com/bible/3523/MRK.15.37))
 * **Matthew (c. 50-60AD)** - *"Then Jesus cried again with a loud voice and breathed his last."* ([Matthew 27:50](https://www.bible.com/bible/3523/MAT.27.50))
@@ -20,6 +20,7 @@ The crucifixion is the best established fact of the ancient world. According to 
 * **Polycarp (110-135AD)** - Disciple of John. *"...our Lord Jesus Christ, who endured even death for our sins..."* [@polycarp-110]
 * **The Gospel of Truth (140-160AD)** - *"He was nailed to a cross."* [The Gospel of Truth](http://gnosis.org/naghamm/got.html)
 * **Justin Martyr (c. 155AD)** - Philosopher and apologist in Rome. *"They pierced my hands and my feet ... these things did happen, you can verify from the Acts of Pontius Pilate."* [@justin-martyr-155]
+
 ## Non-Christian sources
 - **The Dead Sea Scrolls (200BC)** - Prophetic writings ([Psalms 22](https://www.bible.com/bible/3523/PSA.22), [Isaiah 53](https://www.bible.com/bible/3523/ISA.53), [Ezekiel 16:63](https://www.bible.com/bible/3523/EZK.16.63))
 - **Thallus (c. 52AD)** - Pagan historian (fragment preserved by Julius Africanus, 3rd c.) Mentions the *"fearful darkness"* at Jesus' crucifixion, explaining it as a solar eclipse.
@@ -48,6 +49,7 @@ From noon on, darkness came over the whole land until three in the afternoon.
 :::
 
 ![NASA lunar eclipse](../../../../../assets/images/nasa-lunar-eclipse.png)
+
 ## Forensic Historical Data
 The Han Dynasty annals provide a startling parallel to the Biblical narrative. Recorded by court astronomers with no knowledge of events in Judea, these entries are cited for their descriptive "coincidences." One specific entry stands out from the reign of Emperor Guangwu, dated to **c. 31–33 AD** (Han Dynasty: 7th Year of Jianwu, Month 3, Day _Gui Hai_).
 
@@ -60,6 +62,7 @@ On the day of Gui Hai, the last day of the month, there was a solar eclipse. The
 :::
 
 This record describes an "impossible" solar eclipse. Because it occurred during the Passover season (a full moon), Han astronomers viewed it as a celestial "swap" of the natural order (_Yin and Yang_). The resulting edict is unique in Chinese history; it is the only instance of an Emperor claiming that the sins of the entire population were being placed upon "one man" to restore cosmic balance.
+
 ### Reliability of the Record
 The Han Dynasty utilized a rigorous, three-step recording process that ensured historical integrity:
 
@@ -69,6 +72,7 @@ The Han Dynasty utilized a rigorous, three-step recording process that ensured h
 
 The declaration *"The sins of the people are now on one man"* remained in the sealed imperial archives for centuries.
 The Han scribes had no contact with the early Christian movement; they were simply documenting a terrifying celestial event and the Emperor’s subsequent national pardon.
+
 ## Conclusion
 The Gospel accounts are reliable and the crucifixion of Jesus is historically credible for three very important reasons:
 1. **Early eyewitness testimony** - The Gospels reflect a firsthand account of the people who knew Jesus. This is supported by early church fathers like Papias, Irenaeus, and Clement of Alexandria. All of these accounts circulated within the lifetime of eyewitnesses, allowing the early church to preserve accurate details.

@@ -1,10 +1,9 @@
 ---
 title: The Gospel Muhammad knew
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/The Islamic dilemma/The Gospel Muhammad knew.md
 ---
 
 The Quran and early Islamic traditions create an inescapable dilemma. To claim the Bible is corrupt requires believing in a global conspiracy that altered thousands of manuscripts across hostile borders and in many languages, without being noticed.

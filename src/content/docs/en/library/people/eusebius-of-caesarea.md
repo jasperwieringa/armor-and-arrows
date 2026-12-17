@@ -1,12 +1,11 @@
 ---
 title: Eusebius of Caesarea
 kind: reference
-status: migrated
+status: draft
 lived: 260–339 AD
 sidebar:
   order: 260
   label: Eusebius of Caesarea (260–339)
-source: References to authors/Eusebius of Caesarea (260 - 339AD).md
 ---
 
 Eusebius of Caesarea is widely celebrated as the "Father of Church History." 

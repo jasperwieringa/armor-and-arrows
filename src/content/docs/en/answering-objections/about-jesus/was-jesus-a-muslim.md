@@ -2,10 +2,9 @@
 title: Was Jesus a Muslim?
 question: Jesus was prostrating while praying, therefore he is a Muslim.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Christianity/Jesus/Was a Muslim.md
 ---
 
 :::bible[Luke 22:41]

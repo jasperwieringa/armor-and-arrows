@@ -1,12 +1,11 @@
 ---
 title: Tertullian
 kind: reference
-status: migrated
+status: draft
 lived: 155–240 AD
 sidebar:
   order: 155
   label: Tertullian (155–240)
-source: References to authors/Tertullian (155 - 240AD).md
 ---
 
 Tertullian was one of the most influential early Christian writers and theologians of the Latin-speaking church. He is often called the "Father of Latin Christianity" and the "Founder of Western theology" because he was the first to write extensive Christian works in Latin instead of Greek.

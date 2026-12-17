@@ -2,10 +2,9 @@
 title: Did anyone ascend to heaven before Jesus?
 question: Did anyone ever ascend into Heaven besides Jesus?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 9
-source: Christianity/Contradictions/Old Testament/Did anyone ever ascend into Heaven besides Jesus.md
 ---
 
 ## John 3:13 vs 2 Kings 2:11

@@ -1,13 +1,13 @@
 ---
 title: The Bible and the Quran compared
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Quran vs Bible.md
 ---
 
 When comparing the Bible and the Quran, the differences are striking. The Bible is a collection of writings spread across centuries, continents, and authors, yet unified in message and purpose. The Quran, on the other hand, is a single book claimed to be revealed in one place, through one man, over a short span of time. This section highlights historical, textual, and theological contrasts that expose the weaknesses of the Quran while showing the strength and reliability of the Bible. These points are not meant to mock Muslims but to lovingly point them to the Word of God that truly endures.
+
 ## Structure of the Texts
 
 **Quran**
@@ -23,6 +23,7 @@ When comparing the Bible and the Quran, the differences are striking. The Bible 
 - ~46 authors
 - 3 languages (Hebrew, Aramaic and Greek)
 - Revealed over 1600 years
+
 ## Biblical Awareness vs. Confusion in the Quran
 **Quran**
 - The Quran shows little awareness of the Old and New Testament, quoting Scripture only once (Exodus 21:24).
@@ -39,6 +40,7 @@ When comparing the Bible and the Quran, the differences are striking. The Bible 
 **Bible**
 - The New Testament, by contrast, contains 4356 direct quotations and allusions to the Old Testament.
 - The New Testament is deeply rooted in the Hebrew Scriptures and flows naturally from them.
+
 ## Transmission of the Texts
 **Quran - Controlled Transmission**
 - The Quran was copied under centralized authority.
@@ -49,6 +51,7 @@ When comparing the Bible and the Quran, the differences are striking. The Bible 
 - Copied freely across languages and regions without enforced uniformity.
 - More manuscripts mean more variants, but also a stronger foundation for textual comparison.
 - Multiple independent witnesses give high confidence in the Bible’s authenticity.
+
 ## Standardization of the Quran
 After Muhammad’s death in 632AD, Islam was shaken by the Ridda Wars (Wars of Apostasy). One of the most decisive battles was al-Yamama, where many early Muslims who had memorized the Quran (ḥuffāẓ) were killed. This sudden loss alarmed leaders who feared large portions of the Quran could be forgotten.
 

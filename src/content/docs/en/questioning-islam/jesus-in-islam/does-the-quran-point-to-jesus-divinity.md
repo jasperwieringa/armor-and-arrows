@@ -1,10 +1,9 @@
 ---
 title: Does the Quran point to the divinity of Jesus?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Jesus/Is God.md
 ---
 
 ## The attributes of Allah

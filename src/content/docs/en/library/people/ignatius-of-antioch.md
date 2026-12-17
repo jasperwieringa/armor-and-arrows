@@ -1,12 +1,11 @@
 ---
 title: Ignatius of Antioch
 kind: reference
-status: migrated
+status: draft
 lived: 35–107 AD
 sidebar:
   order: 35
   label: Ignatius of Antioch (35–107)
-source: References to authors/Ignatius of Antioch (35 - 107AD).md
 ---
 
 Ignatius of Antioch was the third bishop of Antioch and an influential Apostolic Father. 

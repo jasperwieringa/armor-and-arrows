@@ -1,12 +1,11 @@
 ---
 title: Origen
 kind: reference
-status: migrated
+status: draft
 lived: 185–253 AD
 sidebar:
   order: 185
   label: Origen (185–253)
-source: References to authors/Origen (185 - 253AD).md
 ---
 
 Origen was one of the most brilliant, prolific, and complex scholars of the early church. 
@@ -18,4 +17,5 @@ Succeeding [Clement of Alexandria](/en/library/people/clement-of-alexandria/) as
 | [Eusebius of Caesarea](/en/library/people/eusebius-of-caesarea/)  | EH 6.2.1<br>EH 6.24-25<br>EH 6.39 |
 | [Pamphilus of Caesarea](/en/library/people/pamphilus-of-caesarea/) | Apology for Origen                |
 | [Jerome](/en/library/people/jerome/)                  | On Illustrious Men (ch. 54)       |
+
 EH (Ecclesiastical History)

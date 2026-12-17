@@ -2,10 +2,9 @@
 title: If Jesus is God, how could he die?
 question: If Jesus is God how is it that he died?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/God/Cannot die.md
 ---
 
 ## Answer

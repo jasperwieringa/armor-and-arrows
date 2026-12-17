@@ -2,10 +2,9 @@
 title: In how many days did Allah create the universe?
 question: In how many days did Allah create the universe?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Contradictions/Creation.md
 ---
 
 ## Surah 7:54 vs Surah 41:9-12

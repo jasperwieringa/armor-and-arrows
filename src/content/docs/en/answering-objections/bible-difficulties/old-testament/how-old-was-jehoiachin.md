@@ -2,10 +2,9 @@
 title: How old was Jehoiachin when he began to reign?
 question: What was the age of Jehoiachin when he began to reign?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Contradictions/Old Testament/Age of Jehoiachin when he began to reign.md
 ---
 
 ## 2 Chronicles 36:9 vs 2 Kings 24:8

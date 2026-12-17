@@ -1,10 +1,9 @@
 ---
 title: How the classical commentators read these verses
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/The Islamic dilemma/Testimony of Tafsirs.md
 ---
 
 You might be thinking: "Isn't this just viewing the Quran through a Christian lens?" This is a crucial point, and the refutation is simple: the evidence we present is not Christian, but is drawn from the earliest Islamic traditions and the works of their own most respected scholars.
@@ -12,6 +11,7 @@ You might be thinking: "Isn't this just viewing the Quran through a Christian le
 Instead of offering our own interpretation, we look to the most respected sources within Islam itself: the classical scholars and commentators who laid the foundations of the tradition. How did they understand the verses regarding the previous Scriptures?
 
 Their consensus was remarkably unanimous for centuries: the so-called 'corruption' of the Bible referred to a distortion of the meaning, not a physical alteration of the text.
+
 ## Surah 2:42
 Muqātil ibn Sulaymān (d. 767AD) and al-Tabarī (d. 923AD) understood the phrase "do not conceal the truth" to be about the matter of Muhammad. According to Muqātil, the Jews knew that Muhammad was a prophet and that his description is in the Torah, but they concealed this information.
 
@@ -81,6 +81,7 @@ O Allah, we ask you in the name of the prophet whom we find in our book, so that
 :::
 
 This description indicates that the Torah must've been considered intact in order for the story to make any sense. 
+
 ## Surah 3:78
 This verse seems to refer to a verbal action of some kind. Just like with Surah 2:79, the main object of change is the alleged description of the messenger of Islam. The main location of this change is within the Torah and the main falsifiers are the Jews of Medina.
 
@@ -126,6 +127,7 @@ The claim that the people of the book changed the book, rests purely on the auth
 Second, al-Bukhari's tradition contradicts the vast majority of stories of encounters with Muhammad that are told in Muslim commentaries and other early Islamic writings—including Sahih al-Bukhari. Almost all of these stories picture an intact Torah in the hands of the Jews of Medina.
 
 Third, besides contradicting the Quran and the understandings of Muslim commentators, the tradition has several other curious features. For example, Muhammad speaks about the book (kitab) that was revealed to him, and yet Muslim tradition tells of the recitations being collected into a book only after the death of Muhammad. 
+
 ## Surah 5:41
 Muhammad had the Torah placed on the judgement seat and cast judgement on the Jews of Medina by it:
 

@@ -2,10 +2,9 @@
 title: Is Quranic embryology accurate?
 question: If the Quran is from God, then why is it scientifically wrong about embryo development?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Scientific objections/Embryology.md
 ---
 
 :::quran[Surah 23:14]
@@ -47,6 +46,7 @@ When we compare the Quran with the writings of Galen (2nd Century AD), we see th
 | 4. Skeleton formation        | "We made the bones"                         | Bones form first before flesh                                    | Bones and muscles form together from mesodermal tissue                        |
 | 5. Muscles over bones        | "Clothed the bones with flesh"              | Flesh grows after bone formation                                 | Muscles and bones develop simultaneously, not sequentially                    |
 | 6. New creation/soul         | "Then We made him into another creation"    | Soul added at ~40 days; then human form begins                   | Human features develop gradually; no evidence of sudden "ensoulment"          |
+
 1. ✅Quran correctly notes fluid origin but lacks precision; Galen inaccurate on source
 2. ❌Quran/Galen reflect outdated views; no leech- or clot-like phase
 3. ⚠️Vague resemblance, but anatomically incorrect

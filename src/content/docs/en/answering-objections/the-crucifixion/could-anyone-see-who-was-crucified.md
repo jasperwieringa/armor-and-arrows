@@ -2,10 +2,9 @@
 title: Could anyone see who was crucified?
 question: None would've been able to see who was on the cross or what actually happened.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Jesus/The crucifixion/None was close enough to the cross.md
 ---
 
 Some Muslims believe that we can't really say for sure whether it was Jesus on the cross at all, or whether he died on the cross, because everyone was standing too far away:

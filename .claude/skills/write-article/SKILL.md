@@ -31,7 +31,7 @@ Read the reference files that apply:
 - **Structure and sidebar labels:** `src/navigation.mjs`. A new group is added there and as a folder. A group holds either pages or subgroups, never both.
 - **Bibliography:** `src/data/bibliography.yaml`, the only place sources are described.
 - **Images:** `src/assets/images/`, referenced with a relative path.
-- **Original Obsidian notes:** `~/Documents/Muslims and Christians/`. A page's `source` frontmatter gives the original path. Read-only: never edit the vault.
+- **Original Obsidian notes:** `~/Documents/Muslims and Christians/`, the original notes most pages were converted from (same topics, original titles). Read-only: never edit the vault.
 
 Sections, and what belongs in each:
 
@@ -47,11 +47,11 @@ Sections, and what belongs in each:
 
 Deciding where a topic goes: if it *defends* Christianity it goes in Foundations (positive evidence) or Answering objections (a response to a specific objection). If it *questions* Islam it goes in Questioning Islam. One topic gets one page. Link to it instead of repeating it.
 
-## Rewriting a migrated page (`status: migrated`)
+## Rewriting a draft page (`status: draft`)
 
-Most pages were converted automatically from Obsidian and still carry the original wording. To rewrite one:
+Most draft pages were converted automatically from Obsidian and still carry the original wording. To rewrite one:
 
-1. **Read** the page, its `source` note if anything looks lost, and the pages it links to.
+1. **Read** the page, the original note in the vault if anything looks lost, and the pages it links to.
 2. **Inventory before changing.** List every argument, quotation, source and link in the page. All of them must survive the rewrite, or be named in your summary as deliberately removed, with the reason.
 3. **Restructure** to the template for its `kind` (`references/page-templates.md`). Fill `question`, `answer`, `description` and `related`.
 4. **Rewrite the prose** to the style guide: neutral, precise, attributed. Keep the author's arguments and conclusions. Change how they are expressed, not what they claim.

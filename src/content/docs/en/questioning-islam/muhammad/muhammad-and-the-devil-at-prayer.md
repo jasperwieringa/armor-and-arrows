@@ -2,10 +2,9 @@
 title: Why did Muhammad release the devil he caught?
 question: Why did Muhammad release Satan, who was trying to interrupt his prayer, instead of tying him to a pillar for all to see?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 9
-source: Islam/Muhammad/Choked Satan.md
 ---
 
 :::hadith[Al-Bukhari, n.d., Sahih al-Bukhari, Hadith 1210]{href="https://sunnah.com/bukhari:1210"}

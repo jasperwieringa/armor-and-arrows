@@ -2,10 +2,9 @@
 title: Did Paul admit to lying? (Romans 3:7)
 question: Paul admits to lying in Romans 3:7
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Paul/Condones lying.md
 ---
 
 :::bible[Romans 3:7]

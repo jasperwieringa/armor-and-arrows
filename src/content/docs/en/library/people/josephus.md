@@ -1,12 +1,11 @@
 ---
 title: Josephus
 kind: reference
-status: migrated
+status: draft
 lived: 37–97 AD
 sidebar:
   order: 37
   label: Josephus (37–97)
-source: References to authors/Josephus (37 - 97AD).md
 ---
 
 Josephus was born in 37AD, just a few years after the crucifixion of Jesus (which most scholars place around 30-33AD). So while he wasn’t an eyewitness, he would have had direct access to eyewitnesses and official records.

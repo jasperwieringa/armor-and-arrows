@@ -1,12 +1,11 @@
 ---
 title: Tacitus
 kind: reference
-status: migrated
+status: draft
 lived: 55–120 AD
 sidebar:
   order: 55
   label: Tacitus (55–120)
-source: References to authors/Tacitus (55 - 120AD).md
 ---
 
 Cornelius Tacitus was a Roman historian who lived through the reigns of over a half dozen Roman emperors.

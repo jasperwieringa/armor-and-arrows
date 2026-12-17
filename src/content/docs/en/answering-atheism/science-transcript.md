@@ -1,11 +1,10 @@
 ---
 title: "Transcript: science and the origin of life"
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
 draft: true
-source: Atheism/Transcript about science.md
 ---
 
 We'll hear from Dr.

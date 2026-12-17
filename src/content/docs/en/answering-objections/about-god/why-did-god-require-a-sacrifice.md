@@ -2,10 +2,9 @@
 title: Why did God require a sacrifice?
 question: Why does God have to kill someone else on behalf of my sins?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/God/Why the need of a sacrifice.md
 ---
 
 ## Answer

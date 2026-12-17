@@ -1,10 +1,9 @@
 ---
 title: Jesus
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Useful verses/Jesus.md
 ---
 
 ## Jesus is God explicit quotes
@@ -27,6 +26,7 @@ source: Useful verses/Jesus.md
 - Revelation 22:12-13 - Jesus calls himself the Alpha and the Omega, the First and the Last, the Beginning and the End.
 
 > **κύριος** (Kyrios): Used in the Septuagint (the Greek Old Testament) as a substitute for Yahweh.
+
 ## Jesus is God implicit quotes
 - Matthew 9:2 - Jesus forgave sin
 - Matthew 9:18; 14:33, John 9:38 - Jesus accepted worship
@@ -49,6 +49,7 @@ source: Useful verses/Jesus.md
 - Hebrews 11:24-26 - Moses considered Christ (Jesus)
 - Colossians 1:16 - In Him (Jesus) all things in heaven and on earth were created.
 - 1 Peter 3:13-15 - Peter quotes Isaiah 8:12-13 and refers to Christ as LORD
+
 ## Why do we need Jesus?
 - Matthew 7:21-23
 - John 3:16 - Everlasting life
@@ -67,12 +68,14 @@ source: Useful verses/Jesus.md
 - Hebrews 10:1-4 - Animal sacrifices are a reminder of sin, not a solution
 - 1 Peter 3:18 - Jesus suffered for sins to bring us to God
 - 1 John 4:9-11 - The ultimate expression of God's love
+
 ## Jesus came as a servant
 - Matthew 12:17-18
 - Mark 10:45
 - Luke 22:27
 - John 13:2-17
 - John 14:28; 17:5; 17:24
+
 ## New Testament authors who met Jesus
 - Matthew - (Matthew 9:9)
 - Peter - (Mark 3:16, 1 Peter 1)
@@ -80,6 +83,7 @@ source: Useful verses/Jesus.md
 - Jude - (Jude 1:1)
 - James - (James 1:1, Jude 1:1)
 - Paul - (Acts 9:3-10, Galatians 1:18)
+
 ## Jesus was prophesied
 - Born of a virgin - (Isaiah 7:14) - (Matthew 1:18-25)
 - Born in Bethlehem - (Micah 5:2) - (Matthew 2:1-6)
@@ -103,12 +107,14 @@ source: Useful verses/Jesus.md
 - Killed for our sins - (Isaiah 53:5-9) - (1 Peter 2:22-25)
 - Buried with the rich - (Isaiah 53:9) - (Matthew 27:57-60)
 - Resurrection from the dead - (Psalm 16:10) - (John 19:39-42)
+
 ## People hate us because of Jesus
 - Matthew 12:30
 - Luke 21:16-17
 - John 12:42-43
 - John 15:18
 - James 1:1-4 - Testing of faith produces endurance
+
 ## Jesus was without sin
 - 2 Corinthians 5:21
 - John 8:46

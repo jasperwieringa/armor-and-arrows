@@ -1,12 +1,11 @@
 ---
 title: John the Apostle
 kind: reference
-status: migrated
+status: draft
 lived: 6–100 AD
 sidebar:
   order: 6
   label: John the Apostle (6–100)
-source: References to authors/John the Apostle (6 - 100AD).md
 ---
 
 John the Apostle was one of the Twelve Apostles of Jesus, often identified as the "disciple whom Jesus loved." 

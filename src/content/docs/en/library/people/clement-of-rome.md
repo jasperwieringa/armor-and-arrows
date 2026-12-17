@@ -1,12 +1,11 @@
 ---
 title: Clement of Rome
 kind: reference
-status: migrated
+status: draft
 lived: 88–99 AD
 sidebar:
   order: 88
   label: Clement of Rome (88–99)
-source: References to authors/Clement of Rome (88 - 99AD).md
 ---
 
 Clement of Rome (often referred to as Pope Clement I) was a leading figure in the late first-century church and the fourth Bishop of Rome. According to early tradition, he was ordained by [Peter the Apostle](/en/library/people/peter-the-apostle/) and may be the Clement mentioned by [Paul](/en/library/people/paul-the-apostle/) in Philippians 4:3.

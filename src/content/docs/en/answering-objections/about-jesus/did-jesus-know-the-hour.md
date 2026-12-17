@@ -2,10 +2,9 @@
 title: Did Jesus know the hour of his return?
 question: Did Jesus know the hour?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Jesus/Did not know the hour.md
 ---
 
 :::bible[Mark 13:32]
@@ -26,6 +25,7 @@ Yes, Jesus definitely knew the hour! In Mark 13 Jesus gives extreme details of w
 10. They bring you to trial and hand you over - Mark 13:11
 11. Sibling will betray sibling to death and a father his child - Mark 13:12
 12. Children will rise against parents and have them put to death - Mark 13:12
+
 ### Deciding to know nothing
 In Acts 1:6 we see a similar event where the disciples ask Jesus a question about the day where Jesus will restore the kingdom of Israel:
 

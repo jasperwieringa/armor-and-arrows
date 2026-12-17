@@ -16,18 +16,15 @@ export const collections = {
 				kind: z.enum(['guide', 'evidence', 'objection', 'challenge', 'reference']).optional(),
 				/**
 				 * Editorial status:
-				 * migrated – converted from Obsidian, not yet rewritten
-				 * draft    – being rewritten
+				 * draft    – not yet (fully) rewritten to the editorial standard
 				 * review   – rewritten, waiting for the author's approval
 				 * final    – approved
 				 */
-				status: z.enum(['migrated', 'draft', 'review', 'final']).default('final'),
+				status: z.enum(['draft', 'review', 'final']).default('final'),
 				/** Slugs (without locale) of related pages, e.g. "answering-objections/about-god/is-the-trinity-biblical". */
 				related: z.array(z.string()).default([]),
 				/** People pages: years the person lived. */
 				lived: z.string().optional(),
-				/** Path of the original Obsidian note this page came from. */
-				source: z.string().optional(),
 			}),
 		}),
 	}),

@@ -2,13 +2,13 @@
 title: Has the Quran been perfectly preserved?
 question: How can the claim that the Quran is perfectly preserved be true when those who knew Muhammed and who heard him recite the revelation, had differences on that revelation and could not agree on what it was?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Scriptural objections/Textual preservation.md
 ---
 
 This page tests the Muslim claim of a perfectly preserved Quran against three kinds of evidence: the **historical timeline**, the **earliest manuscripts**, and the **Islamic sources themselves**. It then looks at the competing codices of Muhammed's companions and at the argument from oral preservation.
+
 ## The claim
 **Muslims claim that:**
 1. The Quran is **uncreated** and exists eternally on clay tablets in heaven [Surah 85:22](https://quran.com/al-buruj/22)
@@ -23,6 +23,7 @@ This page tests the Muslim claim of a perfectly preserved Quran against three ki
 4. One text, one reading, one standard, universally preserved
 
 Each of these expectations can be tested against the historical record. We start with the timeline.
+
 ## The historical gap
 There is no historical evidence that Caliph Uthman fixed the Quran around twenty years after the date when Muslims believe Islam's messenger died. Scholars currently date the earliest manuscripts of the Quran to the last decades of the seventh century, and many scholars link the fixing of the text to 'Abd al-Malik (d. 705) and al-Hajjaj Ibn Yusuf (d. 714). This gap is around sixty to seventy years! (Islamic sources even record al-Hajjaj making changes to the text, see [Verses modified](#verses-modified).)
 
@@ -39,6 +40,7 @@ The gap grows even larger if we look at the writing down of the collections of H
 | Ibn Hisham's edited Sira                                        | d. 833AD          | ~200 years      |
 | Hadith collections of al-Bukhari and Muslim                     | d. 870 / 874AD    | ~220 years      |
 | Standardised printed Quran (Cairo edition, Hafs)                | 1924AD            | ~1300 years     |
+
 ## The manuscript evidence
 There are a few early Quranic manuscripts that are often cited by both Muslim and secular scholars as evidence of preservation. In this section, we will examine key issues with these manuscripts to critically assess the claim of perfect preservation. **Prof. Dr. Ekmeleddin İhsanoğlu** (Founding Director General of IRCICA) and **Dr. Tayyar Altıkulaç** (leading Quranic scholar and former President of Turkish Religious Affairs) did extensive research on these manuscripts.
 
@@ -49,6 +51,7 @@ Early manuscripts like the Topkapi, Samarkand, and Birmingham manuscripts are al
 * Standardization (in print) didn't occur until the 1924 Cairo edition (Hafs) that Muslims read today
 
 The manuscripts are discussed below from oldest to youngest.
+
 ### Sana'a Palimpsest (Yemen) (~568-720AD)
 One of the oldest Quranic manuscripts is the Sana'a [palimpsest](https://en.wikipedia.org/wiki/Palimpsest) which is dated 568-645AD for the lower text and 670-720AD for the upper text. This manuscript shows textual variants and missing verses on both the lower and the upper layer of the parchment, which is different from the Hafs Quran Muslims use today.
 
@@ -61,6 +64,7 @@ A quick summary of what these textual variants entail:
 - Selective covering overwritten (210 times)
 
 These corrections add up to a total of **2255** corrections that include corrections that change the meaning of the text.
+
 #### Textual variants: lower text vs. the 1924 Cairo edition
 
 | Sana'a Palimpsest (Lower text) | Cairene text (1924 canon) |
@@ -75,6 +79,7 @@ These corrections add up to a total of **2255** corrections that include correct
 | Surah 9:80 *"**Allah does not forgive them, indeed Allah does not guide** the defiantly disobedient people."* | Surah 9:80 *"Allah will not forgive them. **because they disbelieve in Allah and His prophet. and** Allah does not guide the defiantly disobedient people."* |
 | Surah 24:27 *"O you who have believe, do not enter houses other than your own houses until you **seek welcome**. That is best for you; perhaps you will be reminded."* | Surah 24:27 *"O you who have believe, do not enter houses other than your own houses until you **seek welcome and greet those in them**. That is best for you; perhaps you will be reminded."* |
 | Surah 24:28 *"'Go back,' then go back; for it is **good for you, indeed Allah** is Knowing of what you do."* | Surah 24:28 *"'Go back,' then go back; for it is **purer for you. And Allah** is Knowing of what you do."* |
+
 #### Textual variants: upper text vs. the 1924 Cairo edition
 
 | Sana'a Palimpsest (Upper text) | Cairene text (1924 canon) |
@@ -91,12 +96,14 @@ These corrections add up to a total of **2255** corrections that include correct
 | Surah 33:31 *"She does"* | Surah 33:31 *"He does"* |
 | Surah 42:11 *"He multiplies you"* | Surah 42:11 *"We multiply you"* |
 | Surah 55:22 *"They come out"* | Surah 55:22 *"They came out"* |
+
 #### Common objection: "It was a student's copy"
 Some Muslim apologists say that the textual variations found in the lower layer (568-645AD) exist because it was written by a student or learner of the Quran who had not yet mastered the correct Uthmanic text, and that the upper layer (670-720AD) shows the corrections of a professor. This explanation does not hold:
 
 1. The manuscript is not just fragmentary or messy. It is written carefully, on valuable parchment, in organized columns. Practice texts or personal notes were not typically made in that time, especially not on costly materials. Michelle P. Brown notes that "parchment was expensive and not wasted; even scraped palimpsests were used for important texts" [@brown-1994].
 2. It makes little sense that a teacher/professor would wait ~80 years before correcting a student, considering that the upper text is dated later (670-720AD).
 3. Scholars like Behnam Sadeghi, Gerd Puin, and Asma Hilali have analyzed the manuscript and concluded that the lower text represents a distinct textual tradition, not just errors or drafts [@sadeghi-2012], [@hilali-2017].
+
 ### Birmingham Quran (~568-645AD)
 One of the oldest Quranic manuscripts, consisting of two leaves with parts of Surah 18, 19, and 20. What stands out is not the variants but the content: its stories were already known from earlier Jewish and Christian traditions.
 
@@ -114,6 +121,7 @@ Rejects the Christian belief that God has a son. These verses close Surah Maryam
 The story of Moses.
 
 In short: the stories in the Birmingham manuscript are not unique to the Quran, but were already known from earlier Jewish and Christian traditions.
+
 ### Paris Petropolitanus (Paris, France) (~650-720AD)
 One of the oldest and most extensive Quranic manuscripts. Its surviving parts together contain only about 45% of the Quran:
 - Arabe 328 - 26% of the Quran
@@ -125,6 +133,7 @@ François Déroche, who published the standard study of this manuscript, documen
 2. It disagrees with the 1924 Cairo edition in 93 places
 3. There are five different copyists
 4. It was later modified with erasures and additions
+
 #### Textual variants: Petropolitanus vs. the 1924 Cairo edition
 
 | Petropolitanus | Cairene text (1924 canon) |
@@ -132,18 +141,21 @@ François Déroche, who published the standard study of this manuscript, documen
 | Surah 3:158 *"**If** you die or are killed..."* | Surah 3:158 *"**Whether** you die or are killed..."* |
 | Surah 9:100 *"And those who followed them..."* | Surah 9:100 *"And those who followed them **in goodness...**"* |
 | Surah 14:37 *"Your sacred House, our Lord, that they may establish prayer, **and** make hearts among the people incline towards them"* | Surah 14:37 *"Your sacred House, our Lord, that they may establish prayer. **So** make hearts among the people incline towards them"* |
+
 ### Topkapi (Turkey) (~720-750AD)
 Considered one of the oldest near-complete Quranic manuscripts, attributed to Uthman.
 
 According to Dr. Tayyar Altıkulaç, there are two major reasons to discredit this manuscript:
 * There are 2,270 instances where the text diverges from the consonantal skeleton (rasm) of the 1924 Cairo edition [@altikulac-2007].
 * It contains spelling mistakes and grammatical errors uncommon in Arabic grammatical norms (laḥn) [@altikulac-2007].
+
 #### Textual variants: Topkapi vs. the 1924 Cairo edition
 
 | Topkapi | Cairene text (1924 canon) |
 | --- | --- |
 | Surah 3:158 *"If you should die or be slain, **you shall not be gathered**"* | Surah 3:158 *"If you should die or be slain, before Him **you shall undoubtedly be gathered**"* |
 | Surah 14:38 *"You know what we conceal and what **he revealed**"* | Surah 14:38 *"You know what we conceal and what **we reveal**"* |
+
 ### Samarkand (Uzbekistan) (~765-855AD)
 Traditionally attributed to Uthman but dated later by palaeographic analysis.
 
@@ -159,6 +171,7 @@ On top of that, more than 60% of the Quran is missing from this manuscript: it o
 - 1 Surah is complete (Surah 6)
 - 24 Surahs are partial
 - 18 Surahs are only identified by name/opening, but contain no written verses
+
 ### What the manuscripts show
 The manuscript evidence destroys the myth of a perfectly preserved Quran. Instead of one unchanged text, we find a fragmented trail of variant readings, corrections, omissions, additions and multiple competing codices! If Muslims demand perfect preservation as proof of divine origin, then the 1924 standardization proves that preservation was neither perfect nor early.
 
@@ -168,7 +181,9 @@ If the Quran was perfectly preserved since 652AD, why did it take until 1924 for
 
 ## What do the Hadiths say?
 The manuscripts are not the only witnesses. There are several Islamic sources that tell us that verses were forgotten, lost, cancelled, or changed.
+
 ### Verses missing from today's Quran
+
 #### The stoning passage
 
 :::hadith[Sahih al-Bukhari 6830]{href="https://sunnah.com/bukhari:6830"}
@@ -241,6 +256,7 @@ If all Muslims had the same Quran, why did Uthman need to collect, standardize a
 
 ## Does preservation prove truth?
 Muslims claim that because the Quran has been perfectly preserved for 1400 years, it must be the truth. However, the Rigveda (Hindu scripture) has been orally preserved for over 3000 years, yet Muslims reject its theology. So either the Rigveda is also true, or the argument is nonsensical to begin with. This shows that preservation does not prove that it is true.
+
 ## Conclusion
 Muslims often criticize the Bible for having variants, manuscript differences, and late canonization, but the same applies to the Quran — only more quietly, and much later. Without a single manuscript that matches today’s Quran in full, Islam’s claim of perfect preservation stands historically and textually refuted.
 

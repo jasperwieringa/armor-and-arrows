@@ -1,10 +1,9 @@
 ---
 title: Common objections to the dilemma
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Islam/The Islamic dilemma/Common objections.md
 ---
 
 After presenting the dilemma using various Islamic sources, we can conclude that it is illogical to claim that the previous Scriptures were corrupt at the time of Muhammad. Yet, Muslims will still raise various objections against the Scriptures we have today:
@@ -14,6 +13,7 @@ After presenting the dilemma using various Islamic sources, we can conclude that
 * The Gospel of today is not the Injil of the Quran.
 
 We will now examine these objections one by one. In doing so, it will become clear that the arguments against the Gospel are based on a double standard: the demands Muslims place on the Bible would destroy the credibility of their own sources just as effectively.
+
 ## The authors of the Gospels are anonymous.
 ***According to Islamic tradition, who wrote the Injil?***
 

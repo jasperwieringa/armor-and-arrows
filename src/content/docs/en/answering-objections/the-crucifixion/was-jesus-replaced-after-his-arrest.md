@@ -2,10 +2,9 @@
 title: Was Jesus replaced after his arrest?
 question: "Jesus was replaced by someone else after Judas betrayed Jesus:"
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Jesus/The crucifixion/Jesus was replaced by a lookalike.md
 ---
 
 ## Switch after Judas' betrayal
@@ -36,6 +35,7 @@ While he was still speaking, Judas, one of the twelve, arrived; with him was a l
 The idea that Jesus was swapped with a lookalike after the betrayal makes no sense.
 Judas was present at the courtyard of the high priest and would have recognized a lookalike.
 He most definitely would not have hung himself out of guilt if it was another man.
+
 ## Switch right before the crucifixion
 **Q: Jesus was replaced by Simon of Cyrene before the crucifixion:**
 

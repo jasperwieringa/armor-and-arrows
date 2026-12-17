@@ -1,13 +1,13 @@
 ---
 title: Why does the Quran call Jesus "Isa"?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Jesus/Incorrect names.md
 ---
 
 The Quran mentions a prophet named Isa and his mother Mariam. The Quran attributes miracles and events to this prophet that are similar to the miracles and events surrounding Jesus and His mother in the Bible. The presentation of both figures in the Quran however, contains serious linguistic, chronological, and genealogical errors.
+
 ## Name discrepancy
 The Quranic name Isa possesses no link to the historical Hebrew name of Jesus, "Yeshua." Arab Christians accurately use "Yasu'" (يسوع), which is a direct translation of Yeshua. The difference focuses on the Semitic root morphology:
 - **Yasūʿ** (يسوع) preserves the theological meaning "Yahweh saves"
@@ -29,6 +29,7 @@ In **ʿĪsā** (عِيسَى), the root letters and their order are fundamentall
 - In *ʿĪsā*, the initial letter is an **Ayin** (ع), followed by a *Ya* (ي), and ends with a *Sin* (س): **ʿ-Y-S**.
 
 The inversion strips the word of any connection to the root **y-š-ʿ**, which means salvation, therefore, the title and meaning tied to the biblical mission does not exist inside the word ʿĪsā.
+
 ## Confusing Maryam
 The Quran also commits a genealogical error by conflating Mary, the mother of Jesus (1st century AD), with Miriam, the sister of Moses and Aaron (~1400 BC). The Quran explicitly identifies Maryam as the "daughter of Imran" (Surah 66:12) and the "sister of Aaron" (Surah 19:28), demonstrating a clear merger of two distinct biblical women separated by over fourteen centuries!
 

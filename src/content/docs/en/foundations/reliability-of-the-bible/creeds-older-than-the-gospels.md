@@ -1,13 +1,13 @@
 ---
 title: Creeds older than the Gospels
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/The Gospel/Creeds before the Gospel accounts.md
 ---
 
 This is probably the strongest single category of evidence for the death and resurrection of Jesus Christ. This data supplied by oral creeds that circulated before the actual composition of the New Testament and the facts that critical scholars admit as knowable history, together provide a formidable basis for knowledge about Jesus.
+
 ## A quick list to copy
 - **Jesus was a real, flesh-and-blood person** - Philippians 2:6-7, 1 Timothy 3:16, 1 John 4:2
 - **Jesus was born in the lineage of David** - Acts 13:22-23, Romans 1:3-4, 2 Timothy 2:8
@@ -28,7 +28,9 @@ This is probably the strongest single category of evidence for the death and res
 - **The disciples were transformed and made the gospel their central message** - 1 Timothy 3:15-16, 1 Corinthians 15:1
 - **Salvation was to be preached in Jesus' name** - Acts 2:38-39, Acts 4:11-12, Acts 10:42-43, Acts 13:38-40
 - **The resurrection was the key validation of Jesus’ identity and message** - Acts 2:22-24, Acts 2:36, Acts 3:13-15, Acts 10:42, Acts 13:32-33, Romans 1:3-4, Romans 10:9-10
+
 ## The creed in depth
+
 ### Jesus was a real, flesh-and-blood person
 
 :::bible[Philippians 2:6-7]
@@ -349,6 +351,7 @@ because if you confess with your lips that Jesus is Lord and believe in your hea
 
 ### Birth of the Church and early beliefs
 The Apostolic preaching began in Jerusalem, where Jesus had been crucified. The church was born there and Sunday became the main day of worship.
+
 ### Titles of Jesus in early preaching
 - **Son of God** - Acts 13:33 and Romans 1:3-4
 - **Lord** - Luke 24:34, Acts 2:36, 10:36, Romans 1:4, 10:9 and Philippians 2:11

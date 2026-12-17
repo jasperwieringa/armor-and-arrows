@@ -2,10 +2,9 @@
 title: Numbers 31:18 and the Midianite girls
 question: God allows soldiers to sleep with underaged children in Numbers 31:18
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Sexual immorality/Underaged children.md
 ---
 
 :::bible[Numbers 31:18]
@@ -22,6 +21,7 @@ These women here, on Balaam’s advice, made the Israelites act treacherously ag
 :::
 
 When God’s people accept things among them that open the door to immorality and idolatry, this can be a much greater danger than any of those other things.
+
 ### Protection
 A young woman without a family or a "protector" (a father, husband, or brother) faced almost certain death through starvation, exposure, or exploitation by less regulated groups. By bringing them into the Israelite community, they were granted a legal status that didn't exist for them as wandering orphans.
 

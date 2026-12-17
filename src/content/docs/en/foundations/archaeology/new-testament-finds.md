@@ -1,10 +1,9 @@
 ---
 title: Archaeological finds and the New Testament
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Archeology/Christianity/Archeological finds.md
 ---
 
 - **The Gabriel Revelation (~1BC)** - A stone tablet with ink writing that discusses a messianic figure and "resurrection after three days," showing that the conceptual framework for Jesus' claims existed in Jewish thought just before his birth.

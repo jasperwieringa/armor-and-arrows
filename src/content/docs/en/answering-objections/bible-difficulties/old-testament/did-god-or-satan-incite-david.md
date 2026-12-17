@@ -2,10 +2,9 @@
 title: Did God or Satan incite David?
 question: Did Satan incite David or did God?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Contradictions/Old Testament/Did Satan incite David or did God.md
 ---
 
 ## 1 Chronicles 21:1 vs 2 Samuel 24:1

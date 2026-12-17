@@ -2,10 +2,9 @@
 title: Is the Trinity biblical?
 question: The word Trinity is never mentioned in the Bible until the 2nd century.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/God/The Trinity.md
 ---
 
 ## Answer

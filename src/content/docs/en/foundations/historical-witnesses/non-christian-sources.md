@@ -1,10 +1,9 @@
 ---
 title: Non-Christian sources on Jesus
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Archeology/Christianity/Non-Christian historical references.md
 ---
 
 - **Thallus (c. 52AD)** - Pagan historian (fragment preserved by Julius Africanus, 3rd c.) Mentions the *"fearful darkness"* at Jesus' crucifixion, explaining it as a solar eclipse.

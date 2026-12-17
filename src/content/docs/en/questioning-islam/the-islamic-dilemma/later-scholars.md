@@ -1,15 +1,15 @@
 ---
 title: What later scholars concluded
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/The Islamic dilemma/Testimony of later scholars.md
 ---
 
 It is easy to get caught up in modern arguments, but if you look at the actual research, a very clear picture emerges. It turns out that a long list of respected scholars—both from within Islamic history and from modern universities—agree on a major point: the Quran does not actually claim the Bible was physically changed or rewritten.
 
 On this page, you will find a collection of quotes and insights from these later scholars. We look at everything from the writings of a famous 12th-century Islamic historian named al-Shahrastānī, to modern experts like William Montgomery Watt and Mahmoud Ayoub. Across the board, their research shows the same thing: the Quran speaks about the Bible with deep respect, and the "corruption" it talks about was always about people twisting the _meaning_ of the words, not changing the text itself.
+
 ## Kitab al-Milal wa al-Nihal
 
 :::source[Al-Shahrastānī [1153AD], 1846]{href="https://archive.org/details/kitbalmilalwaal00curegoog"}

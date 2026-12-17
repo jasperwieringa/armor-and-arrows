@@ -1,10 +1,9 @@
 ---
 title: What the Quran says about the earlier Scriptures
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/The Islamic dilemma/What the Quran says.md
 ---
 
 Before we further dive into the dilemma, let's look at what the Quran says about the previous Scriptures.
@@ -21,6 +20,7 @@ Based on the Quran alone, we can see that it is illogical to claim that the Tora
 When a Muslim takes this position, he accepts that Allah confirms corrupt scriptures and that Allah did not speak the truth regarding their preservation.
 
 To see just how deeply the "corruption" theory contradicts Islamic text, we must examine the Quranic evidence directly. The following passages demonstrate that the Quran does not merely hint at the authority of the previous Scriptures—it explicitly anchors its own validity to them. Rather than treating the Torah and Gospel as lost or altered relics of the past, the Quran treats them as an uncorrupted, present standard of truth available during Muhammad's lifetime. Let's look at the textual evidence broken down by category.
+
 ## The Torah and the Gospel are revelations from Allah.
 
 :::quran[Surah 3:3]
@@ -98,6 +98,7 @@ Indeed, We granted Moses and Aaron the decisive authority—a light and a remind
 :::
 
 This verse is specifically calling the Torah the decisive authority.
+
 ## The Torah and the Gospel were in the possession of the Jews and the Christians.
 
 :::quran[Surah 2:41]
@@ -223,6 +224,7 @@ And before this ˹Quran˺ the Book of Moses was ˹revealed as˺ a guide and merc
 :::
 
 The impression given by these verses containing (musaddiq) or (tasdiq) is that the recitation conceived of as being sent down by Allah in the present is thought to align with what God sent down in the past, indicating a claim of correspondence. These verses vouch for the truth of earlier revelations, which is the sense of (saddaqa). At the same time, these verses bring the authority of past revelations to bear on the present recitation.
+
 ## The words of Allah are eternally protected and can never be changed.
 
 :::quran[Surah 6:115]

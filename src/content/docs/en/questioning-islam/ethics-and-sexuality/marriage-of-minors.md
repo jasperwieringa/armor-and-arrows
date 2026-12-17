@@ -1,10 +1,9 @@
 ---
 title: Does Islamic law permit marriage to minors?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Built on lust/Lust for children.md
 ---
 
 Iddah is a mandatory waiting period that a woman observes after her marriage ends, whether this is through divorce or the death of her husband. This is observed so that there is no confusion about the paternity of a child if the woman happens to be pregnant. By waiting for a set period (3 months) it becomes clear whether she is expecting a baby.

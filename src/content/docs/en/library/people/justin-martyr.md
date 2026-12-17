@@ -1,12 +1,11 @@
 ---
 title: Justin Martyr
 kind: reference
-status: migrated
+status: draft
 lived: 100–165 AD
 sidebar:
   order: 100
   label: Justin Martyr (100–165)
-source: References to authors/Justin Martyr (100 - 165AD).md
 ---
 
 Justin Martyr was a highly influential early Christian apologist and philosopher. 

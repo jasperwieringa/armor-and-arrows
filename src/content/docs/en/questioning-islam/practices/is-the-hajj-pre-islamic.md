@@ -2,10 +2,9 @@
 title: Is the Hajj a pre-Islamic practice?
 question: Why do Muslims pray towards a building that was used for pagan worship?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Pagan practices/Hajj.md
 ---
 
 Hajj has been practiced as it is today even before Islam. It is not something new that Islam has invented. The Kaaba of Mecca was covered in symbols representing the myriad demons, djinn, demigods, or simply tribal gods and other assorted deities which represented the polytheistic culture of pre-Islamic Arabia. The Kaaba was at some point dedicated to Hubal, a Nabatean deity, and contained 360 idols.

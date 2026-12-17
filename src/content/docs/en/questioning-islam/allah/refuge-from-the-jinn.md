@@ -2,10 +2,9 @@
 title: Why seek refuge with Allah from the jinn?
 question: Why would Allah tell you to seek refuge with him when he is the one who gives the Jinn?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Allah/Gives Jinn.md
 ---
 
 Surah 114 speaks of protection from a Jinn by seeking refuge with Allah:

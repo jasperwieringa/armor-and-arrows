@@ -2,10 +2,9 @@
 title: Does the sun set in a muddy spring? (Surah 18:86)
 question: If the Quran is from God, then why is it scientifically wrong about the sun setting in a spring of murky water?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Scientific objections/Setting of the sun.md
 ---
 
 :::quran[Surah 18:85-86]

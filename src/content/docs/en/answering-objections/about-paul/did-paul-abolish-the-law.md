@@ -2,10 +2,9 @@
 title: Did Paul abolish the law that Jesus fulfilled?
 question: Paul contradicts Jesus by saying we should abolish the law when Jesus said he came to fulfill the law.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Paul/Contradicts Jesus.md
 ---
 
 :::bible[Matthew 5:17]

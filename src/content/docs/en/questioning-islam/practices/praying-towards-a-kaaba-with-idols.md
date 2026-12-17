@@ -2,10 +2,9 @@
 title: Why pray towards a Kaaba full of idols?
 question: Why would Muslims pray towards the Kaaba for 6 years while it was still filled with pagan idols?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Pagan practices/Praying to idols.md
 ---
 
 The Quran contains verses commanding believers to turn their face toward the Sacred Mosque:

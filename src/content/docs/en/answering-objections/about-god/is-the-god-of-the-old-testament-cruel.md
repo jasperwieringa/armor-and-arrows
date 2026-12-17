@@ -2,10 +2,9 @@
 title: Is the God of the Old Testament cruel?
 question: Why should I follow a God, that is cruel and supports murder, killing of infants and lifestock?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Christianity/God/Is cruel.md
 ---
 
 :::tip[Quick answer]
@@ -71,6 +70,7 @@ Whoever is found will be thrust through, and whoever is caught will fall by the 
 
 ### Answer
 This passage is part of a prophecy against Babylon, one of the most wicked and oppressive empires in ancient times. This verse describes God's judgment on Babylon through the Medes, which happened historically in 539BC when the Persian Empire, led by Cyrus the Great, conquered Babylon.
+
 ## Jeremiah 19:9
 
 :::bible[Jeremiah 19:9]
@@ -110,6 +110,7 @@ Cut down old men, young men and young women, little children and women, but touc
 
 ### Answer
 This is a vision given to Ezekiel, not a historical event. It symbolizes divine judgment rather than an actual massacre.
+
 ## Hosea 13:16
 
 :::bible[Hosea 13:16]

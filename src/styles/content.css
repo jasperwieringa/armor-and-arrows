@@ -341,3 +341,10 @@ details.term > summary {
 	margin-bottom: 0.6rem;
 	overflow-wrap: anywhere;
 }
+
+/* No divider when a heading is the first thing on the page. */
+.sl-markdown-content > .sl-heading-wrapper.level-h2:first-child {
+	margin-top: 0;
+	padding-top: 0;
+	border-top: 0;
+}

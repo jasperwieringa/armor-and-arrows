@@ -1,13 +1,13 @@
 ---
 title: Does the Quran understand Judaism and Christianity?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Islam/Allah/Unaware of previous religions.md
 ---
 
 This page highlights instances where the Quran demonstrates a lack of understanding regarding the core beliefs and doctrines of Judaism and Christianity, suggesting that the author was unaware of the actual theology of these previous religions.
+
 ## Misunderstanding of Judaism
 The Quran claims that Jews believe Ezra is the son of God, a claim that is completely absent from Jewish history and theology.
 
@@ -16,6 +16,7 @@ The Jews say, 'Ezra is the son of Allah,' while the Christians say, 'The Messiah
 :::
 
 Mainstream Judaism has never believed that Ezra is the son of God in any literal or divine sense. There is no Jewish source, past or present, that supports this claim.
+
 ## Misunderstanding of Christianity (The Trinity)
 The Quranic critique of the Trinity appears to misunderstand the actual doctrine, presenting it as the worship of Jesus and Mary as gods alongside Allah.
 

@@ -1,15 +1,15 @@
 ---
 title: Why does the Quran deny the crucifixion?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Historical objections/Crucifixion of Jesus.md
 ---
 
 The crucifixion of Jesus is regarded as the best-established fact of the ancient world.
 Rejecting the historicity creates a fundamental conflict with the broad consensus of ancient historians, as the event is among the most well-attested occurrences of the first century.
 To deny this event, requires the Muslim to ignore a mountain of historical evidence.
+
 ## Scriptural Evidence from the Quran
 There are certain translations of the Quran—such as those by Daryabadi and Shakir— that explicitly confirm the death of Jesus Christ.
 
@@ -27,6 +27,7 @@ Throughout the Quran, this word is consistently associated with death.
 Its usage in the following verses reinforces the fact that when used in relation to Jesus, it signifies his physical passing:
 
 *(Surah 2:234; 2:240; 3:193; 4:97; 6:60; 7:37; 7:126; 8:50; 10:46; 10:104; 12:101; 13:40; 16:28; 16:32; 16:70; 22:5; 32:11; 40:67; 40:77; 47:27)*
+
 ## Corroboration from Hadith
 Additional evidence can be found in the Hadith, where Muhammad describes the suffering of a prophet in a manner that mirrors the crucifixion narrative.
 

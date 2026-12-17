@@ -1,10 +1,9 @@
 ---
 title: Men and women
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Useful verses/Men and Women.md
 ---
 
 ## Marriage

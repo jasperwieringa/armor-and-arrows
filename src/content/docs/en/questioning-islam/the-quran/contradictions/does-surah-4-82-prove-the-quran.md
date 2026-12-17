@@ -1,10 +1,9 @@
 ---
 title: Does Surah 4:82 prove the Quran is from God?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Contradictions/Logical fallacy.md
 ---
 
 The argument presented in Surah 4:82 is often cited as a proof of divine origin, but under logical scrutiny, it reveals a fundamental flaw known as **Denying the Antecedent**.
@@ -19,6 +18,7 @@ To see the error, we can translate the verse into a standard "If/Then" logical p
 - **Premise (P → Q):** If a book is from a human (not God), then it will contain contradictions.
 - **Observed Fact (¬Q):** This book contains no contradictions.
 - **Conclusion (¬P):** Therefore, this book is not from a human (it is from God).
+
 ## The fallacy
 The problem is that the absence of a contradiction does not prove the "source" (God). You can see this clearly with the following analogy:
 Imagine a scenario with a room that has no windows and only a single light.
@@ -28,6 +28,7 @@ Imagine a scenario with a room that has no windows and only a single light.
 - Why it fails: While the conclusion might happen to be true in one instance, the logic itself ignores other possibilities. The room could be dark because the power is out, the switch is off, or someone painted the windows black.
 
 Similarly, a book might have no contradictions because it was written by a great team of editors, or because it is a very short, simple text. Internal consistency is a requirement for truth, but it is not a guarantee of divinity
+
 ## Conclusion
 If God is the ultimate source of logic and reason, a proof offered by Him should be logically airtight.
 By using this specific argument, the text falls into a logical trap:

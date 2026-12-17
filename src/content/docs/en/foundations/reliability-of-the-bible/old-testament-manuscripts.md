@@ -1,10 +1,9 @@
 ---
 title: Old Testament manuscripts
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Archeology/Judaism/Manuscript evidence.md
 ---
 
 - **The Septuagint LXX (~250BC)** - Oldest translation of the Old Testament in Greek

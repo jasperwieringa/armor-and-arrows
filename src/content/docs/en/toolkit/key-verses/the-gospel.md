@@ -1,10 +1,9 @@
 ---
 title: The Gospel
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Useful verses/The Gospel.md
 ---
 
 ## God's promise is for everyone
@@ -30,17 +29,21 @@ source: Useful verses/The Gospel.md
 - 2 Peter 3:9 - God wants none to perish
 - Revelation 5:9 - Jesus purchased persons from every tribe and language and people and nation
 - Revelation 7:9 - People from every nation, tribe and language, standing before the throne
+
 ## What if someone didn't know God?
 - Luke 12:47-49
 - Acts 17:30-31
+
 ## Even the disciples doubted
 - Luke 24:11
 - Luke 24:37
+
 ## Why do people not want the Gospel?
 - Matthew 7:13-14 - Many through the wide gate
 - Mark 6:11
 - Acts 18:6
 - 2 Corinthians 4:4
+
 ## Why do people not understand the Gospel?
 - Matthew 11:25 - Hidden to the wise, revealed to the infants
 - Romans 1:19-23 - God made things plain
@@ -48,6 +51,7 @@ source: Useful verses/The Gospel.md
 - 1 Corinthians 2:6-8 - Only understood for people that are ready
 - 1 Corinthians 3:18-20 - The wisdom of the world is foolishness
 - 2 Corinthians 4:4 - Blinded the mind of the unbelievers
+
 ## False prophets
 - Matthew 7:15 - Wolves in sheep's clothing
 - Matthew 24:24-25 - False Messiahs will produce great signs and wonders

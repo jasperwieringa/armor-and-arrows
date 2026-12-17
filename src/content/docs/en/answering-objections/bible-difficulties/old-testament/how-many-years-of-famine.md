@@ -2,10 +2,9 @@
 title: How many years of famine were offered to David?
 question: How many years of famine in the years of David?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Christianity/Contradictions/Old Testament/How many years of famine in the years of David.md
 ---
 
 ## 1 Chronicles 21:12 vs 2 Samuel 24:13

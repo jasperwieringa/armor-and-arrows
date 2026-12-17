@@ -1,10 +1,9 @@
 ---
 title: Did Pharaoh crucify people in the time of Moses?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Islam/Historical objections/Crucifixion in Egypt.md
 ---
 
 **The Quran speaks of crucifixion by the Egyptian Pharaoh in the time of Moses, when crucifixion did not even exist.**

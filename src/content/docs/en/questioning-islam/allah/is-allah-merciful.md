@@ -2,10 +2,9 @@
 title: Is Allah merciful?
 question: Why would Allah wipe out everyone if the world was perfect?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/Allah/Not merciful.md
 ---
 
 :::hadith[Muslim, n.d., Sahih Muslim, Hadith 2748b]{href="https://sunnah.com/muslim:2748b"}

@@ -2,10 +2,9 @@
 title: Does Deuteronomy 22:28–29 condone rape?
 question: Does God condone rape in Deuteronomy 22:28-29?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Sexual immorality/Rape condoned.md
 ---
 
 :::bible[Deuteronomy 22:28-29]
@@ -28,6 +27,7 @@ Most traditions (including the Jewish Mishnah and many Church Fathers) concluded
 | **A Slave's Life**        | 30 Shekels         | The price of a mid-range sedan.                             |
 | **The Deuteronomy fine**  | 50 Shekels         | A significant "down payment" on a house or 2 years' salary. |
 | **Abraham’s Burial Plot** | 400 Shekels        | High-end commercial real estate.                            |
+
 ## Conclusion
 Ultimately, God does not condone the act; rather, He provides a strict legal framework designed to protect the vulnerable woman. In the ancient Near Eastern context, a victim of assault faced the severe threat of being left destitute and unmarriageable. Far from rewarding the aggressor, this legislation held the man entirely accountable for her lifelong provision and security.
 

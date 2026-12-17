@@ -2,10 +2,9 @@
 title: Does the Bible teach a flat earth?
 question: The Bible says the earth is flat
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Scientific objections/Flat earth.md
 ---
 
 :::bible[Isaiah 11:12]

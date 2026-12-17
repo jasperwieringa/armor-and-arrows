@@ -2,10 +2,9 @@
 title: Was someone else made to look like Jesus?
 question: Jesus was not crucified, but someone else was made to appear like Jesus.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Jesus/The crucifixion/Jesus was not crucified.md
 ---
 
 According to the Quran, Jesus was not crucified. It was only made to appear so:

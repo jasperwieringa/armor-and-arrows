@@ -19,7 +19,7 @@ Read all of these before reviewing:
 ## Then review each page you were given
 
 1. Read the page in full. Read `src/data/bibliography.yaml` for every key it cites, and check that every `related` slug and internal link points to an existing file under `src/content/docs/`.
-2. If the page has a `source` field, read the original note in `~/Documents/Muslims and Christians/<source>`. Check that no argument, quotation or source was lost or changed in meaning.
+2. If the page was converted from the Obsidian vault, find its original note in `~/Documents/Muslims and Christians/` (search by topic or a distinctive sentence). Check that no argument, quotation or source was lost or changed in meaning.
 3. Go through the checklist item by item.
 4. Read the page as a thoughtful Muslim (or atheist) would. Flag every sentence they could fairly call a caricature, an overstatement or an unsupported claim.
 5. Flag factual claims that look doubtful, or quotations that may be misattributed, as **verify**. Do not assert that they are wrong unless the page or its sources show it.

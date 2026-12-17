@@ -1,10 +1,9 @@
 ---
 title: Christian conduct
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Useful verses/How to act.md
 ---
 
 ## Live righteous lives
@@ -43,11 +42,13 @@ source: Useful verses/How to act.md
 - 1 Peter 2:16 - Live freely as servants of God
 - 1 Peter 3:12 - God is against those who do evil
 - 1 John 3:9 - No sin for those born of God
+
 ## No sinners in Heaven
 - 1 Corinthians 6:9-10 - Wrongdoers will not inherit the kingdom of God
 - Galatians 5:19-21 - Sinners will not inherit the kingdom of God
 - Revelation 21:8 - Fire and sulfur for sinners
 - Revelation 21:27 - Nothing unclean will enter Heaven
+
 ## Debates
 * Hosea 4:6 - My people are destroyed for lack of knowledge
 * 1 Peter 3:15 - Always be ready to make your defense

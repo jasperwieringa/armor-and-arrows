@@ -2,10 +2,9 @@
 title: Did Muhammad perform miracles?
 question: Unlike every other prophet prior to Muhammad, Muhammad himself performed no miracles.
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Muhammad/Performed no miracles.md
 ---
 
 ## The sole Miracle (Quran)
@@ -27,6 +26,7 @@ The disbelievers say, "If only a sign could be sent down to him from his Lord." 
 
 **The Apologetic Dilemma:**
 To argue that Muhammad performed public, physical miracles directly contradicts the Quranic narrative. If Muhammad possessed the ability to perform physical wonders, the Quran's defensive posture, specifically the question "Is it not enough for them that We have sent down to you the Book?", would be entirely unnecessary and factually inconsistent with his ministry.
+
 ## Splitting of the moon
 The Hadith literature which are compiled roughly two centuries after Muhammad's death, introduces a great amount of physical wonders entirely absent from the Quran. To elevate Muhammad's status, later traditions attributed spectacular miracles to him, such as the *Isra and Mi'raj* (Night Journey) and the splitting of the moon.
 
@@ -46,6 +46,7 @@ The Hour has drawn near and the moon was split ˹in two˺.
 Using Surah 54:1 to prove a prophetic miracle requires severe textual manipulation for two reasons:
 1. **Missing Actor:** The Quranic text describes an apocalyptic event ("The Hour has drawn near"), but it *never* identifies Muhammad as the one who splits the moon. Ascribing the miracle to him requires reading 9th-century Hadith theology back into the 7th-century text.
 2. **The Chronological Contradiction:** If Muhammad had actually split the moon in the sight of the Meccans, the later Quranic passages (like Surah 29:50-51) where skeptics complain about a lack of signs would make no logical sense. Why would skeptics demand a sign if they had already witnessed the most spectacular cosmic miracle in history? Furthermore, why would the Quran defend Muhammad's lack of signs instead of simply reminding the skeptics of the split moon?
+
 ### Lack of independent, non-Islamic sources
 If a highly visible astronomical anomaly like the moon physically splitting in half had occurred, it would have been visible to half of the globe. Meticulous records of eclipses, comets, and planetary movements were kept by several civilizations during the 7th century, including:
 - The Byzantine (Roman) Empire
@@ -54,10 +55,12 @@ If a highly visible astronomical anomaly like the moon physically splitting in h
 - Indian Astronomers
 
 There is no mention of the moon splitting in any of the extant astronomical, historical, or court records of these contemporary civilizations.
+
 ### Legend of the Indian king
 You may occasionally hear of an account regarding an Indian King, Cheraman Perumal of Kerala, who supposedly witnessed the moon splitting from India, leading to his conversion to Islam.
 
 Historians do not consider this an early or authentic eyewitness account. The story appears in much later regional folklore (dating centuries after the event) to explain the origins of the first mosque in India. There are no contemporary 7th-century Sanskrit or Tamil records corroborating the king's observation.
+
 ### Scientific Rebuttal
 Modern lunar science provides a problem for the literal interpretation of the moon-splitting tradition.
 NASA’s Lunar Reconnaissance Orbiter (LRO) has mapped the surface of the moon in extreme detail, finding no evidence of a global geological fracture that would indicate the moon was once split and re-fused.

@@ -1,12 +1,11 @@
 ---
 title: Jerome
 kind: reference
-status: migrated
+status: draft
 lived: 347–420 AD
 sidebar:
   order: 347
   label: Jerome (347–420)
-source: References to authors/Jerome (347 - 420AD).md
 ---
 
 Jerome was one of the most important early Christian scholars, translators, and theologians.

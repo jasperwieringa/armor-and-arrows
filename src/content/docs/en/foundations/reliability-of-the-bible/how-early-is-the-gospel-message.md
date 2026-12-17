@@ -1,15 +1,15 @@
 ---
 title: How early is the Gospel message?
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/The Gospel/The Gospel message is early.md
 ---
 
 The Gospel tradition is not a late invention, but the very heartbeat of the earliest church. Long before the Gospels were written, the core message of Jesus’ death, burial, and resurrection was already being preached, memorized, and passed on as creeds within the first years after the cross. 
 
 This section traces that tradition back to eyewitnesses like Peter and James, confirmed by Paul, and anchored in history through archaeology and external sources. You will see how the Gospel stands on solid ground—rooted in real events, proclaimed from the beginning, and faithfully preserved through the church. This evidence is about strengthening your faith and open the eyes of seekers to the living Christ. Also check out [the strongest single category of evidence for the death and resurrection of Jesus Christ](/en/foundations/reliability-of-the-bible/creeds-older-than-the-gospels/) that aligns extremely well with the early creed mentioned on this page.
+
 ## The early oral Gospel
 Paul wrote what is known to be the earliest formal statement of the Christian Gospel. His writing serves as evidence of oral tradition within just a few years of Jesus' death and links Paul's message directly to eyewitnesses like Peter and James.
 
@@ -36,6 +36,7 @@ Tiberius Claudius Caesar Germanicus Highest Priest, invested with tribunician au
 :::
 
 Based on the titles in the inscription (especially his 12th tribunician power and 26th acclamation as imperator), epigraphers date this letter precisely to mid 51-52AD, which places Paul in Corinth between 51-52AD.
+
 ## When did Paul receive this Gospel?
 We know that Paul received the oral Gospel from Peter and James in 36AD, because when we count back the years from 1 Corinthians 15:1, we get the following timeline:
 - **33AD** - Crucifixion of Jesus and Paul's conversion.
@@ -117,6 +118,7 @@ Thanks to the credal argument, we can trace the Gospel back to 33AD according to
 *"Data data data da, Data data data da."* 
 
 Two stances with data in a way that is easy to remember. Codifying the original Gospel message must've been done before Paul received this codified Gospel message.
+
 ## Conclusion
 1. Paul heard the Gospel message from Peter and James in 36AD (Galatians 1:18)
 2. Peter and James had it before Paul

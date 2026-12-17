@@ -1,12 +1,11 @@
 ---
 title: Telesphorus
 kind: reference
-status: migrated
+status: draft
 lived: 125–136 AD
 sidebar:
   order: 125
   label: Telesphorus (125–136)
-source: References to authors/Telesphorus (125 - 136AD).md
 ---
 
 Telesphorus was the eighth Bishop of Rome. 

@@ -2,14 +2,14 @@
 title: When were the Gospels written?
 question: The Gospels are written too late, why should I follow them?
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Scriptural objections/Gospel dating.md
 ---
 
 ## Answer
 We can date the Gospels from two directions, and both point early. From the outside, other Christian writers were already quoting them within a generation, which tells us how late the Gospels *cannot* be. From the inside, we can hold them up against events we already know the dates of, such as the persecutions of Nero, the death of important Christian figures like Peter, James and Paul, and the destruction of the second temple in Jerusalem. What the authors mention, and far more tellingly what they never get around to mentioning, narrows the window considerably.
+
 ### Already quoted by the next generation
 The simplest limit on how late the Gospels can be is that other people were already using them. The writers below quote and echo Gospel material in their own letters, and they do it casually, as something their readers would recognise and accept without being argued into it. Nobody defends these texts or introduces them; they are simply assumed. For a writing to be treated that way by 96AD, it has to have been circulating and trusted well before then.
 
@@ -18,6 +18,7 @@ The simplest limit on how late the Gospels can be is that other people were alre
 - **[Polycarp of Smyrna](/en/library/people/polycarp-of-smyrna/)** - *To the Philippians* quotes Matthew and Luke. According to Irenaeus, who knew him personally, Polycarp was a disciple of John himself, which is what makes his testimony valuable.
 - **[Justin Martyr](/en/library/people/justin-martyr/)** - Cites "the memoirs of the apostles" (*1 Apology* 66-67) and "the memoirs of Peter" (*Dialogue* 106), widely read as Mark. He never names an evangelist outright.
 - **[Tatian](/en/library/people/tatian/)** - His *Diatessaron* (c. 170AD) harmonises precisely these four Gospels and no others, implying their settled status.
+
 ### Dating Luke
 New Testament scholars universally accept that Luke wrote both the Gospel of Luke and the book of Acts. We know based on Luke 1:3-4 and Acts 1:1 that the two books were written around the same time in letters to Theophilus.
 
@@ -65,6 +66,7 @@ After the destruction of Jerusalem:
 * Christian relations with Rome greatly worsened.
 
 The book of Acts gives no indication of this, and it seems to imply that the Sanhedrin was still in charge and that Christian relations with Rome were great. This is very strange if we assume that Acts was written after 70AD. Given that Luke records the deaths of relatively 'lesser' Christian figures such as Stephen [Acts 7:59-60](https://www.bible.com/bible/3523/ACT.7.59-60), James the brother of John [Acts 12:2](https://www.bible.com/bible/3523/ACT.12.2), and even Judas Iscariot [Acts 1:18](https://www.bible.com/bible/3523/ACT.1.18), and follows Paul's journey all the way to Rome, it does not make much sense that Luke stops short of mentioning the outcome of Paul's trial.
+
 ### Dating Mark and Matthew
 It is a well-known fact that Matthew and Luke borrowed parts of their Gospels from Mark, which would not have been possible if Mark had not already been written.
 

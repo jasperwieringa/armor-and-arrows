@@ -1,12 +1,11 @@
 ---
 title: Pantaenus
 kind: reference
-status: migrated
+status: draft
 lived: 120–200 AD
 sidebar:
   order: 120
   label: Pantaenus (120–200)
-source: References to authors/Pantaenus (120 - 200AD).md
 ---
 
 Pantaenus was a Greek theologian and an early, highly influential figure at the Catechetical School of Alexandria. 

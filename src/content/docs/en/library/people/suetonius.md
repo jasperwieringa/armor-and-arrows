@@ -1,12 +1,11 @@
 ---
 title: Suetonius
 kind: reference
-status: migrated
+status: draft
 lived: 117–138 AD
 sidebar:
   order: 117
   label: Suetonius (117–138)
-source: References to authors/Suetonius (117 - 138AD).md
 ---
 
 Little is known about Suetonius except that he was the chief secretary of Emperor Hadrian and that he had access to the imperial records. [@robert-graves-1957]

@@ -1,12 +1,11 @@
 ---
 title: Linus
 kind: reference
-status: migrated
+status: draft
 lived: 67–76 AD
 sidebar:
   order: 67
   label: Linus (67–76)
-source: References to authors/Linus (67 - 76AD).md
 ---
 
 Linus was an early Christian leader who is widely recognized as the second Bishop of Rome, directly succeeding [Peter the Apostle](/en/library/people/peter-the-apostle/). 

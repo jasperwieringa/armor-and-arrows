@@ -1,10 +1,9 @@
 ---
 title: About Armor and Arrows
 kind: guide
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Armor and Arrows.md
 ---
 
 The purpose of this website is to equip you, the modern Christian, with the facts and evidence needed to stand firm in your faith. In a world of competing ideas, it is essential to move beyond belief alone and into a confident, well-reasoned understanding. This resource provides historical, textual, and archaeological support for the Bible's claims and offers clear responses to today's toughest questions.

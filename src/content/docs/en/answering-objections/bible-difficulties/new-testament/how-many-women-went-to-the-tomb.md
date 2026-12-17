@@ -2,10 +2,9 @@
 title: How many women went to the tomb?
 question: How many women went to the tomb?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Contradictions/New Testament/How many women went to the tomb.md
 ---
 
 ## Mark 16:1-5 vs John 20:1

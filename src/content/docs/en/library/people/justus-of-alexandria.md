@@ -1,12 +1,11 @@
 ---
 title: Justus of Alexandria
 kind: reference
-status: migrated
+status: draft
 lived: 118–129 AD
 sidebar:
   order: 118
   label: Justus of Alexandria (118–129)
-source: References to authors/Justus of Alexandria (118 - 129AD).md
 ---
 
 Justus of Alexandria was the sixth Bishop of Alexandria. 

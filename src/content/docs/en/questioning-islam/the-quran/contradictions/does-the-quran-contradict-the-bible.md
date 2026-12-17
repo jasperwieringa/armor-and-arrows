@@ -1,10 +1,9 @@
 ---
 title: Does the Quran contradict the earlier Scriptures?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Scriptural objections/Contradicts the previous Scriptures.md
 ---
 
 Muslims believe that the Quran is the final revelation of God that confirms the previous revelations. Allah repeatedly mentions that Muhammad and his followers should confirm the revelations of the Quran with the Jews and the Christians (Surah 10:94; 16:43; 21:7).
@@ -18,6 +17,7 @@ And We did not send before you, [O Muhammad], except men to whom We revealed. So
 :::
 
 If the Quran is a confirmation of the previous Scriptures, then why do we see many contradictions between the previous Scriptures and the Quran? Dive into the [Islamic Dilemma](/en/questioning-islam/the-islamic-dilemma/what-is-the-islamic-dilemma/) about why this is a problem for Islam.
+
 ## Noah
 **The Quran says that one of Noah's sons died in the flood.**
 

@@ -1,10 +1,9 @@
 ---
 title: The Holy Spirit
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Useful verses/The Holy Spirit.md
 ---
 
 ## What does the Holy Spirit do?
@@ -28,6 +27,7 @@ source: Useful verses/The Holy Spirit.md
 - Ephesians 1:13-14 – Holy Spirit connects us with Jesus
 - Jude 1:20 – Holy Spirit helps you to grow in your faith when you let yourself be led by Him in prayer
 - Revelation 2:7; 2:11; 2:17 – Holy Spirit makes the will of God known to the churches
+
 ## How to receive the Holy Spirit?
 - Acts 2:38 – Holy Spirit for those who are baptized
 - Acts 8:17-18 – Holy Spirit through the laying on of hands

@@ -2,10 +2,9 @@
 title: Does Allah change his mind?
 question: Does Allah change his mind about what he finds abhorrent?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Islam/Allah/Changes his mind.md
 ---
 
 In the Quran, Allah claims that he revealed the Torah:

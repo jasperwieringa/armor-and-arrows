@@ -1,10 +1,9 @@
 ---
 title: Who was "the Samaritan" in the time of Moses?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Islam/Historical objections/Samaritans.md
 ---
 
 **The Quran speaks of a person called the Samaritan in the time of Moses, when Samaritans did not even exist.**

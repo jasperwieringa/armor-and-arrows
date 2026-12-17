@@ -1,12 +1,11 @@
 ---
 title: Anianus
 kind: reference
-status: migrated
+status: draft
 lived: 68–82 AD
 sidebar:
   order: 68
   label: Anianus (68–82)
-source: References to authors/Anianus (68 - 82AD).md
 ---
 
 Anianus was the second Bishop of Alexandria. 

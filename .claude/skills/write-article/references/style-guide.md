@@ -51,6 +51,7 @@ Dates follow Chicago style: "AD 125", "1446 BC", "c. AD 125", "the first century
 - **Page titles** are the question as a reader would ask it, in sentence case, under 70 characters: "Did Jesus ever claim to be God?" Where the reference matters, add it in parentheses: "Is God the author of evil? (Isaiah 45:7)". Evidence and reference pages may use a descriptive title: "New Testament manuscripts".
 - **Headings** are in sentence case, with no closing punctuation, and say what the section establishes: "The context of Deuteronomy 22", not "Context" or "But what about this?!".
 - Use `##` for the main parts of the template and `###` for subsections. Avoid `####`. Never put two headings directly after each other without text between them.
+- Leave a blank line before and after every heading, quotation block and table. Without it, Markdown can merge them with the text around them.
 
 ## Short answer (`answer`)
 

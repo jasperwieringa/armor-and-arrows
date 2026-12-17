@@ -1,10 +1,9 @@
 ---
 title: Early Islamic writings
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Archeology/Islam/Early Islamic writings.md
 ---
 
 - **Ibn Hisham (833AD)** - Abridged and edited Ibn Ishaq's work (750AD) containing the earliest biography of Muhammed

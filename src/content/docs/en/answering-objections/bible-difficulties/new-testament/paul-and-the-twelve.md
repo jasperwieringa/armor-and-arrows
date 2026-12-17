@@ -2,10 +2,9 @@
 title: Why does Paul mention "the Twelve" after Judas had died?
 question: Paul mentions "the twelve" while Judas was already dead.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Christianity/Contradictions/New Testament/Paul mentions the twelve while Judas was already dead.md
 ---
 
 ## 1 Corinthians 15:5

@@ -1,10 +1,9 @@
 ---
 title: War captives in Islamic law
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Built on lust/War captives as sexual property.md
 ---
 
 Islam's obsession with sex isn't just about [the rewards in the afterlife](/en/questioning-islam/ethics-and-sexuality/paradise-in-the-quran/), but it extends into warfare.

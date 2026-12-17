@@ -2,10 +2,9 @@
 title: Why was Gabriel kept away by a puppy?
 question: Why was Gabriel (the angel who was tasked as the heavenly messenger of the Lord of the universe) unable to deliver his divine message because of a stray puppy?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 10
-source: Islam/Other/Gabriel afraid of dogs.md
 ---
 
 :::hadith[Muslim, n.d., Sahih Muslim, Hadith 2105]{href="https://sunnah.com/muslim:2105"}

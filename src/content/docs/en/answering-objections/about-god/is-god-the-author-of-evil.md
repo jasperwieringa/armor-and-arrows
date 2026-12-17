@@ -2,10 +2,9 @@
 title: Is God the author of evil? (Isaiah 45:7)
 question: God is the creator of disaster according to Isaiah 45:7
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Christianity/God/Causes evil.md
 ---
 
 :::bible[Isaiah 45:7 (ESV)]

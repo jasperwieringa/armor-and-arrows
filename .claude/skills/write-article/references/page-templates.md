@@ -16,7 +16,7 @@ answer: >-                                     # ≤ 60 words, stands alone
   to share God's glory, to receive worship and to be the "I am". His hearers understood this
   as a claim to deity, which is why they accused him of blasphemy.
 kind: objection                                # guide | evidence | objection | challenge | reference
-status: review                                 # migrated | draft | review | final (only the author sets final)
+status: review                                 # draft | review | final (only the author sets final)
 related:                                       # 2–4 slugs without locale
   - answering-objections/about-jesus/how-can-jesus-have-a-god
   - answering-objections/about-god/is-the-trinity-biblical
@@ -24,8 +24,6 @@ sidebar:
   order: 1                                     # position within its group
 ---
 ```
-
-Keep `source` (the original Obsidian path) on migrated pages; it helps the review.
 
 ## `objection`: answering an objection to Christianity
 

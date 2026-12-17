@@ -2,10 +2,9 @@
 title: Has the Torah been corrupted?
 question: The Torah is corrupt, why should I follow it?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Scriptural objections/Torah is corrupt.md
 ---
 
 Muslims claim that the Torah we have today is corrupted because of verses like Jeremiah 8:8.
@@ -24,9 +23,11 @@ If the Torah had truly been corrupted by the time of Jeremiah, we would expect t
 3. Pointed to the need for a pure revelation.
 
 The Law of the Lord is upheld as valid in [Jeremiah 6:19](https://www.bible.com/bible/3523/JER.6.19) and [Jeremiah 11:1-4](https://www.bible.com/bible/3523/JER.11.1-4), which makes no sense if it was corrupted. 
+
 ### The New Testament confirms the Torah
 The New Testament has close to 900 direct quotations or allusions of the Old Testament and is a Jewish-saturated document that comes directly out of the Hebrew Bible and the Old Testament.
 This makes no sense if the Torah was corrupted during the time of Jesus.
+
 ### The Quran confirms the Torah
 According to the Quran, Jesus also confirmed the Torah that was revealed before him, which also makes no sense, if the Torah was corrupt!
 

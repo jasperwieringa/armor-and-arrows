@@ -1,14 +1,14 @@
 ---
 title: How was Jesus conceived according to Islamic sources?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Jesus/Born through Gabriel.md
 ---
 
 While the Christian tradition views the Incarnation as a transcendental mystery—where the Holy Spirit "overshadows" Mary (Luke 1:35) and the "Word becomes flesh" (John 1:14)—the Islamic account introduces a level of graphic detail that many find deeply unsettling. 
 Rather than a purely spiritual or miraculous "overshadowing," the Quranic narrative and its classical commentaries (Tafsir) describe a highly physical, sensory interaction between the angel Gabriel and Mary.
+
 ## The appearance of the "perfect man"
 In the Quranic account, the encounter begins with Gabriel manifesting in a way that emphasizes his physical, human-like presence:
 

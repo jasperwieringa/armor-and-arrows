@@ -1,10 +1,9 @@
 ---
 title: God
 kind: reference
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Useful verses/God.md
 ---
 
 ## Trinity
@@ -33,6 +32,7 @@ source: Useful verses/God.md
 - Acts 5:3-4 - Holy Spirit is called God
 - Acts 28:25-27 - Holy Spirit is called God (referencing Isaiah 6:9-10)
 - Hebrews 3:7-10 - Holy Spirit calls himself God
+
 ## God should reveal Himself
 - Luke 16:19-31 - Not convinced even if someone rises from the dead
 - John 12:37 - Jesus performed signs and wonders, yet the people did not believe
@@ -40,14 +40,17 @@ source: Useful verses/God.md
 - 2 Peter 3:9 - God wants none to perish
 - Hebrews 3:9 - God showed his works to the Israelites
 - Revelations 9:20 - People rather worship demons and idols
+
 ## How to find God
 - Isaiah 55:8-9 - Everything in the right time
 - Jeremiah 29:13 - Seek and you shall find
+
 ## Why so much evil?
 - Genesis 3:17-18 - Relationship between humans and nature was fractured
 - Romans 8:20-22 - Creation groaning in bondage to decay 
 - Job 38-41 - God points to the complexity of the universe
 - John 9 - Disability exists so that the works of God might be displayed
+
 ## There is free will
 - Genesis 2:16-17
 - Deuteronomy 30:19-20

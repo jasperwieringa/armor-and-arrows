@@ -2,10 +2,9 @@
 title: Why are kings mentioned before Israel had a king?
 question: Kings are mentioned before Israel even had a king.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Christianity/Contradictions/Old Testament/Kings mentioned before Israel had a king.md
 ---
 
 ## Deuteronomy 17:17-20

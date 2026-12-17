@@ -2,10 +2,9 @@
 title: What did the women do after seeing the empty tomb?
 question: What did the women do after seeing the empty tomb?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Christianity/Contradictions/New Testament/What did the women do after seeing the empty tomb.md
 ---
 
 ## Mark 16:8 vs Matthew 28:8

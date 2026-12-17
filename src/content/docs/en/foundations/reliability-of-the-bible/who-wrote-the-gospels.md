@@ -2,10 +2,9 @@
 title: Who wrote the Gospels?
 question: The Gospels are written anonymously, why should I follow them?
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Scriptural objections/Gospel authorship.md
 ---
 
 ## Answer
@@ -14,6 +13,7 @@ There is good reason, both internal and external, to believe that the Gospels we
 If the names were added later it doesn't make much sense that they would universally agree in a world without email or cell phones. If the Gospels were originally written anonymously, we would expect to find disagreement on their authorship, like we see with the book of Hebrews and the apocryphal Gospels, but we don't!
 
 This sort of evidence is very important. It is interesting to note that the early church fathers all collectively agree on the Gospel authorship, but disagree on details such as the order in which the Gospels were written. This is not a problem, but actually a good thing. It shows that they did not get their information on authorship from a common source.
+
 ### Who named which Gospel
 When we trace each Gospel individually, we do not find competing traditions but we find a continuous line of historical attestation! The list below begins with the earliest surviving source to identify each author, followed by the writers, historians, and critics across three centuries who confirmed the exact same names.
 
@@ -23,6 +23,7 @@ When we trace each Gospel individually, we do not find competing traditions but 
 - **John** - Theophilus of Antioch (c. 180AD) → Irenaeus, Muratorian Fragment, Anti-Marcionite Prologue, Clement of Alexandria, Tertullian, Origen, Eusebius, Jerome. Critics: Porphyry, Julian.
 
 From Gaul to Antioch, spanning Greek, Latin, and Syriac, the historical record yields zero competing attributions. Friends, heretics, and pagan critics alike recognized the same four names. We know what early uncertainty looks like: the book of Hebrews produced half a dozen rival candidates, and apocryphal works were disputed immediately. Anonymous texts naturally generate conflicting theories. These four never collected a single alternative.
+
 ### Full list of witnesses
 The table below catalogues every early witness, the Gospels they explicitly name, and the exact historical references so you can verify the citations directly. Select any writer to view their profile, explore who they quoted, and trace who cited them in return.
 
@@ -45,6 +46,7 @@ The table below catalogues every early witness, the Gospels they explicitly name
 | **John Chrysostom (347 - 407AD)**            | All four         | *Homilies on Matthew* 1                                                                                                                    |
 | **[Jerome](/en/library/people/jerome/)**                 | All four         | *On Illustrious Men*, chapters on Matthew, Mark, Luke and John; preface to *Commentary on Matthew*                                         |
 | **Augustine of Hippo (354 - 430AD)**         | All four         | *Harmony of the Gospels* 1.2-3                                                                                                             |
+
 #### Hostile and heretical witnesses
 The writers below were enemies of the church, or were regarded by it as heretics. If anyone had reason to expose the Gospel names as a later invention, it was them, yet not one of them did. They argued fiercely about whether the Gospels were *true*, but never about who wrote them.
 
@@ -52,8 +54,10 @@ The writers below were enemies of the church, or were regarded by it as heretics
 - **Heracleon (c. 170AD)** - A Valentinian regarded as a heretic, who wrote the first known commentary on John and treated it as authoritative (quoted by Origen, *Commentary on John*).
 - **Porphyry of Tyre (234 - 305AD)** - Criticises Matthew, Mark and John by name, for instance faulting Mark 1:2 for attributing a quotation of Malachi to Isaiah (fragments in Jerome and Macarius Magnes).
 - **Julian the Apostate (361 - 363AD)** - Names Matthew, Mark, Luke and John in *Against the Galileans*, arguing they invented Jesus' divinity.
+
 #### Manuscript titles
 The physical copies carry the attributions too. No manuscript of any Gospel has ever been found with a different author's name attached, and the early codices carry "according to..." headings. Simon Gathercole argues from this that the titles were original rather than later additions [@gathercole-2018].
+
 ### Scholarly support for authorship
 - **F.F. Bruce** - Emphasizes the early acceptance of apostolic authorship in the early church.
 - **Richard Bauckham** - Supports the idea that they are based on the testimony of those who knew Jesus and are grounded in apostolic tradition, especially in his book Jesus and the Eyewitnesses.
@@ -68,8 +72,10 @@ The physical copies carry the attributions too. No manuscript of any Gospel has 
 - **B.F. Westcott** - Argues internally for John as the beloved disciple, supporting Johannine authorship.
 - **William Mitchell Ramsay** - Supports Luke's authorship based on the historical precision of Luke-Acts.
 - **Simon Gathercole** - Argues that the titles of the Gospels were likely original and not added later [@gathercole-2018].
+
 ### Internal evidence
 By looking at the Gospel writings, we can demonstrate that the Gospels were written by who they are traditionally attributed to.
+
 #### Matthew
 Matthew was believed to be a tax collector before he became a disciple of Jesus. This is evidenced by the fact that his Gospel shows a particular interest in money, mentioning things relating to money, far more than any of the other Gospel authors do.
 
@@ -166,6 +172,7 @@ In [Luke 13:11-13](https://www.bible.com/bible/3523/LUK.13.11-13), Jesus heals a
 - When Acts describes Paul being bit by a snake [Acts 28:3](https://www.bible.com/bible/3523/ACT.28.3), he says the snake "Fastened" on his hand, using the medical term kathepsen, which specifically refers to poisonous matter invading the body. Paul was actually bitten, and the poison really entered his bloodstream, but it didn't hurt him.
 
 We can see countless other examples throughout Luke and Acts. This wouldn't have been common knowledge to just anyone in the 1st century. Colin Hemer lists 84 facts Luke got right. These, along with Luke's highly advanced Greek linguistics, attest that he was highly educated, a physician who knew local history and geography, and likely an eyewitness to what he described, in line with what the church fathers claimed.
+
 #### John
 According to John 21:20-24, the one who wrote it was the disciple whom Jesus loved. 
 

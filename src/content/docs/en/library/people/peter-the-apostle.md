@@ -1,12 +1,11 @@
 ---
 title: Peter the Apostle
 kind: reference
-status: migrated
+status: draft
 lived: 1 BC–64 AD
 sidebar:
   order: -1
   label: Peter the Apostle (1 BC–64)
-source: References to authors/Peter the Apostle (1BC - 64AD).md
 ---
 
 Peter the Apostle (also known as Simon Peter) was one of the Twelve Apostles of Jesus Christ and a foundational leader of the early Christian church. 

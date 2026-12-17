@@ -2,10 +2,9 @@
 title: Does the Bible call a bat a bird?
 question: The Bible categorizes bats as birds
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Scientific objections/Bat is a bird.md
 ---
 
 :::bible[Leviticus 11:13-19]

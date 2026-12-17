@@ -1,12 +1,11 @@
 ---
 title: Polycarp of Smyrna
 kind: reference
-status: migrated
+status: draft
 lived: 69–155 AD
 sidebar:
   order: 69
   label: Polycarp of Smyrna (69–155)
-source: References to authors/Polycarp of Smyrna (69 - 155AD).md
 ---
 
 Polycarp of Smyrna was a prominent early Christian bishop and an Apostolic Father. 
@@ -17,4 +16,5 @@ According to [Irenaeus](/en/library/people/irenaeus-of-lyons/) (who was his stud
 | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Irenaeus of Lyons](/en/library/people/irenaeus-of-lyons/)    | Knew Polycarp personally and documents his teachings in Against Heresies                                                                                                                                  |
 | [Eusebius of Caesarea](/en/library/people/eusebius-of-caesarea/) | EH 3.36.1-2 - listed among disciples of the apostles.<br>EH 4.14.3-9 - Irenaeus’s testimony about Polycarp.<br>EH 4.15 - full account of his martyrdom.<br>EH 5.20.4-8- - his epistle to the Philippians. |
+
 EH (Ecclesiastical History)

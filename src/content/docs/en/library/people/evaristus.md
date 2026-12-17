@@ -1,12 +1,11 @@
 ---
 title: Evaristus
 kind: reference
-status: migrated
+status: draft
 lived: 99–105 AD
 sidebar:
   order: 99
   label: Evaristus (99–105)
-source: References to authors/Evaristus (99 - 105AD).md
 ---
 
 Evaristus was the fifth Bishop of Rome, succeeding Clement of Rome. 

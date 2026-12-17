@@ -1,15 +1,16 @@
 ---
 title: Women in the Quran and Hadith
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Built on lust/The objectification of women.md
 ---
 
 The Islamic view of women is deeply rooted in the concept that they exist primarily to serve men's desires and to be controlled by them. This objectification is not an accidental byproduct but a central theme that runs through the Quran and Hadith, linking the treatment of women on Earth to the sexual fantasies of the afterlife.
+
 ## Controlling the Object
 To ensure that men's lust is managed and satisfied, Islam imposes strict controls on women, effectively reducing them to property or objects of temptation.
+
 ### Hijab and modesty as control
 Islam's control of lust does not stop at legalizing sexual exploitation, it also suppresses women entirely to prevent men from being tempted. The Quran and Hadith blame women for men's inability to control themselves, enforcing oppressive rules to keep them hidden and submissive. The hijab is often defended as a symbol of modesty but the Quran itself makes it clear that its true purpose is to prevent men from being aroused.
 
@@ -18,6 +19,7 @@ O Prophet! Ask your wives, daughters, and believing women to draw their cloaks o
 :::
 
 If a woman is harassed, it's her fault for not covering up. This isn't about faith, it's about power control and ensuring that men's lust is never denied.
+
 ### Domestic violence and submission in Islam
 Islamic law goes further than just the Hijab, enforcing segregation, limiting women's education and even allowing men to beat their wives.
 
@@ -44,6 +46,7 @@ Aisha said: *"He struck me on the chest which caused me pain, and then said: Did
 :::
 
 The Islamic view of women is clear. They exist to serve men's desires, and when they step out of line they are to be punished.
+
 ### Women as farmland and property
 The Quran reduces women to a place for men to satisfy their lust.
 
@@ -52,8 +55,10 @@ Your wives are like farmland for you, so approach them as you please.
 :::
 
 This verse frames the marital relationship as one of ownership and exploitation, where the woman's only purpose is to be "approached" as the man desires.
+
 ## Dehumanization and Inferiority
 The objectification of women is further justified by portraying them as intellectually and spiritually inferior.
+
 ### Women as deficient in intelligence and religion
 Hadiths explicitly state that women have a "deficiency" in both their minds and their faith.
 
@@ -62,6 +67,7 @@ Hadiths explicitly state that women have a "deficiency" in both their minds and 
 :::
 
 This Hadith is a clear example of how women are viewed as intellectually and spiritually inferior to men.
+
 ### Women equated to animals
 The dehumanization is complete when women are grouped with dogs and donkeys as things that "annul" prayer.
 
@@ -70,8 +76,10 @@ Prayer is annulled by a dog, a donkey **and a woman** (if they pass in front of 
 :::
 
 This equation of women with dogs and donkeys shows the level of dehumanization that is present in the Islamic view of women.
+
 ## The Ultimate Consequence
 The fate of women in Islam is tied to their success or failure as submissive objects for men.
+
 ### Women as the majority in Hell
 Because of their supposed "ingratitude" to their husbands, the majority of the inhabitants of Hell are said to be women. Women are given no heavenly rewards. Their role in Paradise is unclear and most are simply there to serve men. Those who fail to meet Islamic standards are doomed to Hell.
 

@@ -2,10 +2,9 @@
 title: What were the "Satanic verses"?
 question: Did Muhammad recite Satan to satisfy the Quraysh tribe?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Islam/Other/Satanical verses.md
 ---
 
 :::source[Al-Tabari, n.d., History, Vol. 6, p. 108]{href="https://archive.org/details/tabarivolume06/page/n155/mode/2up"}
@@ -17,11 +16,13 @@ source: Islam/Other/Satanical verses.md
 - Ibn Sa'd (784-845AD)
 - Al-Waqidi (823AD)
 - Al-Zamakhshari (1144AD)
+
 ## Modern scholars who accept it
 - William Muir (19th century)
 - John Burton (20th century)
 - Shabbir Akhtar (modern)
 - Shahab Ahmed (modern)
+
 ## The Quran mentions the event
 
 :::quran[Surah 22:52]

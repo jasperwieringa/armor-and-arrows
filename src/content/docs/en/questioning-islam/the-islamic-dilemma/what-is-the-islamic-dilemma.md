@@ -1,10 +1,9 @@
 ---
 title: What is the Islamic dilemma?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/The Islamic dilemma/The Islamic dilemma.md
 ---
 
 The Quran speaks of previous Scriptures **(the Biblical Torah and Gospels)** with great respect, confirming their divine inspiration, authority, and preservation.

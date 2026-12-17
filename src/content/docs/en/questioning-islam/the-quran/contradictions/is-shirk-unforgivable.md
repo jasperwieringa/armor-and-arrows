@@ -2,10 +2,9 @@
 title: Is shirk unforgivable?
 question: Is committing shirk unforgivable?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Islam/Contradictions/Salvation.md
 ---
 
 ## Surah 4:48 vs Surah 4:153

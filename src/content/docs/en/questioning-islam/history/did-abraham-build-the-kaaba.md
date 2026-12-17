@@ -1,10 +1,9 @@
 ---
 title: Did Abraham build the Kaaba?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Historical objections/Kaaba.md
 ---
 
 The Quran describes the Kaaba as the first house of worship. Yet, there is no historical or archaeological evidence that supports this claim. The earliest references to the Kaaba come from Islamic sources written over a century after Muhammad's time.

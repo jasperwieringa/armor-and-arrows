@@ -1,12 +1,11 @@
 ---
 title: Irenaeus of Lyons
 kind: reference
-status: migrated
+status: draft
 lived: 130–202 AD
 sidebar:
   order: 130
   label: Irenaeus of Lyons (130–202)
-source: References to authors/Irenaeus of Lyons (130 - 202AD).md
 ---
 
 Irenaeus of Lyons was a prominent early Christian theologian and the Bishop of Lugdunum in Gaul (modern-day Lyon, France). 

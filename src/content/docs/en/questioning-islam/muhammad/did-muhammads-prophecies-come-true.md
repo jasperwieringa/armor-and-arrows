@@ -1,13 +1,13 @@
 ---
 title: Did Muhammad's prophecies come true?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Muhammad/Did not prophesy.md
 ---
 
 Muslims claim that Muhammad prophesied a victory of the Romans over the Persians and that Arabs will compete with one another in constructing high buildings as a sign of the end time.
+
 ## Victory of the Romans
 Muslims claim that Muhammad prophesied the victory of the Romans over the Persians.
 
@@ -26,8 +26,10 @@ By the time of this "revelation":
 - The Persian empire was overextended.
 - Major military movements were underway from 622 onwards.
 - News of war developments traveled via traders, travelers, and Byzantine allies in Arab territories like Ghassanids (who were Christians friendly to Byzantium).
+
 ### Conclusion
 Even without modern tech, Muhammad could have known through informants, merchants, and allies that Rome was bouncing back. This wasn't divine foresight, it was geopolitical awareness. The "prophecy" also allows for quite a large range (three to nine years). 
+
 ## High buildings
 According to Muslims, Muhammad prophesied about Arabs having high buildings as a sign of the end time.
 

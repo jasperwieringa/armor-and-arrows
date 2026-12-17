@@ -2,10 +2,9 @@
 title: Why was Muhammad terrified after his first revelation?
 question: If Muhammad received his revelations from an angel, why was he so terrified that he wanted to commit suicide?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Islam/Muhammad/Terrified of Gabriel.md
 ---
 
 According to Ibn Ishaq, Muhammad was not sure at all who the visitor was. He thought it was a demon who tried to possess him:

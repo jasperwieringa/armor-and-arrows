@@ -1,10 +1,9 @@
 ---
 title: An eighth-century question
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Islam/The Islamic dilemma/An ancient question.md
 ---
 
 In the 8th century, just over 100 years after Muhammad, Christians in the Middle East lived under the rule of Islamic Caliphs.

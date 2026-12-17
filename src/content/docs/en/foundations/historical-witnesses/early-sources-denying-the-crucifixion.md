@@ -1,10 +1,9 @@
 ---
 title: Do any early sources deny the crucifixion?
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Jesus/The crucifixion/Sources against the crucifixion.md
 ---
 
 There is no reliable historical source from the 1st or 2nd century that explicitly claims Jesus was not crucified. The crucifixion is widely supported by both Christian and non-Christian sources as a central aspect of Jesus's life and death.

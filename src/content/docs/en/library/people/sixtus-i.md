@@ -1,12 +1,11 @@
 ---
 title: Sixtus I
 kind: reference
-status: migrated
+status: draft
 lived: 115–125 AD
 sidebar:
   order: 115
   label: Sixtus I (115–125)
-source: References to authors/Sixtus I (115 - 125AD).md
 ---
 
 Sixtus I (also spelled Xystus I) was the seventh Bishop of Rome. 

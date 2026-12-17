@@ -2,10 +2,9 @@
 title: Did Jesus ever claim to be God?
 question: Show me where Jesus said "I am God, worship me"?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Jesus/Is not God.md
 ---
 
 ## Answer
@@ -105,7 +104,9 @@ Jesus said to him, '**Have you believed because you have seen me?** Blessed are 
 [Check here for a quick-list of explicit verses revealing the deity of Christ](/en/toolkit/key-verses/jesus/#jesus-is-god-explicit-quotes)
 
 [Check here for a quick-list of implicit verses revealing the deity of Christ](/en/toolkit/key-verses/jesus/#jesus-is-god-implicit-quotes)
+
 ### Jesus calls Himself God
+
 #### Tried protecting the Israelites
 Jesus says He often tried in the past to protect the children of Israel from judgement by sending them prophets, but they rejected the offer of help.
 
@@ -122,6 +123,7 @@ The Lord, the God of their ancestors, sent persistently to them by his messenger
 Next to that, the metaphor that Jesus uses, comparing Himself to a mother hen seeking to shelter her chicks under her wings, is familiar from the Old Testament and other ancient Jewish sources as descriptive of God's offer of protection to His people. (Deuteronomy 32:11, Ruth 2:12, Psalm 17:8; 36:7; 57:1; 61:4; 63:7; 91:4).
 
 We have good reason, then, to understand Jesus to be making a divine claim here. He is not only stating that He was around during Old Testament times, but also to have been the one who protected Israel when they were faithful.
+
 #### The Bridegroom
 Jesus often referred to himself as the bridegroom (Matthew 9:15; 25:1, Mark 2:19-20, John 3:29).
 In the Old Testament, the "Bridegroom" title is exclusively reserved for Yahweh.
@@ -136,6 +138,7 @@ In the previous verse, God gives the land a new name: Beulah. This name comes fr
 In the ancient Near East, only the husband had the authority to change a woman’s status from "Forsaken" to "Married."
 
 By calling Himself the bridegroom, Jesus is claiming to be God.
+
 #### The First and the Last
 **Allah calls himself the First and the Last**
 
@@ -156,8 +159,10 @@ I am the Alpha and the Omega, the First and the Last, the Beginning and the End
 :::
 
 By calling Himself the First and the Last, Jesus is claiming to be God.
+
 ### Miracles
 Jesus performed many miracles in the New Testament that reveal that he was much more than a mere prophet. Some people might still say that Jesus was able to perform these miracles solely by the power of the Father. There are plenty instances where Jesus performs miracles by His own authority.
+
 #### Healing leprosy
 
 :::source[Like 17:11-19]
@@ -165,6 +170,7 @@ Jesus performed many miracles in the New Testament that reveal that he was much 
 :::
 
 In the verse, Jesus does not ask God the Father to heal the lepers; he heals the lepers by His own authority.
+
 #### Authority over creation
 
 :::bible[Mark 4:39]
@@ -172,6 +178,7 @@ And waking up, he rebuked the wind and said to the sea, “Be silent! Be still!�
 :::
 
 In the Old Testament, only Yahweh has the power to still the seas (Psalm 107:29). Jesus doesn't ask God to stop the storm; he commands it with his own voice.
+
 #### Forgave sins
 In Jewish theology, sin is an offense against God, so only God can grant a "receipt" of forgiveness.
 
@@ -180,6 +187,7 @@ When Jesus saw their faith, he said to the paralytic, “Child, your sins are fo
 :::
 
 Jesus claims a prerogative that the religious leaders rightly identified as belonging solely to the Divine.
+
 #### Power over life and death
 While Jesus was raised by the Father, he also claimed the innate power to raise himself.
 

@@ -1,10 +1,9 @@
 ---
 title: Did Paul corrupt the message of Jesus?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Paul/Corrupted the original message.md
 ---
 
 A frequent Islamic objection against Christianity is the claim that the Apostle Paul corrupted the original message of Jesus. Muslims often attempt to dismiss Paul as a false teacher to explain away the core Christian doctrines of the crucifixion, resurrection, and the divinity of Christ.

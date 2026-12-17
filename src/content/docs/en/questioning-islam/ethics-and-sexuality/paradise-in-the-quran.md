@@ -1,10 +1,9 @@
 ---
 title: How does the Quran describe paradise?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/Built on lust/Paradise as a sexual fantasy.md
 ---
 
 Islam's so-called Paradise isn't about spiritual fulfillment or closeness to God, it is a place designed purely to satisfy men's desires. The Quran repeatedly describes a heaven filled with young, untouched virgins, waiting to serve the believers:

@@ -1,10 +1,9 @@
 ---
 title: New Testament manuscripts
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Archeology/Christianity/Manuscript evidence.md
 ---
 
 - **Papyrus 104 (100-150AD)** - Fragment of Matthew 21.

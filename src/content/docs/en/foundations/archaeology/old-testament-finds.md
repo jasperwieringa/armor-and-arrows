@@ -1,10 +1,9 @@
 ---
 title: Archaeological finds and the Old Testament
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Archeology/Judaism/Archeological finds.md
 ---
 
 - **Beni Hasan Painting (~1911-1870BC)** - Nomadic semites migrating to Egypt with children and livestock.

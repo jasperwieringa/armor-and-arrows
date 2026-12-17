@@ -1,12 +1,11 @@
 ---
 title: Papias of Hierapolis
 kind: reference
-status: migrated
+status: draft
 lived: 60–130 AD
 sidebar:
   order: 60
   label: Papias of Hierapolis (60–130)
-source: References to authors/Papias of Hierapolis (60 - 130AD).md
 ---
 
 Papias of Hierapolis was an Apostolic Father and the Bishop of Hierapolis in Phrygia (modern-day Turkey). 

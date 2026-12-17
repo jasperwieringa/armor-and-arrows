@@ -1,12 +1,11 @@
 ---
 title: Tatian
 kind: reference
-status: migrated
+status: draft
 lived: 120–180 AD
 sidebar:
   order: 120
   label: Tatian (120–180)
-source: References to authors/Tatian (120 - 180AD).md
 ---
 
 Tatian was an Assyrian early Christian apologist and theologian. 
@@ -17,4 +16,5 @@ He moved to Rome and became a direct student of [Justin Martyr](/en/library/peop
 | --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Irenaeus of Lyons](/en/library/people/irenaeus-of-lyons/)    | Mentions Tatian’s Diatessaron.                                                                                                                                 |
 | [Eusebius of Caesarea](/en/library/people/eusebius-of-caesarea/) | EH 4.16.7-8 - disciple of Justin, later heretic.<br>EH 4.29.1-4 - founder of the Encratites.<br>EH 5.28.4 - mentions the Diatessaron, Tatian’s Gospel harmony. |
+
 EH (Ecclesiastical History)

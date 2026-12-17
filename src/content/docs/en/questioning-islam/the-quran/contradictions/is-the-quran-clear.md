@@ -2,10 +2,9 @@
 title: Is the Quran clear?
 question: Is the Quran clear?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Islam/Contradictions/Quran.md
 ---
 
 ## Surah 6:114/12:111 vs Surah 3:7

@@ -2,10 +2,9 @@
 title: Can Muhammad assure anyone of salvation?
 question: Why follow someone who doesn't know what will happen with you?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 11
-source: Islam/Muhammad/Cannot save you.md
 ---
 
 :::quran[Surah 46:9]

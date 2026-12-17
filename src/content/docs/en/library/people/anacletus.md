@@ -1,12 +1,11 @@
 ---
 title: Anacletus
 kind: reference
-status: migrated
+status: draft
 lived: 76–88 AD
 sidebar:
   order: 76
   label: Anacletus (76–88)
-source: References to authors/Anacletus (76 - 88AD).md
 ---
 
 Anacletus (also known as Cletus) was an early Christian leader and the third Bishop of Rome, succeeding [Linus](/en/library/people/linus/). 

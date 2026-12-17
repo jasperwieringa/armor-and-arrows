@@ -2,10 +2,9 @@
 title: Has the Gospel been corrupted?
 question: The Gospel is corrupt, why should I follow it?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Scriptural objections/Gospel is corrupt.md
 ---
 
 Muslims believe that the Gospels are corrupted.
@@ -13,8 +12,10 @@ They often quote Bart Ehrman that *"there are more textual variants than there a
 - The later ending of Mark - [Mark 16:9-20](https://www.bible.com/bible/3523/MRK.16.9-20)
 - The woman caught in adultery - [John 7:53-8:11](https://www.bible.com/bible/3523/JHN.8.1-11)
 - Confession of faith before baptism - [Acts 8:37](https://www.bible.com/bible/3523/ACT.8.37)
+
 ## Answer
 The claim that the Gospel has been "corrupted" is not supported by historical, textual, or archaeological evidence. The New Testament is the most well-attested ancient document in human history!
+
 ### Logistically impossible
 We currently possess around 25.000 manuscripts of the New Testament:
 - Over 5.800 in Greek
@@ -43,6 +44,7 @@ When Muhammad started preaching the Quran (~613AD), the four Gospels were alread
 - **~600AD** - Life of Muhammad.
 
 The overwhelming evidence shows that the New Testament we have today is the same as the one that existed long before Islam began. The burden of proof lies with the Muslim who claims corruption.
+
 ### Variants are minor
 The majority of these variants are minor spelling differences or word order changes, with no impact on core theology. Bart Ehrman himself affirms the reliability of the core Christian message. In his paperback edition of Misquoting Jesus, he writes:
 
@@ -81,6 +83,7 @@ Experts have mentioned that when we account for the average space between the le
 ![Vaticanus 04](../../../../../assets/images/vaticanus-04.svg)
 
 This evidence shows that the scribes of the Codex Vaticanus knew about a further reading of the text, but did not believe that this reading was original. Nonetheless, the scribes did their due diligence in leaving the appropriate amount of space for a potential later scribe - who maybe had more available data to point to the text authenticity - to write it in.
+
 ### John 7:53-8:11 is added later
 It is widely accepted among scholars that the story of the adulterous woman was not part of the original Gospel of John. This is based on its absence from the earliest and best manuscripts. However, its inclusion in later manuscripts shows it was a well-known tradition within the early church.
 
@@ -91,6 +94,7 @@ Even though it was added later, this does not mean it was fabricated. Many schol
 - Craig Evans
 - Leon Morris
 - James Montgomery Boice
+
 ### Acts 8:37 is added later
 The Christian doctrine is not affected by the lack of Acts 8:37 from our earliest manuscripts. Although the verse does speak of a verbal confession of faith before baptism, verses like Romans 10:9-10, Mark 16:16, Matthew 28:19-20, Acts 2:38 and 1 Peter 3:21 do as well!
 

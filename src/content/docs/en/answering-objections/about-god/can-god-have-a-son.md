@@ -2,10 +2,9 @@
 title: Can God have a son?
 question: According to the Quran, God cannot have a son.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/God/Cannot have a son.md
 ---
 
 :::quran[Surah 6:101]

@@ -1,12 +1,11 @@
 ---
 title: Hippolytus of Rome
 kind: reference
-status: migrated
+status: draft
 lived: 170–235 AD
 sidebar:
   order: 170
   label: Hippolytus of Rome (170–235)
-source: References to authors/Hippolytus of Rome (170 - 235AD).md
 ---
 
 Hippolytus of Rome was one of the most important early Christian theologians in Rome. 

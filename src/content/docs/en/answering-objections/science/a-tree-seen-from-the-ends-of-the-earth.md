@@ -2,10 +2,9 @@
 title: A tree seen from the ends of the earth? (Daniel 4)
 question: Trees are not visible to the ends of the earth
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Christianity/Scientific objections/Large trees.md
 ---
 
 :::bible[Daniel 4:10-11]

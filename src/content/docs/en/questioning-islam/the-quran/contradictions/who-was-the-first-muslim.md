@@ -2,10 +2,9 @@
 title: Who was the first Muslim?
 question: Who was the first Muslim?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/Contradictions/History.md
 ---
 
 ## Surah 6:14 vs Surah 7:143
@@ -23,6 +22,7 @@ Glory be to You! I turn to You in repentance, and I am the first of the believer
 :::
 
 The Quran declares that Adam (Surah 2:37) and Abraham (Surah 3:67) were also a Muslims.
+
 ## Surah 2:125-129 vs Surah 28:46
 **Q: Who was the first prophet in Arabia?**
 

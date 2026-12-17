@@ -2,10 +2,9 @@
 title: How many men of Judah drew the sword?
 question: How many men of Judah drew the sword?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Christianity/Contradictions/Old Testament/How many men of Judah drew the sword.md
 ---
 
 ## 1 Chronicles 21:5 vs 2 Samuel 24:9

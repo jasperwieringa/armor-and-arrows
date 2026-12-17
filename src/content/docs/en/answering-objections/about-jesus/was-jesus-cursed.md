@@ -2,10 +2,9 @@
 title: Was Jesus cursed by God?
 question: Did Jesus get the curse of God?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Christianity/Jesus/Was cursed.md
 ---
 
 :::bible[Galatians 3:13]
@@ -20,10 +19,12 @@ For anyone hung on a tree is under God's curse.
 :::
 
 The verse applies to Jesus, but not because he was guilty or cursed by God in a personal sense. By being crucified, Jesus took on the symbolic curse that was associated with hanging on a tree to fulfill the law and redeem humanity.
+
 ### Jewish law
 In Jewish law, anyone executed and hung on a tree was seen as "cursed" in a ceremonial or symbolic way, representing the consequences of sin.
 By dying on the cross, Jesus took on the curse that was meant for us because of our sins.
 His crucifixion, which is seen as hanging on a "tree," fulfilled this symbolic curse, allowing him to bear the penalty of sin on behalf of others.
+
 ### God's law is perfect
 Because the law of God is perfect, we are all guilty of the capital offense:
 

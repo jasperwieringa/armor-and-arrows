@@ -2,10 +2,9 @@
 title: How old was Rebekah when she married Isaac?
 question: Muslims claim that Rebekah was 3 when she married Isaac.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Sexual immorality/Rebekah was 3 years old.md
 ---
 
 :::bible[Genesis 23:1]
@@ -24,6 +23,7 @@ and Isaac was forty years old when he married Rebekah.
 :::
 
 Therefore, Sarah must've been 3 years old when she married Isaac.
+
 ## Answer
 The idea that Rebekah was 3 years old when she married Isaac is flawed for several reasons, including historical context, linguistic analysis, and logical inconsistencies.
 

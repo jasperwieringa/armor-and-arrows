@@ -2,13 +2,13 @@
 title: Physical descriptions of Allah
 question: How can Allah have hands and a shin like humans do?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Allah/Physical descriptions.md
 ---
 
 Islamic scriptures and tradition contain various references to physical attributes or forms associated with Allah. This includes both specific bodily parts mentioned in the Quran and descriptions of His appearance found in Hadith literature.
+
 ## Bodily Attributes in the Quran
 The Quran mentions specific attributes of Allah that are often translated as physical body parts. 
 

@@ -1,12 +1,11 @@
 ---
 title: Avilius
 kind: reference
-status: migrated
+status: draft
 lived: 83–95 AD
 sidebar:
   order: 83
   label: Avilius (83–95)
-source: References to authors/Avilius (83 - 95AD).md
 ---
 
 Avilius (also known as Abilius) was the third Bishop of Alexandria, succeeding [Anianus](/en/library/people/anianus/). 

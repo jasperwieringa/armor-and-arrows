@@ -1,10 +1,9 @@
 ---
 title: Early Christian writings
 kind: evidence
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Archeology/Christianity/Early Christian writings.md
 ---
 
 - **Didache (50-100AD)** - Early discipleship manual on Christian ethics and practice.

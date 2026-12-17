@@ -2,10 +2,9 @@
 title: Did Jesus come only for Israel?
 question: Muslims say that Jesus came only for the Israelites and Paul went against Jesus by also going to the Gentiles.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Christianity/Jesus/Came only for Israel.md
 ---
 
 :::bible[Matthew 15:24]

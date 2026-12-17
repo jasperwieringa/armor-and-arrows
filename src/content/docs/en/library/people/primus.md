@@ -1,12 +1,11 @@
 ---
 title: Primus
 kind: reference
-status: migrated
+status: draft
 lived: 106–118 AD
 sidebar:
   order: 106
   label: Primus (106–118)
-source: References to authors/Primus (106 - 118AD).md
 ---
 
 Primus was the fifth Bishop of Alexandria, succeeding [Kedron](/en/library/people/kedron/). 

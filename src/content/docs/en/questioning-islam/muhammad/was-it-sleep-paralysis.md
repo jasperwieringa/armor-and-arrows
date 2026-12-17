@@ -2,10 +2,9 @@
 title: Was Muhammad's first revelation a sleep experience?
 question: Was Muhammed's encounter with Gabriel just a dream?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 7
-source: Islam/Muhammad/Sleep-paralysis.md
 ---
 
 :::source[Ibn Ishaq, n.d., The Life of Muhammad, ¶153, p. 106]

@@ -2,10 +2,9 @@
 title: Do rabbits chew the cud?
 question: Rabbits do not chew the cud
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Scientific objections/Rabbits chew the cud.md
 ---
 
 :::bible[Leviticus 11:6]

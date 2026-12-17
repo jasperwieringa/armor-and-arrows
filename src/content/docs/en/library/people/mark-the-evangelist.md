@@ -1,12 +1,11 @@
 ---
 title: Mark the Evangelist
 kind: reference
-status: migrated
+status: draft
 lived: 5–68 AD
 sidebar:
   order: 5
   label: Mark the Evangelist (5–68)
-source: References to authors/Mark the Evangelist (5 - 68AD).md
 ---
 
 Mark the Evangelist (often identified as John Mark) was an early Christian leader and the traditional author of the Gospel of Mark. 

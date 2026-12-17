@@ -2,10 +2,9 @@
 title: What was seen at the tomb?
 question: What did the disciples see when they arrived at the tomb?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Christianity/Contradictions/New Testament/What did the disciples see at the tomb.md
 ---
 
 ## Matthew 28:1-8 vs Mark 16:1-8

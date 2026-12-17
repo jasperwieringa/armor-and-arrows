@@ -2,10 +2,9 @@
 title: Does God change his mind?
 question: Does God change his mind?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Christianity/God/Changes his mind.md
 ---
 
 :::bible[1 Samuel 15:11]

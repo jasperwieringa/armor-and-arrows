@@ -2,10 +2,9 @@
 title: Who spoke from the burning bush?
 question: If Allah cannot enter creation, who was speaking to Moses from the burning bush?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Allah/Cannot enter creation.md
 ---
 
 According to Islamic beliefs, Allah cannot enter his own creation:

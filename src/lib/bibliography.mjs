@@ -118,7 +118,7 @@ export function fullNote(e, locator) {
 			return tidy([a, { em: e.title }, locator ? ` ${locator}` : '', r.length ? `, ${r.join(', ')}` : '', ...tail]);
 		case 'collection':
 			return tidy([a, { em: e.title }, locator ? `, ${e.locatorLabel ?? 'no.'} ${locator}` : '', ...tail]);
-		default: // legacy: migrated, not yet structured
+		default: // legacy: converted from the old Sources.md, not yet structured
 			return tidy([a, { em: stripMd(e.title) }, e.details ? `, ${stripMd(e.details)}` : '', e.year && e.year !== 'n.d.' ? ` (${e.year})` : '', loc, ...tail]);
 	}
 }

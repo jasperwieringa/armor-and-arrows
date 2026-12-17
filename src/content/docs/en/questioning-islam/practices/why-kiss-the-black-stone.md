@@ -1,10 +1,9 @@
 ---
 title: Why do Muslims kiss the Black Stone?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Islam/Pagan practices/Kissing the black stone.md
 ---
 
 Muslims kiss the black stone when they perform Umrah or Hajj, but why? When we read the Hadith of Sahih al-Bukhari, we see that Umar kissed the black stone simply because Muhammad did it:
@@ -45,6 +44,7 @@ When we look at a high-res photo taken of the black-stone, we see that roughly 9
 
 ![Black stone image](../../../../../assets/images/black-stone-image.jpg)
 ![Black stone image 2](../../../../../assets/images/black-stone-image-2.jpg)
+
 ## Conclusion
 Kissing the Black Stone, while justified by 'Umar as an act of pure obedience to the Prophet's example, is presented with significant theological challenges.
 The hadith attributing powers of testimony to the stone appears to conflict with:

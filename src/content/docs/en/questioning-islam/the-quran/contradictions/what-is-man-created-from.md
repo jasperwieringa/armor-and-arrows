@@ -2,10 +2,9 @@
 title: What is man created from?
 question: What is man created from?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 4
-source: Islam/Contradictions/Science.md
 ---
 
 ## Surah 96:1-2 vs Others

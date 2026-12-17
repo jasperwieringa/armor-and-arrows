@@ -1,12 +1,11 @@
 ---
 title: Paul the Apostle
 kind: reference
-status: migrated
+status: draft
 lived: 5–67 AD
 sidebar:
   order: 5
   label: Paul the Apostle (5–67)
-source: References to authors/Paul the Apostle (5 - 67AD).md
 ---
 
 Paul the Apostle (originally Saul of Tarsus) was one of the most influential figures in the Apostolic Age. 

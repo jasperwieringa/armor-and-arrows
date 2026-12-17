@@ -2,10 +2,9 @@
 title: How did Judas die?
 question: What happened with Judas?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 2
-source: Christianity/Contradictions/New Testament/What happened with Judas.md
 ---
 
 ## Matthew 27:5 vs Acts 1:18

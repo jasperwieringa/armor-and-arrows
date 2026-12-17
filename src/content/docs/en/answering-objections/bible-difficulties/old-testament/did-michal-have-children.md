@@ -2,10 +2,9 @@
 title: Did Michal have children?
 question: How many children did Michal, daughter of Saul have?
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 8
-source: Christianity/Contradictions/Old Testament/Michal had no children.md
 ---
 
 ## 2 Samuel 6:23 vs 2 Samuel 21:7-8

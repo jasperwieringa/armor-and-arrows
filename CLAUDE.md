@@ -15,7 +15,7 @@ Key rules (the full ones are in the skill):
 - Neutral, academic tone. State opposing views at their strongest. Never invent sources or quotations.
 - Typed quotation blocks: `:::bible[ref]`, `:::quran`, `:::hadith`, `:::tafsir`, `:::source`, `:::term`.
 - Chicago notes: `[@key, locator]`. Every source is described once, in `src/data/bibliography.yaml`.
-- Editorial `status`: migrated → draft → review → final. Only the author sets `final`.
+- Editorial `status`: draft → review → final. Only the author sets `final`.
 
 ## Code map
 

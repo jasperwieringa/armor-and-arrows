@@ -2,10 +2,9 @@
 title: Is there compulsion in religion?
 question: Should Muslims force their religion?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 6
-source: Islam/Contradictions/Law.md
 ---
 
 ## Surah 2:256 vs Surah 9:29

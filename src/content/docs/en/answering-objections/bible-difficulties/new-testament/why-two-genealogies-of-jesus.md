@@ -2,10 +2,9 @@
 title: Why do Matthew and Luke give different genealogies?
 question: Matthew and Luke got the genealogy of Jesus wrong
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Christianity/Contradictions/New Testament/Genealogy of Jesus.md
 ---
 
 ## Matthew 1:16 vs Luke 3:23
@@ -22,6 +21,7 @@ Jesus was about thirty years old when he began his work. He was the son (as was 
 Matthew writes for a Jewish audience, emphasizing Jesus' connection to David and Abraham who were key figures in Jewish history. **Matthew's lineage represents the legal lineage through Joseph.**
 
 **Luke represents the biological lineage through Mary**, using Joseph's name due to the Hebraic traditional form of genealogies by listing only the male names, in which Mary is represented by her husband's name.
+
 ### Josephs' father
 Luke 3:23 specifically highlights that Jesus was thought to be the son of Joseph, son of Heli, but who was truly Joseph's father?
 

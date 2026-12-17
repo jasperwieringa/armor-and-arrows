@@ -2,13 +2,13 @@
 title: Did Jesus survive the cross?
 question: Jesus was on the cross, but was in a coma-like state.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Jesus/The crucifixion/Jesus was in a coma-like state.md
 ---
 
 Some Muslims believe that Jesus never actually died while he was on the cross. He was kept in a coma-like state and survived.
+
 ## Answer
 What about the centurion at the cross? It was his job to make sure that people were dead. Roman soldiers were professional executioners and knew what death looked like, what it sounded like and what it smelled like. They knew when somebody was dead, and they said Jesus had died:
 

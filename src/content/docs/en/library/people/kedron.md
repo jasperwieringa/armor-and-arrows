@@ -1,12 +1,11 @@
 ---
 title: Kedron
 kind: reference
-status: migrated
+status: draft
 lived: 96–106 AD
 sidebar:
   order: 96
   label: Kedron (96–106)
-source: References to authors/Kedron (96 - 106AD).md
 ---
 
 Kedron (also spelled Cerdon) was the fourth Bishop of Alexandria. 

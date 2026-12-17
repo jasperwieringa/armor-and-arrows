@@ -1,13 +1,13 @@
 ---
 title: Is Pharaoh's body the sign of Surah 10:92?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 5
-source: Islam/Historical objections/Pharaoh.md
 ---
 
 The Quranic narrative regarding the Exodus Pharaoh is historically and biblically inaccurate. A common apologetic claim is that the discovery of Ramesses II's mummy fulfills a prophecy in Surah 10:92. However, this assertion faces significant forensic and historical challenges.
+
 ## The Ramesses II Misconception
 Muslims typically identify Ramesses II as the Pharaoh of the Exodus to justify the Quranic claim that his body was "preserved as a sign":
 
@@ -34,8 +34,10 @@ The waters returned and covered the chariots and the chariot drivers, the entire
 
 The Bible does not explicitly name the Pharaoh as one of the casualties, but specifically mentions the army that had followed them into the sea.
 Historically, as a supreme commander, the Pharaoh would have directed his chariot divisions from a command position at the rear, rather than leading a charge into a collapsing body of water.
+
 ## The True Exodus Pharaoh
 When we look at [the evidence for the Exodus Pharaoh](/en/foundations/archaeology/the-exodus/#the-exodus-pharaoh), it points toward Amenhotep II being the true Exodus pharaoh, rather than Ramesses II.
+
 ### Amenhotep II
 His body was discovered in the [Valley of the Kings (KV35)](https://en.wikipedia.org/wiki/KV35) by Victor Loret in 1898:
 - His body was well-preserved and had no obvious signs of violent death or trauma.
@@ -44,6 +46,7 @@ His body was discovered in the [Valley of the Kings (KV35)](https://en.wikipedi
 - His predecessor (Thutmose III) reigned for more than 40 years, aligning with the 40-year period Moses spent in Midian (Exodus 2:23; Acts 7:30).
 - His firstborn son (Webensenu) died before him and did not inherit the throne, matching the 10th plague (Exodus 12:29).
 - Fits the 1446 BC Exodus date perfectly.
+
 ### Ramesses II
 His body was discovered in the [Deir el-Bahri cache (TT320)](https://en.wikipedia.org/wiki/Royal_Cache) in 1881. Examinations (including X-rays and CT scans) of his mummy have revealed:
 - No signs of injury or trauma were found.
@@ -56,6 +59,7 @@ His body was discovered in the [Deir el-Bahri cache (TT320)](https://en.wikiped
 - His predecessor (Seti I) reigned for only 11 years, conflicting with the 40-year period Moses spent in Midian.
 - His firstborn son (Merneptah) ascended the throne, contradicting the 10th plague.
 - Lived centuries too late for the Exodus date.
+
 ## Conclusion
 The Quranic claim in **Surah 17:103** (that Pharaoh drowned) and **Surah 10:92** (that his body was preserved as a unique sign) is a historical error.
 The Quran attempts to "confirm" a story it actually gets wrong, while the archaeological evidence for Amenhotep II aligns perfectly with the [Biblical record](/en/foundations/archaeology/the-exodus/).

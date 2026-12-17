@@ -2,10 +2,9 @@
 title: Is Muhammad a moral example?
 question: Why do Muslims condone a 53y old man marrying a 6y old girl?
 kind: challenge
-status: migrated
+status: draft
 sidebar:
   order: 1
-source: Islam/Muhammad/Not a role model.md
 ---
 
 According to Surah 4:65 and Surah 33:21, Muhammad is presented as the ultimate model of conduct and authority. Believers are expected not only to follow his judgments without hesitation but to take his character and actions as the perfect example for their lives.
@@ -44,6 +43,7 @@ A'isha reported that Allah's apostle married her when she was seven years old, a
 :::
 
 The report is not a single, obscure narration. It is transmitted in Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Sunan al-Nasa'i, and Sunan Ibn Majah through multiple reliable chains, the most notable one being through Hisham ibn Urwah from his father Urwah ibn al-Zubayr.
+
 ## Beat Aisha
 
 :::hadith[An-Nasa'i, n.d., Sunan an-Nasa'i, 3964]{href="https://sunnah.com/nasai:3964"}
@@ -117,6 +117,7 @@ I came again and changed my voice as if I were a helper, and found Abu Rafi' lyi
 
 ## Against the Quran
 Muhammed went directly against that which the Quran teaches.
+
 ### Casting lots
 **Q: Why would Muhammad cast lots, when the Quran does not permit this?**
 

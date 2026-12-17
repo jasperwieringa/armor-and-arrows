@@ -1,12 +1,11 @@
 ---
 title: Pius I
 kind: reference
-status: migrated
+status: draft
 lived: 142–155 AD
 sidebar:
   order: 142
   label: Pius I (142–155)
-source: References to authors/Pius I (142 - 155AD).md
 ---
 
 Pius I was the tenth Bishop of Rome. 

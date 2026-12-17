@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { unified } from '@astrojs/markdown-remark';
 import { buildSidebar } from './src/navigation.mjs';
+import remarkBreaks from 'remark-breaks';
 import remarkSources from './src/plugins/remark-sources.mjs';
 import remarkCitations from './src/plugins/remark-citations.mjs';
 import rehypeFootnotesLabel from './src/plugins/rehype-footnotes-label.mjs';
@@ -16,7 +17,8 @@ export default defineConfig({
 		// The remark/rehype pipeline, so our own plugins can run:
 		// typed quotes (:::bible, :::quran, …) and citations ([@key]).
 		processor: unified({
-			remarkPlugins: [remarkSources, remarkCitations],
+			// remark-breaks: a single line break is a line break, as it was in Obsidian.
+			remarkPlugins: [remarkBreaks, remarkSources, remarkCitations],
 			rehypePlugins: [rehypeFootnotesLabel],
 			remarkRehype: { footnoteLabel: 'Notes', footnoteLabelTagName: 'h2', footnoteLabelProperties: {} },
 		}),

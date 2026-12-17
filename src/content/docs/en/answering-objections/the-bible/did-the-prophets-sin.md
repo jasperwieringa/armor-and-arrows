@@ -2,10 +2,9 @@
 title: Did the prophets sin?
 question: The Bible is falsified on the basis of the Islamic claim that prophets do not sin.
 kind: objection
-status: migrated
+status: draft
 sidebar:
   order: 3
-source: Christianity/Scriptural objections/Prophets sinned.md
 ---
 
 ## Answer
