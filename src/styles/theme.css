@@ -119,3 +119,13 @@ h1#_top {
 		transition: none !important;
 	}
 }
+
+/* Home hero: Starlight's default padding leaves a large empty band above and below. */
+@media (min-width: 50rem) {
+	.hero {
+		padding-block: 0.5rem 1.5rem;
+	}
+	.hero > img {
+		width: min(100%, 22rem);
+	}
+}
